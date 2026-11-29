@@ -1,17 +1,6 @@
 {
-  "updated_utc": "2026-11-27T14:40:38Z",
+  "updated_utc": "2026-11-29T20:22:34Z",
   "events": [
-    {
-      "id": "중국계1.0급등전신호-ZTG-SEC6K_OS_SPLIT_TRADING_STATUS-20261029T0811EDT",
-      "task": "중국계 1.0 급등 전 신호",
-      "radar": "china1",
-      "ticker": "ZTG",
-      "category": "2차_SEC6K_신규공시_발행주식수및12대1병합거래미적용_VERIFIED_1차뉴스관찰",
-      "detected_utc": "2026-10-30T00:05:38Z",
-      "summary": "2026-10-29 08:11 EDT 접수 Zenta Group(ZTG) SEC 6-K 원문 검증. 2026-09-11 ZentoAI 인수 완료 대가 HKD 10m 현금+Class A 12,278,340주 발행; 인수 종결 직후 발행주식 총 24,087,179주(Class A 17,719,499/Class B 6,367,680), 2026-09-18 기준 비계열 보유 Class A 10,716,816주(병합 전 기준). 12대1 주식병합은 09-30 케이맨법상 효력 발생했으나 10-29 공시 기준 Nasdaq 시장거래에는 아직 적용되지 않아 병합 전 가격 기준으로 거래. 10-16 공개된 중국 기술기업 지분 인수 MOU는 비구속적 종결로서 확정 M&A가 아님. 09-24 기준 ZentoAI 확정 고객 주문 없었고 기존 고정 서비스 수수료 계약은 유지. 10-29 신규 사업결합 체결이 아닌 과거 거래 및 주식수·시장 병합상태를 확인한 신규 SEC 공시임. F-3 참조편입이 곧바로 실제 즉시매도 가능 공급 확정이라는 뜻은 아님. 잠재 희석(기발행 인수대가 주식·향후 MOU 주식대가 가능성)과 당장 매도 가능 물량 구분 필요, 최신 실제 float/전매제한·ATM/ELOC/Resale/PIPE/워런트/전환·매각 잔량 미확인, A/B/C/D 공급유형 최종 보류. 1차 뉴스/이벤트 관찰 대상에 공급·상장 위험 감점 없음; 가격/RVOL 2/3/5/10/30/50배·분봉·저점방어·매수 적합성 미확인.",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/2011458/000149315226049185/form6-k.htm",
-      "verification": "VERIFIED"
-    },
     {
       "id": "중국계1.0뉴스사전공시-DPU-THIRD_PARTY_SHOWCASE_NO_REVENUE-20261029T0700EDT",
       "task": "중국계 1.0 뉴스·사전공시 일정 감시",
@@ -5499,6 +5488,17 @@
       "detected_utc": "2026-11-29T03:07:28Z",
       "summary": "12월 23일 임시주총: BVI 이전, 사명 변경, 무제한 발행가능주식 정관 표결. 11월 23일 O/S 1600만주. 이전 자체 신규 발행 없음.",
       "source_url": "https://www.sec.gov/Archives/edgar/data/2030834/000121390026124585/ea031370201ex99-1.htm",
+      "verification": "VERIFIED"
+    },
+    {
+      "id": "NASDAQ 7.0 조기포착·사전공시 일정|SLGL|PHASE3_READOUT_SCHEDULE|20261127T183000Z",
+      "task": "NASDAQ 7.0 조기포착·사전공시 일정",
+      "radar": "nasdaq7",
+      "ticker": "SLGL",
+      "category": "D+7_임상3상_결과발표예정",
+      "detected_utc": "2026-11-29T20:22:34Z",
+      "summary": "11월 27일 회사 IR 게시 6-K 첨부자료 확인: SGT-610 pivotal 3상 결과 11월 30일 07:00 ET(21:00 KST) 발표 예정, 08:00 ET 설명회. 결과 성공 여부 미확인. 10월 6일 O/S 3,273,999주, 최신 float 및 공급 미확인. 가격·분봉·거래량 미확인. A/B/C/D 보류.",
+      "source_url": "https://ir.sol-gel.com/static-files/32faed84-078e-4283-ab61-2729948fd385",
       "verification": "VERIFIED"
     }
   ]
