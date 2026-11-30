@@ -1,17 +1,6 @@
 {
-  "updated_utc": "2026-11-30T12:52:53Z",
+  "updated_utc": "2026-11-30T14:48:15Z",
   "events": [
-    {
-      "id": "중국계1.0뉴스사전공시-DPU-SEC6K_REGS_40M_UNITS_WARRANTS_CLOSED-20261019T172506EDT",
-      "task": "중국계 1.0 뉴스·사전공시 일정 감시",
-      "radar": "china1",
-      "ticker": "DPU",
-      "category": "2차_SEC6K_기발표_발행완료_RegS_워런트즉시행사_D형_즉시매도미확인_VERIFIED",
-      "detected_utc": "2026-10-30T00:07:34Z",
-      "summary": "[과거 공시 신규 발굴·지연 검증, 10/30 신규 공시 아님] 2026-10-19 17:25:06 EDT 접수 SEC 6-K 원문: Nexpu(DPU)가 10/14 비미국 투자자 대상 Regulation S 4,000만 유닛(유닛당 Class A 1주+1주 매수 워런트)을 유닛당 $0.70, 총 약 $28m에 계약하고 10/19 종결·대금 수령했다고 공시. 워런트 4,000만 개는 발행일부터 현금 행사 가능, 최초 행사가 $0.71, 3년 만기. 기발행 보통주 공급과 향후 행사 잠재 희석은 구분. D형(워런트 복합 공급 구조) 참고 분류이나 최신 O/S·float·실제 행사 수량·Reg S 재판매 제한/면제 경로·미국시장 즉시 매도 가능 물량 미확인; C형 활성 매도 물량으로 단정 금지. 1차 뉴스/거래량 포착 순위에 감점·배제·순위 변경 없음. 매수 신호 아님.",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1938865/000121390026110756/ea0309031-6k_nexpu.htm",
-      "verification": "VERIFIED"
-    },
     {
       "id": "NASDAQ7_EARLY-DAIC-NASDAQ_PANEL_CONDITIONAL_CONTINUED_LISTING-20261029T201500Z",
       "task": "NASDAQ 7.0 조기포착·사전공시 일정",
@@ -5500,6 +5489,17 @@
       "summary": "11월 30일 SEC 6-K 첨부자료: 12월 1일부터 최대 4개월간 최대 200만 달러 ADS 자사주 매입 승인. 기존 현금 사용 예정, 실제 매입 의무 없음. NYSE 상장. 최신 분봉, float/O/S, 잠재 희석 및 즉시 매도 공급 미확인.",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1509646/000119312526480751/feng-ex99_1.htm",
       "verification": "VERIFIED"
+    },
+    {
+      "id": "NASDAQ 7.0 조기포착·사전공시 일정|DAVI|TRADING_VOLUME_REVIEW|20261130T084057EST",
+      "task": "NASDAQ 7.0 조기포착·사전공시 일정",
+      "radar": "nasdaq7",
+      "ticker": "DAVI",
+      "category": "1차_거래량이상_회사조사요청",
+      "detected_utc": "2026-11-30T14:48:15Z",
+      "summary": "11월 30일 08:40:57 ET 6-K 관련 보도: 회사는 상장 첫날 기존 매도주주 약 44,000주 매도, 발행주식 2,500만주라고 밝히고 거래량 격차 및 결제 문제 조사 요청. 불법 공매도 확정 아님. 최신 분봉·RVOL·float·즉시매도 공급 미확인. SEC 원문 직접 대조 미완료.",
+      "source_url": "https://www.quantisnow.com/insight/sec-form-6-k-filed-by-davion-healthcare-plc-6809174",
+      "verification": "PROVISIONAL"
     }
   ]
 }
