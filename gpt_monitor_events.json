@@ -1,17 +1,6 @@
 {
-  "updated_utc": "2026-11-30T14:48:15Z",
+  "updated_utc": "2026-11-30T21:40:14Z",
   "events": [
-    {
-      "id": "NASDAQ7_EARLY-DAIC-NASDAQ_PANEL_CONDITIONAL_CONTINUED_LISTING-20261029T201500Z",
-      "task": "NASDAQ 7.0 조기포착·사전공시 일정",
-      "radar": "NASDAQ 7.0",
-      "ticker": "DAIC",
-      "category": "1차_뉴스_상장유지조건부허용_11월2일기한_이벤트관찰",
-      "detected_utc": "2026-10-30T00:22:17.065Z",
-      "summary": "2026-10-29 16:15 EDT SEC 8-K(Ex.99.1) 공시: DAIC는 10/28 Nasdaq 심리패널로부터 조건부 계속상장 허용 통보를 받았고 2026-11-02까지 Nasdaq Capital Market 이전 신청 필요. 10/09 Envoy 인수 완료와 자기자본 요건 회복을 언급. 조건부 허용이며 영구 상장 보장 아님. 1차 뉴스 신호로만 포착, 가격·거래량 미확인. 2차 별도: 인수대가 Series C 전환우선주 등 잠재 공급 구조 확인, 즉시 매도 가능 잔여물량·float·최신 O/S 미확인; A/B/C/D 최종 판정 보류.",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026113813/ea031012401ex99-1.htm",
-      "verification": "VERIFIED"
-    },
     {
       "id": "NASDAQ7_EARLY-NVCR-Q3_REVENUE_GUIDANCE_RAISE_FDA_Q4-20261029T110000Z",
       "task": "NASDAQ 7.0 조기포착·사전공시 일정",
@@ -5499,6 +5488,17 @@
       "detected_utc": "2026-11-30T14:48:15Z",
       "summary": "11월 30일 08:40:57 ET 6-K 관련 보도: 회사는 상장 첫날 기존 매도주주 약 44,000주 매도, 발행주식 2,500만주라고 밝히고 거래량 격차 및 결제 문제 조사 요청. 불법 공매도 확정 아님. 최신 분봉·RVOL·float·즉시매도 공급 미확인. SEC 원문 직접 대조 미완료.",
       "source_url": "https://www.quantisnow.com/insight/sec-form-6-k-filed-by-davion-healthcare-plc-6809174",
+      "verification": "PROVISIONAL"
+    },
+    {
+      "id": "NASDAQ 7.0 조기포착·사전공시 일정|SEER|ISSUER_TENDER_OFFER|20261130T125000Z",
+      "task": "NASDAQ 7.0 조기포착·사전공시 일정",
+      "radar": "nasdaq7",
+      "ticker": "SEER",
+      "category": "1차_자사주공개매수_D+30",
+      "detected_utc": "2026-11-30T21:40:14Z",
+      "summary": "11월 30일 07:50 ET 회사 발표 및 Schedule TO 사본 확인: 최대 4000만 달러 자사주 공개매수 개시, 주당 $2.05~2.35, 12월 29일 17:00 ET 종료 예정(연장·철회 가능). 11월 20일 Class A O/S 56,170,532주. 실제 매입 미완료, SEC 사이트 원문 직접 대조 미완료. 거래량 가속, float, 즉시 매도 공급 및 A/B/C/D 미확인.",
+      "source_url": "https://www.globenewswire.com/news-release/2026/11/30/3411851/0/en/seer-inc-announces-commencement-of-modified-dutch-auction-tender-offer-to-purchase-up-to-40-million-of-its-class-a-common-stock.html",
       "verification": "PROVISIONAL"
     }
   ]
