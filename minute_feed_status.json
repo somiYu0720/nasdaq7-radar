@@ -1,16 +1,16 @@
 {
-  "checked_utc": "2026-12-01T19:03:59.333512+00:00",
+  "checked_utc": "2026-12-01T19:06:07.783899+00:00",
   "checked": 403,
-  "success": 229,
+  "success": 251,
   "failed": {
     "GCDT": "volume field unavailable",
-    "KTTA": "insufficient positive-volume baseline",
     "REED": "insufficient positive-volume baseline",
+    "KTTA": "insufficient positive-volume baseline",
     "DUO": "insufficient positive-volume baseline",
-    "CREG": "insufficient completed bars",
+    "DTSS": "insufficient positive-volume baseline",
     "TAOP": "insufficient positive-volume baseline",
-    "EZGO": "insufficient positive-volume baseline",
-    "DTSS": "insufficient positive-volume baseline"
+    "CREG": "insufficient completed bars",
+    "EZGO": "insufficient positive-volume baseline"
   },
   "mode": "unofficial delayed/incomplete minute data",
   "fallback": "Toss recent quotes include price and 1m volume; RVOL unavailable without baseline"
