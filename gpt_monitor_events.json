@@ -2,17 +2,6 @@
   "updated_utc": "2026-11-30T21:40:14Z",
   "events": [
     {
-      "id": "중국계1.0뉴스사전공시일정감시-MCTA-NASDAQ_DELISTING_NOTICE-20261029T200500Z",
-      "task": "중국계 1.0 뉴스·사전공시 일정 감시",
-      "radar": "china1",
-      "ticker": "MCTA",
-      "category": "1차_거래소공식뉴스_11월9일상장폐지예정_거래정지_2차상장위험별도",
-      "detected_utc": "2026-10-30T02:05:58Z",
-      "summary": "2026-10-29 16:05 EDT 나스닥 공식 발표: Charming Medical Limited(MCTA)에 2026-11-09 나스닥 상장폐지 예정 통지. 회사가 나스닥 청문패널에 항소하면 일정이 변경될 수 있음. 2025-11-26 이후 거래정지 지속, 항소 해결 전 거래 불가. 확정 거래가능 종목·급등 전 매매 후보 아님; 1차 뉴스·일정 포착은 위험 감점 없이 독립 보존, 거래 가능성은 별도 표시. 최신 float/O/S/ATM/ELOC/Resale/PIPE/워런트/전환 및 즉시 매도 가능 공급 미확인, A/B/C/D 미분류. 2026-10-29 공식 거래소 발표 확인.",
-      "source_url": "https://www.nasdaq.com/press-release/charming-medical-limited-notified-anticipated-delisting-nasdaq-stock-market-2026-10",
-      "verification": "VERIFIED"
-    },
-    {
       "id": "중국계1.0뉴스사전공시일정감시-DOGZ-AMAZON_PET_MAT_TOP3_COMPANY_CLAIM-20261029T123000Z",
       "task": "중국계 1.0 뉴스·사전공시 일정 감시",
       "radar": "china1",
@@ -5499,6 +5488,17 @@
       "detected_utc": "2026-12-01T20:15:43Z",
       "summary": "8-K reports alternative cashless warrant exercises; 113,381,820 shares outstanding as of Nov 30.",
       "source_url": "https://www.sec.gov/Archives/edgar/data/2038439/000173112226001506/e8100_8-k.htm",
+      "verification": "VERIFIED"
+    },
+    {
+      "id": "NASDAQ 7.0 조기포착·사전공시 일정:BOLD:MERGER_SPECIAL_DIVIDEND:2026-12-01",
+      "task": "NASDAQ 7.0 조기포착·사전공시 일정",
+      "radar": "NASDAQ 7.0",
+      "ticker": "BOLD",
+      "category": "MERGER_SPECIAL_DIVIDEND",
+      "detected_utc": "2026-12-01T22:02:58Z",
+      "summary": "SEC 8-K: estimated $2.10–2.25 special dividend per share; record Dec 14, payment scheduled Dec 17, conditional on merger closing requirements.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1782303/000119312526482926/d16726d8k.htm",
       "verification": "VERIFIED"
     }
   ]
