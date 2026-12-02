@@ -2,17 +2,6 @@
   "updated_utc": "2026-12-02T01:38:15Z",
   "events": [
     {
-      "id": "NASDAQ7조기포착사전공시-INO-DAILY_PRICE_DROP_VOLUME_SPIKE_PDUFA_WATCH-20261029T200000Z",
-      "task": "NASDAQ 7.0 조기포착·사전공시 일정",
-      "radar": "nasdaq7",
-      "ticker": "INO",
-      "category": "1차_급락_대량거래_10월30일FDA일정관찰",
-      "detected_utc": "2026-10-30T02:13:18Z",
-      "summary": "[2026-10-29 미국 정규장 종가 사후 점검·실시간 아님] INO 종가 $0.7718(-16.89%), 거래량 9,642,419주로 10/28 4,569,019주 대비 약 2.11배(일간 전일비, 5분 RVOL 아님). 장중 저가 약 $0.61, 종가가 저가보다 높으나 연속 저점 방어·반등 확정 아님. INO-3107 2026-10-30 FDA 결정 목표일은 기존 등록 이벤트, 승인·거절 미확인; 이번 기록은 신규 급락+대량거래 후속 신호. 1차 급락 후 반등 관찰로 위험 감점 없음. 2차 최신 SEC/Float/O/S/ATM/ELOC/Resale/PIPE/워런트/전환·상장 위험, 잠재 희석 및 실제 즉시 매도 가능 공급 미확인, A/B/C/D 보류. 매수 신호 아님.",
-      "source_url": "https://stockanalysis.com/stocks/ino/history/",
-      "verification": "PROVISIONAL"
-    },
-    {
       "id": "NASDAQ7조기포착사전공시-SUPN-Q3_REVENUE_GROWTH_ONAPGO_EXCLUSIVITY-20261029T200500Z",
       "task": "NASDAQ 7.0 조기포착·사전공시 일정",
       "radar": "nasdaq7",
@@ -5500,6 +5489,17 @@
       "summary": "12월 1일 예비 투자설명서 사본: 보통주 또는 PFW와 워런트 공모 계획. 조건 충족 시 워런트당 최대 9주 무상 행사 가능. PFW 행사가 $0.001, 발행 후 즉시 행사 가능 조건. 공모 수량·가격·종결 및 실제 즉시 매도 공급 미확인. SEC 원문 직접 대조 미완료. 가격·분봉·RVOL 미확인, 1차 순위 변경 없음.",
       "source_url": "https://www.stocktitan.net/sec-filings/ZCMD/424b5-zhongchao-inc-prospectus-supplement-debt-securities-cd639361cf33.html",
       "verification": "PROVISIONAL"
+    },
+    {
+      "id": "NASDAQ7-VGAS-special-dividend-2026-12-01",
+      "task": "NASDAQ 7.0 조기포착·사전공시 일정",
+      "radar": "NASDAQ 7.0",
+      "ticker": "VGAS",
+      "category": "special_dividend",
+      "detected_utc": "2026-12-02T03:31:36Z",
+      "summary": "SEC 8-K: $0.54 Class A special cash dividend declared Nov 30; record Dec 14, expected payment Dec 18, 2026.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1841425/000162828026076490/vgasw-20261130.htm",
+      "verification": "VERIFIED"
     }
   ]
 }
