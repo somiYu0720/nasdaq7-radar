@@ -2,17 +2,6 @@
   "updated_utc": "2026-12-02T19:29:43Z",
   "events": [
     {
-      "id": "중국계1.0급등전신호-LHSW-THREE_DAY_PRICE_REBOUND-20261029T200000Z",
-      "task": "중국계 1.0 급등 전 신호",
-      "radar": "중국계 1.0",
-      "ticker": "LHSW",
-      "category": "1차_급락후반등_재점화관찰_3거래일연속상승_거래량감소_PROVISIONAL",
-      "detected_utc": "2026-10-30T02:21:24Z",
-      "summary": "[2026-10-29 미국 정규장 종가 사후 발견, 실시간 아님] LHSW는 10/26 종가 $3.87(-19.37%) 이후 10/27 $4.15(+7.24%), 10/28 $4.40(+6.02%), 10/29 $4.82(+9.55%)로 3거래일 연속 반등; 10/26 대비 +24.55%. 10/29 일간 거래량 20,290주로 10/28 25,666주보다 감소(약 0.79배), 10/27 94,624주보다 크게 감소. 1차 급락 후 반등/재점화 관찰, 거래량 2/3/5/10/30/50배 가속 및 5~15분 연속 가속·저점방어 확정 불가, 급등 전 선행 포착 아님. Toss 부분수집 10/30 04:32 KST 마지막 관측 $4.88, 이번 점검 현재가 미확인. 2차 별도: SEC 2026-09-04 6-K상 9/03 $11m 유닛 공모 종료, 유닛당 1주+워런트 3개, 발행 당시 워런트 행사가 $1.66·6개월 행사 가능 확인. 10/26 1:8 병합 이후 조정 워런트 조건·잔여량, 최신 float/O/S, ATM/ELOC/Resale/PIPE, 즉시 매도 가능한 잔여 공급 미확인; D형 요소 있으나 최종 A/B/C/D 보류. 공급/상장 위험은 1차 포착 순위에 미반영. 매수 적합성 판단 아님.",
-      "source_url": "https://stockanalysis.com/stocks/lhsw/history/",
-      "verification": "PROVISIONAL"
-    },
-    {
       "id": "NASDAQ7조기포착사전공시-WKHS-RHAELM_TERRAPOD_10M_SPEC_UNIT_CONTRACT-20261029T200100Z",
       "task": "NASDAQ 7.0 조기포착·사전공시 일정",
       "radar": "nasdaq7",
@@ -5499,6 +5488,17 @@
       "detected_utc": "2026-12-02T19:29:43Z",
       "summary": "12월 2일 SEC 6-K: 11월 30일 Aero Velocity 합병 종결, 대가 1억3500만 달러. 12월 1일 중국 기존 사업 매각. 합병 PFW 행사에는 주주승인 및 필요한 Nasdaq 승인 조건. 실제 즉시 매도 공급, float/O/S, 연속 분봉 미확인. StockTitan 지연 자료 상대 거래량 3007.3배, -9.92%; 별도 잠정 시세 신호. 중국 사업 철수에 따른 분류 재검토 필요.",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1821424/000121390026125734/ea0313873-6k_ucommune.htm",
+      "verification": "VERIFIED"
+    },
+    {
+      "id": "중국계 1.0 뉴스·사전공시 일정 감시|FOFO|PRIVATE_PLACEMENT|2026-12-02T19:00:01Z",
+      "task": "중국계 1.0 뉴스·사전공시 일정 감시",
+      "radar": "중국계 1.0",
+      "ticker": "FOFO",
+      "category": "PRIVATE_PLACEMENT",
+      "detected_utc": "2026-12-02T23:50:18Z",
+      "summary": "Dec 1 agreement for 1.5M Class A shares at $4, $6M gross; closing conditional and not independently confirmed; 12-month lockup after closing subject to company consent; no warrants or price reset in this agreement.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2060083/000121390026125878/ea0314240-6k_hang.htm",
       "verification": "VERIFIED"
     }
   ]
