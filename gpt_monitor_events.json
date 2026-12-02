@@ -1,17 +1,6 @@
 {
-  "updated_utc": "2026-12-02T00:42:54Z",
+  "updated_utc": "2026-12-02T01:38:15Z",
   "events": [
-    {
-      "id": "NASDAQ7조기포착사전공시-IOVA-DAILY_PRICE_DROP_VOLUME_SPIKE-20261029T200000Z",
-      "task": "NASDAQ 7.0 조기포착·사전공시 일정",
-      "radar": "nasdaq7",
-      "ticker": "IOVA",
-      "category": "1차_급락_대량거래_LABT형_반등관찰",
-      "detected_utc": "2026-10-30T02:13:18Z",
-      "summary": "[2026-10-29 미국 정규장 종가 사후 점검·실시간 아님] IOVA $9.56 종가, 전일 $14.81 대비 -35.45%, 일중 저가 $9.35, 거래량 약 5,900만 주로 전일 970.6만 주 대비 약 6.1배(일간 전일비, 5분 RVOL 아님). 10/29 07:00 EDT 발표 IOV-LUN-202 임상2상 비편평 비소세포폐암 ORR 24.6%(17/69) 뉴스는 이미 별도 이벤트 기록; 이번 건은 종가 기준 급락+대량거래 신규 후속 가격 신호. 1차 급락 후 반등 관찰, 저점 방어·실제 반등·5~15분 가속 미확인. 2차 최신 SEC/Float/O/S/ATM/ELOC/Resale/PIPE/워런트/전환·상장 위험, 잠재 희석과 실제 즉시 매도 가능한 잔여 공급 미확인; A/B/C/D 보류. 1차 위험 감점·순위 재정렬 없음. 매수 신호 아님.",
-      "source_url": "https://stockanalysis.com/stocks/iova/history/",
-      "verification": "PROVISIONAL"
-    },
     {
       "id": "NASDAQ7조기포착사전공시-INO-DAILY_PRICE_DROP_VOLUME_SPIKE_PDUFA_WATCH-20261029T200000Z",
       "task": "NASDAQ 7.0 조기포착·사전공시 일정",
@@ -5500,6 +5489,17 @@
       "summary": "12월 1일 SEC 8-K: 2027년 상반기 CPPD 임상2상 개시 계획. 회사 예상 현금 런웨이 2029년까지. 임상 결과나 FDA 승인 아님. 최신 분봉 및 공급 미확인.",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1534120/000153412026000059/avtx-20261201.htm",
       "verification": "VERIFIED"
+    },
+    {
+      "id": "중국계 1.0 뉴스·사전공시 일정 감시|ZCMD|PRELIMINARY_424B5|2026-12-01",
+      "task": "중국계 1.0 뉴스·사전공시 일정 감시",
+      "radar": "china1",
+      "ticker": "ZCMD",
+      "category": "2차_예비공모_워런트",
+      "detected_utc": "2026-12-02T01:38:15Z",
+      "summary": "12월 1일 예비 투자설명서 사본: 보통주 또는 PFW와 워런트 공모 계획. 조건 충족 시 워런트당 최대 9주 무상 행사 가능. PFW 행사가 $0.001, 발행 후 즉시 행사 가능 조건. 공모 수량·가격·종결 및 실제 즉시 매도 공급 미확인. SEC 원문 직접 대조 미완료. 가격·분봉·RVOL 미확인, 1차 순위 변경 없음.",
+      "source_url": "https://www.stocktitan.net/sec-filings/ZCMD/424b5-zhongchao-inc-prospectus-supplement-debt-securities-cd639361cf33.html",
+      "verification": "PROVISIONAL"
     }
   ]
 }
