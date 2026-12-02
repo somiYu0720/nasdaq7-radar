@@ -1,13 +1,14 @@
 {
-  "checked_utc": "2026-12-02T16:41:33.304986+00:00",
+  "checked_utc": "2026-12-02T16:43:42.681031+00:00",
   "checked": 409,
-  "success": 265,
+  "success": 259,
   "failed": {
-    "GCDT": "volume field unavailable",
     "ARCI": "insufficient completed bars",
+    "GCDT": "volume field unavailable",
+    "DTSS": "insufficient positive-volume baseline",
     "TAOP": "insufficient positive-volume baseline",
-    "CHNR": "insufficient completed bars",
     "CREG": "insufficient completed bars",
+    "CHNR": "insufficient completed bars",
     "DXF": "insufficient positive-volume baseline"
   },
   "mode": "unofficial delayed/incomplete minute data",
