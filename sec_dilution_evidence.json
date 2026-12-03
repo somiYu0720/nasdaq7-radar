@@ -1,5 +1,5 @@
 {
-  "checked_utc": "2026-12-02T11:00:11.599259+00:00",
+  "checked_utc": "2026-12-03T15:08:35.535023+00:00",
   "method": "SEC filing text keyword screening; not legal verification",
   "tickers": {
     "ARCI": {
@@ -261,6 +261,24 @@
     "REED": {
       "status": "EVIDENCE_FOUND",
       "evidence": [
+        {
+          "category": "WARRANT",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1140215/000149315226055017/form424b3.htm",
+          "form": "424B3",
+          "excerpt": "held by the selling stockholders, the selling stockholder may not exercise such warrants to the extent such exercise would cause such selling stockholder, together with its affiliates and attribution parties, to beneficially own a number of common shares which would exceed 4."
+        },
+        {
+          "category": "CONVERTIBLE",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1140215/000149315226055017/form424b3.htm",
+          "form": "424B3",
+          "excerpt": "y be adversely affected by, the rights of the holders of shares of our Series A convertible preferred stock and any other series of preferred stock that we may designate and issue in the future. Pursuant to that certain Shareholders Agreement, dated as of May 2"
+        },
+        {
+          "category": "RESALE",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1140215/000149315226055017/form424b3.htm",
+          "form": "424B3",
+          "excerpt": "r,” or “us”) common stock, par value $0.0001 per share (“common stock”), by the selling stockholder listed in this prospectus or its permitted transferees, issued in a private placement (the “Private Placement”) pursuant to a securities purchase agreement ent"
+        },
         {
           "category": "WARRANT",
           "source_url": "https://www.sec.gov/Archives/edgar/data/1140215/000149315226054004/forms-3.htm",
@@ -1254,14 +1272,27 @@
       "supply_review_reason": "공시 원문에서 해당 키워드 미검출; 위험 없음 의미 아님"
     },
     "ANTX": {
-      "status": "SEC_SUBMISSIONS_FETCHED",
-      "evidence": [],
+      "status": "EVIDENCE_FOUND",
+      "evidence": [
+        {
+          "category": "ATM",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1880438/000119312526485474/nov_2026_offering_424b5_.htm",
+          "form": "424B5",
+          "excerpt": "f common stock that we may sell pursuant to an open market sale agreement (the “Sales Agreement”) with Jefferies LLC (“Jefferies”), dated April 9, 2026. As of the date of this prospectus supplement, we may sell up to $71.7 million of common stock pursuant"
+        },
+        {
+          "category": "WARRANT",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1880438/000119312526485474/nov_2026_offering_424b5_.htm",
+          "form": "424B5",
+          "excerpt": "ase 1,754,388 shares of our common stock. The purchase price of each pre-funded warrant is $5.12999, and the exercise price of each pre-funded warrant will equal $0.00001 per share. This prospectus supplement also relates to the offering of the shares of our common stock issua"
+        }
+      ],
       "errors": [],
       "supply_type": null,
       "immediately_sellable_supply": null,
       "classification_level": "REVIEW_CANDIDATE_NOT_VERIFIED",
-      "supply_review_candidate": null,
-      "supply_review_reason": "공시 원문에서 해당 키워드 미검출; 위험 없음 의미 아님"
+      "supply_review_candidate": "D",
+      "supply_review_reason": "워런트·전환·ELOC 문구 검토 필요; 행사 조건·리셋·현재 유효성 미확인"
     },
     "APRE": {
       "status": "SEC_SUBMISSIONS_FETCHED",
@@ -1470,12 +1501,6 @@
           "source_url": "https://www.sec.gov/Archives/edgar/data/1512762/000110465926103241/tm2623944-1_424b5.htm",
           "form": "424B5",
           "excerpt": "per share in this offering. The exercise or settlement of outstanding warrants, convertible notes and equity awards, or sale of shares under our employee stock purchase plan, would also result in further dilution of your investment. The actual number of sh"
-        },
-        {
-          "category": "ATM",
-          "source_url": "https://www.sec.gov/Archives/edgar/data/1512762/000110465926103239/tm2623944-2_424b3.htm",
-          "form": "424B3",
-          "excerpt": "rsedes the information contained therein. On November 8, 2022 we entered into a sales agreement (the “Sales Agreement”) with Cowen and Company, LLC (the “Agent”), as amended on May 15, 2023 and September 11, 2023, which was assigned to TD Securities (USA)"
         }
       ],
       "errors": [],
@@ -1742,6 +1767,12 @@
     "FLYE": {
       "status": "EVIDENCE_FOUND",
       "evidence": [
+        {
+          "category": "CONVERTIBLE",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1975940/000121390026125688/ea0313888-8k_flyegroup.htm",
+          "form": "8-K",
+          "excerpt": "le 5635(d), the issuance of Common Stock, Pre-Funded Warrants, Common Warrants, Convertible Notes with a variable conversion price, shares of Common Stock issuable upon exercise of the Warrants or conversion of the Convertible Notes, and certain provisions"
+        },
         {
           "category": "ATM",
           "source_url": "https://www.sec.gov/Archives/edgar/data/1975940/000121390026117613/ea0311310-s1_flyegroup.htm",
