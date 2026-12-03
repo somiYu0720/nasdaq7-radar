@@ -2,17 +2,6 @@
   "updated_utc": "2026-12-03T06:20:41Z",
   "events": [
     {
-      "id": "중국계1.0급등전신호-AXG-POST_SPLIT_OVERNIGHT_FURTHER_DROP-20261030T032136Z",
-      "task": "중국계 1.0 급등 전 신호",
-      "radar": "중국계 1.0",
-      "ticker": "AXG",
-      "category": "1차_급락후반등관찰_병합후추가급락_비연속표본_PROVISIONAL",
-      "detected_utc": "2026-10-30T03:24:38.292Z",
-      "summary": "[지연·비연속 토스 수집 표본, 실시간 감시 아님] 2026-10-29 미국 정규장부터 1:200 주식병합 조정 거래한 AXG: 2026-10-30 04:37:18 KST 저장 관측가 $3.64(표시 분봉 3,535주)→12:21:36 KST $3.20(표시 분봉 30주), 비연속 표본 간 약 -12.09%; 기존 00:14:17 KST $4.05 대비 약 -20.99%. 병합 이전 $0.02~$0.03 구간과 비교하지 않음. 1차 가격 이상·추가 급락으로 급락 후 반등 관찰, 실제 반등·저점 방어·5~15분 연속 가속·정규 거래량 RVOL 2/3/5/10/30/50배 미확인. 2차 독립 SEC 2026-10-22 424B5상 최대 $50m ATM 등록 경로(C형 요소) 및 전환증권(D형 요소) 확인, 실제 ATM 매도량·즉시 매도 가능 잔여 공급·최신 float/O/S 미확인, A/B/C/D 최종 유형 보류. 희석·상장 위험은 1차 순위에 영향 없음. 기존 10/29 주식병합 공시 및 02:24 가격 급락 기록과 구별되는 후속 가격 표본; 매수 신호 아님.",
-      "source_url": "https://github.com/somiYu0720/nasdaq7-radar/blob/main/toss_history.json",
-      "verification": "PROVISIONAL"
-    },
-    {
       "id": "NASDAQ7조기포착사전공시-TCBS-SJCB_DEFINITIVE_CASH_MERGER-20261029T223900Z",
       "task": "NASDAQ 7.0 조기포착·사전공시 일정",
       "radar": "NASDAQ7.0",
@@ -5499,6 +5488,17 @@
       "detected_utc": "2026-12-03T09:49:23Z",
       "summary": "12월 2일 Lanchuang 지분 100% 인수 종결, $260m 증권 대가. 62.5m주 발행 및 $178.75m 조건부 전환채($1.30, 최대 137.5m주). Reg S 1년 유통 제한, 연간 실적 조건 및 9.99% 보유 제한. 즉시 매도 가능 공급 및 최신 분봉 미확인.",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1956166/000149315226054911/form6-k.htm",
+      "verification": "VERIFIED"
+    },
+    {
+      "id": "중국계 1.0 뉴스·사전공시 일정 감시|JEM|MOU|2026-12-03T11:20:08Z",
+      "task": "중국계 1.0 뉴스·사전공시 일정 감시",
+      "radar": "중국계 1.0",
+      "ticker": "JEM",
+      "category": "MOU",
+      "detected_utc": "2026-12-03T16:24:37Z",
+      "summary": "Lingcrest Ltd.와 의류 공급망 투자펀드 설립 검토 비구속 MOU 체결. 펀드 규모 및 투자금 미확정.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2018222/000149315226055133/form6-k.htm",
       "verification": "VERIFIED"
     }
   ]
