@@ -2,17 +2,6 @@
   "updated_utc": "2026-12-03T06:20:41Z",
   "events": [
     {
-      "id": "NASDAQ7조기포착사전공시-TCBK-FHB_MERGER_SHAREHOLDER_APPROVAL-20261029T230000Z",
-      "task": "NASDAQ 7.0 조기포착·사전공시 일정",
-      "radar": "nasdaq7",
-      "ticker": "TCBK",
-      "category": "1차_MA_주주승인완료_종결미확정_뉴스관찰",
-      "detected_utc": "2026-10-30T03:22:24Z",
-      "summary": "2026-10-29 19:00 EDT First Hawaiian(FHB)·TriCo Bancshares(TCBK) 공동 공식 발표: FHB의 TCBK 인수에 필요한 양사 주주승인 모두 확보. 기존 2026-07-12 합병계약의 신규 후속 이정표이며 실제 합병 종결은 아직 아님(2026년 말 종결 예상, 나머지 조건 충족 필요). 2026-09-16 SEC 424B3상 TCBK 1주당 FHB 2.095주 교환, FHB 신규 발행 약 6710만 주 추정(2026-09-11 기준), 발행·매도 완료 물량 아님. 10/29 주주총회 투표 결과 SEC 8-K 원문은 이번 점검에서 확인되지 않아 PROVISIONAL. 최신 가격·거래량 2/3/5/10/30/50배·5~15분 연속가속·저점방어 미확인, 급등 전/진행/급락 후 반등/재점화 가격 기반 분류 보류. 2차 잠재 신규주식 공급과 실제 즉시 매도 가능한 물량 구분, 최신 float/O/S·ATM/ELOC/Resale/PIPE/워런트/전환·상장 위험·A/B/C/D 최종 분류 미확인. 2차 위험으로 1차 포착 순위 감점·후보 삭제 없음. 매수 신호 아님.",
-      "source_url": "https://www.globenewswire.com/news-release/2026/10/29/3391964/0/en/first-hawaiian-inc-and-trico-bancshares-announce-shareholder-approvals-of-acquisition.html",
-      "verification": "PROVISIONAL"
-    },
-    {
       "id": "중국계1.0급등전신호-AXG-POST_SPLIT_OVERNIGHT_FURTHER_DROP-20261030T032136Z",
       "task": "중국계 1.0 급등 전 신호",
       "radar": "중국계 1.0",
@@ -5500,6 +5489,17 @@
       "summary": "12월 2일 6-K 사본 및 회사 발표: 180일 비독점 시장 탐색 계약, 자본 약정 및 확정 주문 없음. 공개 자료 12월 2일 종가 대비 상승률 127.7%, 연속 분봉 및 공급 미확인. SEC 사이트 직접 대조 미완료.",
       "source_url": "https://www.advfn.com/stock-market/NASDAQ/JEM/stock-news/99824145/form-6-k-report-of-foreign-issuer-rules-13a-16",
       "verification": "PROVISIONAL"
+    },
+    {
+      "id": "중국계 1.0 뉴스·사전공시 일정 감시|PMA|LANCHUANG_MA_CLOSING|2026-12-02T13:00:00Z",
+      "task": "중국계 1.0 뉴스·사전공시 일정 감시",
+      "radar": "china1",
+      "ticker": "PMA",
+      "category": "MA_CLOSING",
+      "detected_utc": "2026-12-03T09:49:23Z",
+      "summary": "12월 2일 Lanchuang 지분 100% 인수 종결, $260m 증권 대가. 62.5m주 발행 및 $178.75m 조건부 전환채($1.30, 최대 137.5m주). Reg S 1년 유통 제한, 연간 실적 조건 및 9.99% 보유 제한. 즉시 매도 가능 공급 및 최신 분봉 미확인.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1956166/000149315226054911/form6-k.htm",
+      "verification": "VERIFIED"
     }
   ]
 }
