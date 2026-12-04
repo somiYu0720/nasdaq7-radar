@@ -1,17 +1,6 @@
 {
-  "updated_utc": "2026-12-04T02:24:52Z",
+  "updated_utc": "2026-12-04T03:57:24Z",
   "events": [
-    {
-      "id": "NASDAQ7조기포착사전공시-ASPE_IPO_PRICED_FIRST_TRADE_EXPECTED-20261030T021200Z",
-      "task": "NASDAQ 7.0 조기포착·사전공시 일정",
-      "radar": "NASDAQ7.0",
-      "ticker": "ASPE",
-      "category": "IPO",
-      "detected_utc": "2026-10-30T04:41:28.812Z",
-      "summary": "[2026-10-29 22:12 EDT Aspen Neuroscience 공식 발표] 신규 IPO 가격 주당 $15.00, 신주 9,375,000주, 예상 총모집액 약 $140.6m(비용 차감 전). 인수단 30일 초과배정 선택권 최대 1,406,250주. NASDAQ ASPE 2026-10-30 거래 개시 예상, 11/02 공모 종결 예정·아직 실제 거래 개시 및 종결 미확인. 1차 IPO 거래개시 임박 뉴스 이벤트로만 포착, 과거 분봉·가격·거래량 가속 2/3/5/10/30/50배·저점방어·가격기반 급등전/진행/급락후반등/재점화 분류 미확인. 2차: 신주 9,375,000주 및 초과배정 가능 1,406,250주는 공모 예정 공급과 옵션이며, 현재 시장 즉시 매도 가능 잔량·최신 O/S/Float·기타 ATM/ELOC/Resale/PIPE·워런트/전환 미확인, A/B/C/D 보류. SEC S-1/EFFECT 원문 직접 대조 미완료로 PROVISIONAL. 공급 위험은 1차 순위 감점/삭제 없음. 매수 신호 아님.",
-      "source_url": "https://www.globenewswire.com/news-release/2026/10/30/3391995/0/en/aspen-neuroscience-announces-pricing-of-initial-public-offering.html",
-      "verification": "PROVISIONAL"
-    },
     {
       "id": "NASDAQ7조기포착사전공시-BBTX_UPSIZED_IPO_PRICED_FIRST_TRADE_EXPECTED-20261030T001500Z",
       "task": "NASDAQ 7.0 조기포착·사전공시 일정",
@@ -5499,6 +5488,17 @@
       "detected_utc": "2026-12-04T02:24:52Z",
       "summary": "12월 3일 SEC 8-K: Slate 합병 관련 신주 발행 및 지배권 변경 주주 승인. 12월 11일 조건부 종결 예상, 12월 10일 특별배당 지급대행기관 송금 예정. 1:10~1:80 병합 승인, 비율 미확정. 최신 분봉·RVOL·float·즉시 매도 공급 미확인. 합병 종결 아님.",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1680581/000119312526486988/d182662d8k.htm",
+      "verification": "VERIFIED"
+    },
+    {
+      "id": "중국계 1.0 뉴스·사전공시 일정 감시|FTFT|CHANGSHIDA_ACQUISITION_CLOSED|2026-12-03",
+      "task": "중국계 1.0 뉴스·사전공시 일정 감시",
+      "radar": "china1",
+      "ticker": "FTFT",
+      "category": "1차_M&A_종결",
+      "detected_utc": "2026-12-04T03:57:24Z",
+      "summary": "12월 3일 SEC 8-K: 11월 30일 Changshida 지분 20% 인수 종결, 총 4400만 위안(약 $6.46m), 현금 4000만 위안 및 제한부 신주 493,062주 발행 완료(Reg S). 즉시 매도 가능 공급·float/O/S·기타 희석·분봉/RVOL 미확인. 공시 시각 미확인으로 날짜 기반 중복 키 사용.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1066923/000121390026126486/ea0314283-8k_future.htm",
       "verification": "VERIFIED"
     }
   ]
