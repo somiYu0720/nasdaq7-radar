@@ -2,28 +2,6 @@
   "updated_utc": "2026-12-04T07:17:15Z",
   "events": [
     {
-      "id": "NASDAQ7조기포착사전공시-YFOR-HOSPITALITY_ROBOTS_24M_COMMERCIAL_DEPLOYMENT-20261029T201000Z",
-      "task": "NASDAQ 7.0 조기포착·사전공시 일정",
-      "radar": "NASDAQ 7.0",
-      "ticker": "YFOR",
-      "category": "확정 상업계약·로봇 배치",
-      "detected_utc": "2026-10-30T05:15:45.303Z",
-      "summary": "[2026-10-29 16:10 EDT 발행사 보도 신규 발굴] YYForce는 싱가포르 Novotel/Mercure 호텔 2곳에 자율 서비스 로봇 11대를 배치한다고 발표. 24개월 상업계약으로, 10/13 초기 MOU 이후 후속 단계. 계약금액·확정 매출 및 실제 가동률 미공개. 1차 뉴스·이벤트 신호만 포착, 가격/거래량 가속·저점방어·급등 전 여부 미확인. 2차 최신 SEC 6-K·O/S·float·ATM/ELOC/PIPE/Resale·워런트/전환·즉시매도가능 공급 미확인, A/B/C/D 보류. 1차 위험 감점·삭제 없음. SEC 원문 직접 대조 미완료로 PROVISIONAL.",
-      "source_url": "https://www.nasdaq.com/press-release/yyforce-deploys-11-commercial-hospitality-robots-novotel-mercure-singapore-stevens",
-      "verification": "PROVISIONAL"
-    },
-    {
-      "id": "NASDAQ7조기포착사전공시-MMSI-SOLOPACE_ACQUISITION_CLOSED_10Q_DISCLOSURE-20261029T200300Z",
-      "task": "NASDAQ 7.0 조기포착·사전공시 일정",
-      "radar": "NASDAQ 7.0",
-      "ticker": "MMSI",
-      "category": "M&A 종결·SEC 10-Q",
-      "detected_utc": "2026-10-30T05:15:45.303Z",
-      "summary": "[2026-10-29 16:03 EDT 발행사 발표, 10/29 SEC 10-Q 원문 대조] Merit Medical은 2026-10-13 Solo Pace 잔여 지분을 인수해 100% 자회사로 편입. SEC 10-Q Subsequent Events: 현금 선급 $45m(운전자본 조정 가능) 및 기존 대출 원리금 $2.5m 상계; 기존 보유지분 약 18%. 10/29에 새로 종결된 거래가 아닌 과거 종결의 당일 발표. 1차 M&A 뉴스만 독립 포착, 가격·거래량 가속 및 급등 전 여부 미확인. 2차 Float/O/S/ATM/ELOC/PIPE/Resale/워런트/전환·즉시매도 가능 공급 미확인, A/B/C/D 보류. 현금 인수대금 자체는 신규주식 즉시공급 증거 아님. 위험으로 1차 순위 변경/삭제 없음. 매수 신호 아님.",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/856982/000085698226000052/mmsi-20260930x10q.htm",
-      "verification": "VERIFIED"
-    },
-    {
       "id": "중국계1.0뉴스사전공시일정감시-SOHU-Q3_2026_EARNINGS_SCHEDULE-20261030T050000Z",
       "task": "중국계 1.0 뉴스·사전공시 일정 감시",
       "radar": "china1",
@@ -5500,6 +5478,28 @@
       "summary": "12월 3일 SEC 6-K: 12월 1일 태국 Feixiaohao 상표 및 관련 지식재산권 인수 계약. 기존 플랫폼 지분 100% 인수 LOI와 범위 다름. 신주 대가 관련 공급 및 실제 발행, 분봉/RVOL 미확인.",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1789299/000149315226055286/form6-k.htm",
       "verification": "VERIFIED"
+    },
+    {
+      "task": "중국계 1.0 뉴스·사전공시 일정 감시",
+      "radar": "중국계 1.0",
+      "ticker": "GFAI",
+      "detected_utc": "2026-12-04T09:05:37Z",
+      "verification": "VERIFIED",
+      "category": "ACQUISITION_AGREEMENT_LEYO",
+      "summary": "Nov 30 announced agreement to subscribe for 60% of Leyo for C$800,000 cash at closing; closing conditional. 795,000 shares are Leyo shares, not GFAI shares.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1804469/000121390026126517/ea031448101ex99-1.htm",
+      "id": "중국계 1.0 뉴스·사전공시 일정 감시|GFAI|ACQUISITION_AGREEMENT_LEYO|2026-12-03T22:15:20Z"
+    },
+    {
+      "task": "중국계 1.0 뉴스·사전공시 일정 감시",
+      "radar": "중국계 1.0",
+      "ticker": "GFAI",
+      "detected_utc": "2026-12-04T09:05:37Z",
+      "verification": "VERIFIED",
+      "category": "ROBOT_PROTOTYPE",
+      "summary": "Dec 3 announced completion of Muyan AI companion robot engineering prototype; testing, production preparation and commercialization planning remain.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1804469/000121390026126517/ea031448101ex99-2.htm",
+      "id": "중국계 1.0 뉴스·사전공시 일정 감시|GFAI|ROBOT_PROTOTYPE|2026-12-03T22:15:20Z"
     }
   ]
 }
