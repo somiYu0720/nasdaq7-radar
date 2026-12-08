@@ -1,17 +1,6 @@
 {
-  "updated_utc": "2026-12-05T02:29:52Z",
+  "updated_utc": "2026-12-08T00:15:51Z",
   "events": [
-    {
-      "id": "NASDAQ7조기포착사전공시-FSLR-Q3_2026_GUIDANCE_CUT_500M_BUYBACK-20261029T200300Z",
-      "task": "NASDAQ 7.0 조기포착·사전공시 일정",
-      "radar": "nasdaq7",
-      "ticker": "FSLR",
-      "category": "EARNINGS_GUIDANCE_BUYBACK",
-      "detected_utc": "2026-10-30T08:54:03Z",
-      "summary": "[2026-10-29 16:02 EDT 발행사 공식 3Q26 실적 발표, SEC 8-K 제3자 재게시 확인·SEC 원문 직접 대조 미완료] First Solar 3Q26 매출 $1.23bn(-23% YoY), EPS $5.30(+25%), 조정 EBITDA $744m(+11%). 연간 매출 가이던스 기존 $4.9~5.2bn에서 $4.6~4.9bn으로 하향, 연간 판매량 전망 17.0~18.2GW→16.0~17.0GW 하향. 이사회 최대 $500m 자사주 매입 승인, 실제 매입 실행·규모 미확인(의무 없음, 만기 없음). 1차 뉴스/실적/이벤트 신호만 평가하며 혼재된 긍정·부정 뉴스로 무조건 상승 호재 단정 금지. 최신 가격·거래량 2/3/5/10/30/50배·5~15분 가속·저점방어·가격기반 포착 유형 미확인. 2차 최신 float/O/S·ATM/ELOC/Resale/PIPE·워런트/전환·잠재 희석 및 실제 즉시 매도 공급 미확인, A/B/C/D 보류. 2차 위험은 1차 감점·순위변경·삭제에 사용하지 않음. 매수 신호 아님.",
-      "source_url": "https://www.nasdaq.com/press-release/first-solar-inc-announces-third-quarter-2026-financial-results-updates-guidance-and",
-      "verification": "PROVISIONAL"
-    },
     {
       "id": "중국계1.0급등전신호-FNGR-DAILY_VOLUME_5DAY_10X_PRICE_LAG-20261029T200000Z",
       "task": "중국계 1.0 급등 전 신호",
@@ -5500,6 +5489,17 @@
       "summary": "SEC 6-K: 2026-12-03 Bloom Apex 5% acquisition agreement, $80 million all-stock consideration at $1.1724 per ADS equivalent; closing conditional.",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1991605/000121390026126863/ea0314545-6k_yimutian.htm",
       "verification": "VERIFIED"
+    },
+    {
+      "id": "NASDAQ 7.0 조기포착·사전공시 일정|PPBT|OFFERING_PRICING|2026-12-07T20:10:00Z",
+      "task": "NASDAQ 7.0 조기포착·사전공시 일정",
+      "radar": "nasdaq7",
+      "ticker": "PPBT",
+      "category": "2차_공모가격확정_D+7",
+      "detected_utc": "2026-12-08T00:15:51Z",
+      "summary": "12월 7일 15:10 ET 회사 발표: 4,333,334 ADS 공모가 $0.75, 총 $3.25m, C/D 워런트 각 4,333,334 ADS, 행사가 $0.85, 발행 후 즉시 행사 가능. 12월 9일 조건부 종결 예정. 실제 발행 및 매도 미확인. SEC 예비 F-1 확인, 최종 투자설명서 미대조. 1차 순위 변경 없음.",
+      "source_url": "https://www.globenewswire.com/news-release/2026/12/07/3416813/0/en/purple-biotech-announces-pricing-of-3-25-million-public-offering.html",
+      "verification": "PROVISIONAL"
     }
   ]
 }
