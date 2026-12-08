@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-12-08T00:32:04.107723+00:00",
+  "updated_utc": "2026-12-08T11:18:09.530116+00:00",
   "source": "toss_live.json snapshots; noncontinuous",
   "records": {
     "cn1-LHSW-sales-contract-20261019T160700Z": {
@@ -8422,6 +8422,24 @@
       "ticker": "PPBT",
       "radar": "nasdaq7",
       "detected_utc": "2026-12-08T00:15:51Z",
+      "entry_price_usd": null,
+      "entry_time_utc": null,
+      "status": "NO_ENTRY_PRICE",
+      "outcomes": {}
+    },
+    "중국계 1.0 뉴스·사전공시 일정 감시|ZCMD|share_consolidation_vote|2026-12-04": {
+      "ticker": "ZCMD",
+      "radar": "중국계 1.0",
+      "detected_utc": "2026-12-08T03:39:21Z",
+      "entry_price_usd": null,
+      "entry_time_utc": null,
+      "status": "NO_ENTRY_PRICE",
+      "outcomes": {}
+    },
+    "NASDAQ 7.0 조기포착·사전공시 일정|CDT|convertible_note_amendment_warrant|2026-12-07T21:46:52Z": {
+      "ticker": "CDT",
+      "radar": "nasdaq7",
+      "detected_utc": "2026-12-08T05:33:13Z",
       "entry_price_usd": null,
       "entry_time_utc": null,
       "status": "NO_ENTRY_PRICE",
