@@ -2,17 +2,6 @@
   "updated_utc": "2026-12-08T00:15:51Z",
   "events": [
     {
-      "id": "중국계1.0급등전신호-FNGR-DAILY_VOLUME_5DAY_10X_PRICE_LAG-20261029T200000Z",
-      "task": "중국계 1.0 급등 전 신호",
-      "radar": "china1",
-      "ticker": "FNGR",
-      "category": "1차_거래량선행_정규장5일평균약10배_시간외급등진행관찰",
-      "detected_utc": "2026-10-30T09:30:54.817Z",
-      "summary": "[2026-10-29 미국 정규장 종료 16:00 EDT 기준, 10/30 사후 발굴] FingerMotion(FNGR) StockAnalysis 일별 시세 기준 10/29 정규장 거래량 22,950,211주, 직전 5거래일(10/22·23·26·27·28) 평균 2,117,353주 대비 약 10.84배, 전일 2,909,466주 대비 약 7.89배. 종가 $0.1427(-2.59%)로 정규장 가격 상승은 동반되지 않은 거래량 선행/가격 지연형; 10/29 19:37 EDT 표시 시간외 $0.1740(+21.93% vs 종가)로 이후 급등 진행 관찰. 10/30 현재/프리장 시세, 5~15분 연속 가속·저점 방어·실시간 RVOL 미확인. 데이터 제공업체별 10/29 거래량 불일치(StockAnalysis 22.95m, Investing.com 약 24.72m)로 거래량 배수는 잠정값이며 공식 거래소 원자료 미대조. 기존 10/27 GENIUSPark JV 및 10/29 16:30 EDT BlueFlare 비구속적 사업결합 조건서 뉴스는 이미 별도 기록되어 중복 등록하지 않음; 본 기록은 독립적인 10/29 정규장 거래량 10배 신호만 신규 등록. 2차: 10/15 SEC 10-Q(8/31 기준) O/S 85,162,686주(현재 아님), 2025년 ATM 최대 $50m, 2026년 5·8월 전환사채, 8월 4,092,993주 워런트 및 8/31 기준 6,708,611주 미행사 PFW(9/2 행사 공시) 확인. 잠재 희석 D형 요소 및 ATM/Resale 공급 가능성 존재하나 10/29 실제 매각·즉시 매도가능 잔량, 최신 float/O/S, C형 활성 여부 미확인; A/B/C/D 최종 분류 보류. 위험으로 1차 포착 감점/순위변경/삭제 없음. 가격과 거래량은 과거 일별/시간외 표본이며 매수 신호 아님. SEC 원문: https://www.sec.gov/Archives/edgar/data/1602409/000149315226047254/form10-q.htm",
-      "source_url": "https://stockanalysis.com/stocks/fngr/history/",
-      "verification": "PROVISIONAL"
-    },
-    {
       "id": "NASDAQ7조기포착사전공시-NRXP-FDA_ANDA_APPROVAL-20261030T110000Z",
       "task": "NASDAQ 7.0 조기포착·사전공시 일정",
       "radar": "nasdaq7",
@@ -5499,6 +5488,17 @@
       "detected_utc": "2026-12-08T00:15:51Z",
       "summary": "12월 7일 15:10 ET 회사 발표: 4,333,334 ADS 공모가 $0.75, 총 $3.25m, C/D 워런트 각 4,333,334 ADS, 행사가 $0.85, 발행 후 즉시 행사 가능. 12월 9일 조건부 종결 예정. 실제 발행 및 매도 미확인. SEC 예비 F-1 확인, 최종 투자설명서 미대조. 1차 순위 변경 없음.",
       "source_url": "https://www.globenewswire.com/news-release/2026/12/07/3416813/0/en/purple-biotech-announces-pricing-of-3-25-million-public-offering.html",
+      "verification": "PROVISIONAL"
+    },
+    {
+      "id": "중국계 1.0 뉴스·사전공시 일정 감시|ZCMD|share_consolidation_vote|2026-12-04",
+      "task": "중국계 1.0 뉴스·사전공시 일정 감시",
+      "radar": "중국계 1.0",
+      "ticker": "ZCMD",
+      "category": "share_consolidation_vote",
+      "detected_utc": "2026-12-08T03:39:21Z",
+      "summary": "12월 4일 6-K 재게시 자료: 12월 15일 09:00 ET 주주총회에서 누적 2:1~1000:1 주식병합 권한 표결 예정. 승인 및 시행 미확정.",
+      "source_url": "https://www.stocktitan.net/sec-filings/ZCMD/6-k-zhongchao-inc-current-report-foreign-issuer-0b9458096e92.html",
       "verification": "PROVISIONAL"
     }
   ]
