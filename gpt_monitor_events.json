@@ -2,17 +2,6 @@
   "updated_utc": "2026-12-09T22:32:17Z",
   "events": [
     {
-      "id": "NASDAQ7조기포착사전공시-ABOS-ALTITUDE_AD_PHASE2_PRIMARY_ENDPOINT_FAILED-20261030T110000Z",
-      "task": "NASDAQ 7.0 조기포착·사전공시 일정",
-      "radar": "nasdaq7",
-      "ticker": "ABOS",
-      "category": "1차_임상2상실패_급락후반등관찰_신규결과",
-      "detected_utc": "2026-10-30T12:32:09Z",
-      "summary": "[2026-10-30 07:00 EDT 발표, SEC 8-K 07:06 EDT 원문 확인] Acumen Pharmaceuticals(ABOS) ALTITUDE-AD 알츠하이머 치료제 sabirnetug 임상 2상 18개월 iADRS 1차 평가변수 두 용량 모두 미달, 주요 2차 평가변수도 통계적 유의성 미달. 회사는 개발 중단 및 현금보존·전략적 대안 검토 계획. 10/26 기존 기록의 '11월 결과 예정'이 실제 10/30 조기 발표로 변경된 신규 결과. 1차 급락·대량거래/급락 후 반등 관찰(반등 확인 아님): StockTitan Argus 15분 지연 표본 -77.91%, $0.51, 공급업체 RVOL 3902.8x 표기이나 기준/공식 거래소 미대조로 2/3/5/10/30/50배 공식 확정 불가; 5~15분 연속 가속·저점 방어 미확인. 2차 SEC 10/26 S-3 최대 $500m 및 10/28 16:00 EDT EFFECT 확인, 잠재 발행능력과 실제 매도는 별개; 실제 424B5 판매·ATM/PIPE/ELOC/Resale/워런트/전환·즉시매도 공급·최신 float/O/S 미확인, A/B/C/D 최종 보류. 공급/상장 위험으로 1차 감점·순위변경·삭제 없음. 매수 신호 아님.",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1576885/000162828026068425/abos-20261030.htm",
-      "verification": "VERIFIED"
-    },
-    {
       "id": "NASDAQ7조기포착사전공시-ALLR-FIRST_CLIA_LAB_SERVICES_COMMERCIAL_AGREEMENT-20261030T114500Z",
       "task": "NASDAQ 7.0 조기포착·사전공시 일정",
       "radar": "nasdaq7",
@@ -5500,6 +5489,17 @@
       "summary": "회사 발표: 3천만 달러 비구속 투자 조건서, 실사 및 본계약 조건부. 발행 조건 및 즉시 매도 공급 미확인.",
       "source_url": "https://finance.yahoo.com/healthcare/articles/xchange-tec-inc-announces-proposed-130000469.html",
       "verification": "PROVISIONAL"
+    },
+    {
+      "id": "중국계 1.0 뉴스·사전공시 일정 감시|HUHU|EGM_NOTICE|2026-12-09T02:00:15Z",
+      "task": "중국계 1.0 뉴스·사전공시 일정 감시",
+      "radar": "china1",
+      "ticker": "HUHU",
+      "category": "EGM_NOTICE",
+      "detected_utc": "2026-12-09T23:32:18Z",
+      "summary": "SEC 6-K 접수 목록에서 임시주주총회 소집통지 및 위임장 첨부 확인. 총회 날짜·안건·희석 및 즉시 매도 가능 공급 미확인; 첨부 원문 접근 실패.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1945415/000121390026127818/0001213900-26-127818-index.htm",
+      "verification": "VERIFIED"
     }
   ]
 }
