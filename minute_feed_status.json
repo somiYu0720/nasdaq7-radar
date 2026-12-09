@@ -1,11 +1,26 @@
 {
-  "checked_utc": "2026-12-09T13:06:05.391787+00:00",
+  "checked_utc": "2026-12-09T13:09:02.514442+00:00",
   "checked": 446,
-  "success": 132,
+  "success": 138,
   "failed": {
-    "ARCI": "insufficient completed bars",
-    "GCDT": "volume field unavailable",
-    "CREG": "insufficient completed bars"
+    "ARQT": "The read operation timed out",
+    "GCDT": "The read operation timed out",
+    "ARCI": "The read operation timed out",
+    "ARBB": "The read operation timed out",
+    "LABT": "The read operation timed out",
+    "PRSO": "The read operation timed out",
+    "GERN": "The read operation timed out",
+    "SMR": "The read operation timed out",
+    "KTTA": "The read operation timed out",
+    "REED": "The read operation timed out",
+    "UUUU": "The read operation timed out",
+    "POLA": "The read operation timed out",
+    "CYTK": "The read operation timed out",
+    "IONQ": "The read operation timed out",
+    "LUCD": "The read operation timed out",
+    "CREG": "The read operation timed out",
+    "ISPC": "The read operation timed out",
+    "DXF": "The read operation timed out"
   },
   "mode": "unofficial delayed/incomplete minute data",
   "fallback": "Toss recent quotes include price and 1m volume; RVOL unavailable without baseline"
