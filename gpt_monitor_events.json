@@ -2,17 +2,6 @@
   "updated_utc": "2026-12-09T22:32:17Z",
   "events": [
     {
-      "id": "중국계1.0급등전신호-AXG-POST_SPLIT_NEW_LOW_SAMPLED-20261030T125623Z",
-      "task": "중국계 1.0 급등 전 신호",
-      "radar": "china1",
-      "ticker": "AXG",
-      "category": "1차_병합후추가급락_신규저가관측_급락후반등관찰_PROVISIONAL",
-      "detected_utc": "2026-10-30T12:56:23Z",
-      "summary": "[2026-10-30 21:56:23 KST 토스 비연속 관측, 신규 후속 가격 신호] AXG는 2026-10-29 1:200 병합 조정 거래 이후 10/30 20:24:39 KST $2.68(표시 분봉 10주)→21:03:56 KST $2.61(표시 분봉 961주)→21:56:23 KST $2.37(표시 분봉 23주)로 하락. 20:24 대비 -11.57%, 21:03 대비 -9.20%; 21:56 관측가는 기존 20:33 KST 등록의 $2.68보다 낮은 후속 가격. 1차 가격 급락 신호만 독립 등록, '급락 후 반등 관찰' 분류(저점 방어·실제 반등 확인 아님). 비연속 스냅샷이고 최근 표시 분봉 23주로 거래량 2/3/5/10/30/50배 가속·5~15분 연속 가속·정규 RVOL 및 체결 유동성은 미확인. 이는 실시간 감시나 확정 매수 신호가 아님. 2차 별도: 기존 2026-10-22 SEC 424B5 최대 $50m ATM 및 과거 선급구매/전환 관련 구조로 잠재 C/D 요소가 있으나 실제 당일 ATM 매각, 즉시 매도 가능 물량, 최신 float/O/S·ELOC/Resale/PIPE/워런트 잔량·A/B/C/D 최종 판정 미확인. 공급·상장 위험은 1차 포착 순위 감점·재정렬·삭제에 사용하지 않음. SEC 원문 https://www.sec.gov/Archives/edgar/data/1959224/000121390026111765/ea0306901-424b5_solowin.htm",
-      "source_url": "https://github.com/somiYu0720/nasdaq7-radar/blob/main/toss_history.json",
-      "verification": "PROVISIONAL"
-    },
-    {
       "id": "NASDAQ7조기포착사전공시-IDAI-GHANA_AFCAS_EXCLUSIVE_TECH_SUBCONTRACT-20261030T130700Z",
       "task": "NASDAQ 7.0 조기포착·사전공시 일정",
       "radar": "nasdaq7",
@@ -5499,6 +5488,17 @@
       "detected_utc": "2026-12-10T03:05:08Z",
       "summary": "Company announces proposed $400 million common stock offering plus up to $60 million underwriter option; price and closing not confirmed.",
       "source_url": "https://www.globenewswire.com/news-release/2026/12/09/3418731/0/en/mbx-biosciences-announces-proposed-public-offering-of-400-million-of-common-stock.html",
+      "verification": "VERIFIED"
+    },
+    {
+      "id": "NASDAQ 7.0 조기포착·사전공시 일정|CTOR|financing_closing|2026-12-09T21:48Z",
+      "task": "NASDAQ 7.0 조기포착·사전공시 일정",
+      "radar": "NASDAQ 7.0",
+      "ticker": "CTOR",
+      "category": "financing_closing",
+      "detected_utc": "2026-12-10T09:05:09Z",
+      "summary": "December 9 financing closing: $4M equity and $3M debt; 7,130,125 immediately exercisable PFW shares and 14,260,250 common warrant shares subject to shareholder approval.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1851484/000121390026128067/ea0314700-8k_citius.htm",
       "verification": "VERIFIED"
     }
   ]
