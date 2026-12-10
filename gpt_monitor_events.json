@@ -2,17 +2,6 @@
   "updated_utc": "2026-12-09T22:32:17Z",
   "events": [
     {
-      "id": "NASDAQ7조기포착사전공시-ALLR-FIRST_CLIA_LAB_SERVICES_COMMERCIAL_AGREEMENT-20261030T114500Z",
-      "task": "NASDAQ 7.0 조기포착·사전공시 일정",
-      "radar": "nasdaq7",
-      "ticker": "ALLR",
-      "category": "1차_첫상업계약_거래량증가_급등진행관찰",
-      "detected_utc": "2026-10-30T12:32:09Z",
-      "summary": "[2026-10-30 07:45 EDT 회사 보도] Allarity Therapeutics(ALLR) 유럽 바이오기업과 미국 정밀종양학 진단 관련 개발·검증·실험실 서비스 첫 유상 상업계약 발표. 계약금액·최소 매출 미공개, 후속 반복 매출은 성공적 검증 이후 가능성이지 확정 아님. StockTitan Argus 15분 지연 표본 +9.45%, $0.97, 상대거래량 약 4.8배(공급업체 자체 지표·공식 거래소 미대조), 급등 진행 관찰로 잠정 분류. 5~15분 연속 가속·저점 방어·실시간 체결 미확인. 2차 최신 SEC 원문/float/O/S·ATM/ELOC/Resale/PIPE·워런트·전환·상장 위험 및 잠재 희석/실제 즉시 매도 공급 미확인, A/B/C/D 보류. 위험으로 1차 감점·순위변경·삭제 없음, 매수 신호 아님.",
-      "source_url": "https://www.stocktitan.net/news/ALLR/allarity-therapeutics-secures-first-commercial-agreement-under-new-aage4tmgdk16.html",
-      "verification": "PROVISIONAL"
-    },
-    {
       "id": "NASDAQ7조기포착사전공시-IMNM-EMA_VALIDATES_VAREGACESTAT_MAA-20261030T113000Z",
       "task": "NASDAQ 7.0 조기포착·사전공시 일정",
       "radar": "nasdaq7",
@@ -5500,6 +5489,17 @@
       "summary": "SEC 6-K 접수 목록에서 임시주주총회 소집통지 및 위임장 첨부 확인. 총회 날짜·안건·희석 및 즉시 매도 가능 공급 미확인; 첨부 원문 접근 실패.",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1945415/000121390026127818/0001213900-26-127818-index.htm",
       "verification": "VERIFIED"
+    },
+    {
+      "id": "중국계 1.0 뉴스·사전공시 일정 감시|FAMI|AFTERHOURS_VOLUME_CRASH|2026-12-09T22:24:00Z",
+      "task": "중국계 1.0 뉴스·사전공시 일정 감시",
+      "radar": "china1",
+      "ticker": "FAMI",
+      "category": "AFTERHOURS_VOLUME_CRASH",
+      "detected_utc": "2026-12-10T02:32:21Z",
+      "summary": "12월 9일 17:24 ET 외부 시장자료: 애프터마켓 -83.5%, 5,770만 주, $0.37. 출처별 종가 불일치, 급락 원인 및 SEC 공급 미확인. 공시가 아닌 시세 관측 시각을 키로 사용.",
+      "source_url": "https://marketchameleon.com/reports/afterhourstrading",
+      "verification": "PROVISIONAL"
     }
   ]
 }
