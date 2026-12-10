@@ -1,17 +1,6 @@
 {
-  "updated_utc": "2026-12-10T20:32:17Z",
+  "updated_utc": "2026-12-10T22:05:08Z",
   "events": [
-    {
-      "id": "중국계1.0뉴스사전공시일정감시-AXG-POST_SPLIT_NEW_LOW_SAMPLED-20261030T133339Z",
-      "task": "중국계 1.0 뉴스·사전공시 일정 감시",
-      "radar": "china1",
-      "ticker": "AXG",
-      "category": "1차_병합후추가급락_신규관측저가_급락후반등관찰_PROVISIONAL",
-      "detected_utc": "2026-10-30T13:34:48Z",
-      "summary": "[2026-10-30 22:33:39 KST GitHub Toss 부분수집 비연속 가격 관측] Solowin Holdings(AXG) 2026-10-29 1:200 주식병합 조정 거래 후 10/30 21:56:23 KST 기존 관측 $2.37 → 22:33:39 KST 신규 관측 $2.13(표시 1분봉 1525주, 해당 봉 저가 $2.13)로 약 -10.13% 추가 하락. 20:24:39 KST $2.68 대비 약 -20.52%. 서로 다른 시점의 저장 표본으로 실제 연속 5~15분 거래량 가속·정규 RVOL 2/3/5/10/30/50배·저점방어·반등은 미확인. 1차 가격 급락 신호로 '급락 후 반등 관찰' 유지(반등 확정·매수 신호 아님). 2차 별도: 10/22 SEC 424B5의 최대 $50m ATM과 기존 전환성 구조는 잠재 C/D 공급 요소이나 당일 ATM 실제 매도·즉시 매도 가능 물량·최신 float/O/S 및 A/B/C/D 최종 유형 미확인. 공급·상장 위험으로 1차 포착 순위 감점·재정렬·삭제 없음. SEC 기존 공시: https://www.sec.gov/Archives/edgar/data/1959224/000121390026111765/ea0306901-424b5_solowin.htm",
-      "source_url": "https://github.com/somiYu0720/nasdaq7-radar/blob/main/toss_live.json",
-      "verification": "PROVISIONAL"
-    },
     {
       "id": "중국계1.0뉴스사전공시일정감시-JG-MODELLIX_COMFYUI_INTEGRATION-20261030T110000Z",
       "task": "중국계 1.0 뉴스·사전공시 일정 감시",
@@ -5499,6 +5488,17 @@
       "detected_utc": "2026-12-10T21:05:08Z",
       "summary": "Oxford Finance secured loan agreement up to $175M; $20M initial funding expected Dec 10, remaining draws conditional or discretionary.",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1806952/000119312526492746/d178954d8k.htm",
+      "verification": "VERIFIED"
+    },
+    {
+      "id": "NASDAQ 7.0 조기포착·사전공시 일정|MYSZ|M&A|2026-12-10",
+      "task": "NASDAQ 7.0 조기포착·사전공시 일정",
+      "radar": "NASDAQ 7.0",
+      "ticker": "MYSZ",
+      "category": "M&A",
+      "detected_utc": "2026-12-10T22:05:08Z",
+      "summary": "Definitive agreement to acquire Guardian Autonomy Solutions; closing conditional. Up to 19.99% of pre-split outstanding shares as consideration, staged capital contributions of at least $800,000 to target. SEC filing date verified; exact acceptance time unconfirmed.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1211805/000149315226056148/form8-k.htm",
       "verification": "VERIFIED"
     }
   ]
