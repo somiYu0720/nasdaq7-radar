@@ -2,17 +2,6 @@
   "updated_utc": "2026-12-10T22:05:08Z",
   "events": [
     {
-      "id": "중국계1.0급등전신호-MKDW-POST_RECOVERY_INTRADAY_REDROP_SAMPLED-20261030T144152Z",
-      "task": "중국계 1.0 급등 전 신호",
-      "radar": "china1",
-      "ticker": "MKDW",
-      "category": "1차_가격급락_반등후재하락_급락후반등관찰_비연속토스표본_PROVISIONAL",
-      "detected_utc": "2026-10-30T14:50:11Z",
-      "summary": "[2026-10-30 23:50 KST 점검, 저장 시세의 비연속 표본] MKDWELL Tech(MKDW) 10/30 22:44:12 KST $0.1842(표시 1분봉 5,064주)→23:35:16 $0.1810(387주)→23:41:52 $0.1606(표시 진행 중 1분봉 26,658주). 23:35 대비 -11.27%, 22:44 대비 -12.81%의 후속 재하락. 마지막 표시 분봉은 O/L $0.1538, H/C $0.1606이므로 분봉 내 반등은 보이나 지속적 저점 방어·추세 반전 확정 아님. 23:49:32 KST 수집 갱신 당시 마지막 거래 시각은 23:41:52 KST로 약 7분 40초 경과; 현재가·실시간 감시로 주장하지 않음. 비연속 분봉 거래량을 공식 RVOL 2/3/5/10/30/50배 또는 연속 5~15분 가속으로 해석하지 않음. 1차 '급락 후 반등 관찰' 신호로 기존 10/28~29 반등/급락 기록과 구분되는 10/30 후속 재하락만 추가. 2차 SEC 2026-09-11 424B5 원문상 최대 $100m ATM 가능 경로 확인(잠재 C형 요소), 9/9 기준 O/S 34,198,442주 및 비계열 보유 7,643,831주, 기존 워런트 존재. 최신 Float/O/S·ATM 실제 매각/잔여한도·ELOC/Resale/PIPE·전환·워런트 행사 및 실제 즉시 매도 가능 공급 미확인, 최종 A/B/C/D 판정 보류. ATM 계약만으로 당일 하락 원인을 확정하지 않으며 위험으로 1차 감점·순위변경·삭제 없음. SEC 원문: https://www.sec.gov/Archives/edgar/data/1991332/000149315226042406/form424b5.htm ; 관측 출처: https://github.com/somiYu0720/nasdaq7-radar/blob/main/toss_live.json 및 toss_history.json. 매수 신호 아님.",
-      "source_url": "https://github.com/somiYu0720/nasdaq7-radar/blob/main/toss_live.json",
-      "verification": "PROVISIONAL"
-    },
-    {
       "id": "중국계1.0뉴스사전공시일정감시-LUD-AI_DATA_QUANT_55PCT_DEFINITIVE_SPA_SIGNED-20261030T130000Z",
       "task": "중국계 1.0 뉴스·사전공시 일정 감시",
       "radar": "china1",
@@ -5499,6 +5488,17 @@
       "detected_utc": "2026-12-11T01:05:09Z",
       "summary": "12월 10일 SEC 8-K: FDA 의견을 반영한 HALO Clarity 불면증 핵심 임상 프로토콜 및 Curavit 업무범위 계약 변경 발표. FDA 승인이나 임상 성공 확정 아님.",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626013313/nexalintech_8k.htm",
+      "verification": "VERIFIED"
+    },
+    {
+      "id": "NASDAQ 7.0 조기포착·사전공시 일정|ALLR|FINANCING|2026-12-10T21:05:43Z",
+      "task": "NASDAQ 7.0 조기포착·사전공시 일정",
+      "radar": "NASDAQ 7.0",
+      "ticker": "ALLR",
+      "category": "FINANCING",
+      "detected_utc": "2026-12-11T05:05:07Z",
+      "summary": "SEC 8-K: $2.169M convertible preferred placement closed Dec 7; conversion restricted until reverse split; proceeds held in escrow; shareholder meeting by Dec 31.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1860657/000121390026128398/ea0314818-8k_allarity.htm",
       "verification": "VERIFIED"
     }
   ]
