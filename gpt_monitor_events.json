@@ -2,17 +2,6 @@
   "updated_utc": "2026-12-10T22:05:08Z",
   "events": [
     {
-      "id": "NASDAQ7조기포착사전공시-ABOS-POST_TRIAL_FAILURE_THIRD_LEG_DROP-20261030T142141Z",
-      "task": "NASDAQ 7.0 조기포착·사전공시 일정",
-      "radar": "nasdaq7",
-      "ticker": "ABOS",
-      "category": "1차_임상실패후_추가급락_급락후반등관찰_비연속토스가격표본",
-      "detected_utc": "2026-10-30T14:23:00Z",
-      "summary": "[2026-10-30 23:21:41 KST GitHub Toss 부분수집, 기존 10/30 07:00 EDT 임상2상 실패 발표 및 앞서 등록된 21:56 급락과 구별되는 후속 가격 신호] 22:22:06 KST $0.3491(기존 등록 포착기 기록) → 22:48:23 KST $0.3271(이전 GitHub toss_history.json 표본, 표시 분봉 거래량 151,481주) → 23:21:41 KST $0.30065(최신 toss_live.json 표본, 표시 분봉 거래량 66,079주), 22:22 대비 -13.88%, 22:48 대비 -8.09%. 10/29 정규장 종가 $2.29 대비 약 -86.87%이나 전일 종가는 별도 외부 자료 기준. 비연속 시점 표본이며 실시간 체결 가능가·5~15분 연속 가속·공식 RVOL 2/3/5/10/30/50배·저점 방어·반등 확정 아님. 1차 급락 후 반등 관찰(반등 확정 아님)로 유지, 2차 기존 SEC 10/26 S-3 최대 $500m 및 10/28 EFFECT로 잠재 C형 요소 존재하나 실제 금일 매도·최신 float/O/S·ATM/ELOC/Resale/PIPE/워런트/전환·즉시 매도가능 공급 및 최종 A/B/C/D 미확인. 공급·상장 위험은 1차 감점/재정렬/삭제에 사용하지 않음. 거래소 원시 분봉 직접 미대조로 PROVISIONAL, 매수 신호 아님.",
-      "source_url": "https://github.com/somiYu0720/nasdaq7-radar/blob/main/toss_live.json",
-      "verification": "PROVISIONAL"
-    },
-    {
       "id": "중국계1.0급등전신호-MKDW-POST_RECOVERY_INTRADAY_REDROP_SAMPLED-20261030T144152Z",
       "task": "중국계 1.0 급등 전 신호",
       "radar": "china1",
@@ -5499,6 +5488,17 @@
       "detected_utc": "2026-12-11T00:32:18Z",
       "summary": "2026-12-10 SEC 6-K: Autozi Chifu 잔여 20% 인수 종결, 간접 지분 100%. 대가 1,500만 달러 전환채 3건, 6/12/24개월 후 순차 전환 가능, 현금 지급 없음.",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1959726/000149315226056179/form6-k.htm",
+      "verification": "VERIFIED"
+    },
+    {
+      "id": "NASDAQ 7.0 조기포착·사전공시 일정|NXL|CLINICAL_AGREEMENT|2026-12-10T14:35:15Z",
+      "task": "NASDAQ 7.0 조기포착·사전공시 일정",
+      "radar": "NASDAQ 7.0",
+      "ticker": "NXL",
+      "category": "CLINICAL_AGREEMENT",
+      "detected_utc": "2026-12-11T01:05:09Z",
+      "summary": "12월 10일 SEC 8-K: FDA 의견을 반영한 HALO Clarity 불면증 핵심 임상 프로토콜 및 Curavit 업무범위 계약 변경 발표. FDA 승인이나 임상 성공 확정 아님.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626013313/nexalintech_8k.htm",
       "verification": "VERIFIED"
     }
   ]
