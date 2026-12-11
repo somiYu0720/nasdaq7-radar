@@ -2,17 +2,6 @@
   "updated_utc": "2026-12-11T13:32:19Z",
   "events": [
     {
-      "id": "중국계1.0급등전신호-POM-POST_RECOVERY_SHARP_DROP_SAMPLED-20261030T160555Z",
-      "task": "중국계 1.0 급등 전 신호",
-      "radar": "china1",
-      "ticker": "POM",
-      "category": "1차_급락_반등후재급락_급락후반등관찰_비연속토스표본",
-      "detected_utc": "2026-10-30T16:06:48Z",
-      "summary": "[2026-10-31 01:06 KST 점검, GitHub Toss 비연속 저장 표본] POMDOCTOR(POM) 2026-10-31 00:27:24 KST $1.69(표시 1분봉 198주) → 01:05:55 KST $1.41(표시 1분봉 6,645주), 약 -16.57% 후속 급락. 같은 최신 표시 봉의 저가 $1.35, 고가 $1.43, 종가/관측가 $1.41로 봉 내 저점 대비 약 +4.44% 가격 회복이 관측되나 지속적 저점 방어·반등 확정 아님. 10/30 23:39:07 KST $1.75 대비 -19.43%. 10/21 ADS 종료/보통주 전환 및 10대1 병합 이후 동일 주식기준 가격 표본끼리 비교. 비연속 수집이므로 표시 1분 거래량 차이를 공식 RVOL 2/3/5/10/30/50배·5~15분 연속 가속으로 확정하지 않음. 1차 가격 이상 신호로 기존 10/28~29 POM 급락·반등 이벤트와 별개인 10/30 미국 본장 후속 급락을 독립 등록, '급락 후 반등 관찰' (매수 신호 아님). 2차 SEC 2026-10-19 6-K에서 ADS 종료·10대1 주식병합 계획 확인, 10/09 6-K에서 상장유지 결정·이의신청 경로 확인. 최신 float/O/S·ATM/ELOC/Resale/PIPE/워런트/전환, 잠재 희석과 실제 즉시 매도 가능한 공급 모두 최신 상태 미확인, A/B/C/D 최종 판정 보류. SEC 문서가 당일 급락 원인이나 즉시 매도 증거는 아님. 2차 위험으로 1차 감점·순위 재정렬·삭제 없음. 가격 원시 거래소 자료 미대조로 PROVISIONAL. SEC: https://www.sec.gov/Archives/edgar/data/1877971/000121390026110501/ea0308609-6k_pomdoctor.htm",
-      "source_url": "https://github.com/somiYu0720/nasdaq7-radar/blob/main/toss_live.json",
-      "verification": "PROVISIONAL"
-    },
-    {
       "id": "중국계1.0급등전신호-SGLY-POST_SPIKE_SHARP_REVERSAL_SAMPLED-20261030T160428Z",
       "task": "중국계 1.0 급등 전 신호",
       "radar": "china1",
@@ -5499,6 +5488,17 @@
       "detected_utc": "2026-12-11T13:32:19Z",
       "summary": "12월 11일 SEC 6-K 및 회사 발표: 9월 말 종료 반기 매출 1,890만 달러(+56.9%), 순이익 480만 달러(전년 290만 달러 적자), 총자산 6억8790만 달러. 미감사 실적. 가격·RVOL·최신 float 및 즉시 매도 공급 미확인. 1차 순위와 공급 위험 분리.",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1682241/000121390026128650/ea0313230-6k_metalpha.htm",
+      "verification": "VERIFIED"
+    },
+    {
+      "id": "NASDAQ 7.0 조기포착·사전공시 일정|SLNH|JV_LEASE|2026-12-11T12:30:18Z",
+      "task": "NASDAQ 7.0 조기포착·사전공시 일정",
+      "radar": "NASDAQ 7.0",
+      "ticker": "SLNH",
+      "category": "JV_LEASE",
+      "detected_utc": "2026-12-11T15:05:08Z",
+      "summary": "Dorothy 3 JV closed; 10-year lease signed with ChronoScale subsidiary, approximately $1.053 billion base rent at JV level; Soluna owns 49%.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/64463/000149315226056297/ex99-1.htm",
       "verification": "VERIFIED"
     }
   ]
