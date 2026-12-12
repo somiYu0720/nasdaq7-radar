@@ -2,28 +2,6 @@
   "updated_utc": "2026-12-12T09:32:18Z",
   "events": [
     {
-      "id": "NASDAQ7조기포착사전공시-GPRE-45Z_TAX_CREDIT_TRANSFER_AGREEMENT-20261030T120000Z",
-      "task": "NASDAQ 7.0 조기포착·사전공시 일정",
-      "radar": "nasdaq7",
-      "ticker": "GPRE",
-      "category": "1차_확정사업계약_45Z세액공제이전_현금유입예정",
-      "detected_utc": "2026-10-30T16:52:19Z",
-      "summary": "[2026-10-30 08:00 EDT 발행사 보도자료] Green Plains(GPRE)는 2026년 생산분 45Z 청정연료 생산 세액공제 이전 계약 체결 발표. 기본 이전 예정액 $250m, 추가 포함 최대 $325m(추가 $30m 옵션 별도), 2026년 상반기 발생분에 대한 $140m 현금은 2026년 4분기 수령 예정이며 잔여는 규정 준수·실제 공제 발생·종결 조건 충족 후 2027년 상반기 수익화 예정. 계약 체결은 사실이나 $140m 입금 완료·전액 현금 수령·매출 확정 아님. 1차 강한 확정 사업/자금유입 예정 이벤트만 독립 평가, 희석·상장 위험으로 순위 감점/삭제 없음. 가격·5분 RVOL 2/3/5/10/30/50배·5~15분 연속 가속·저점방어 및 급등 전/진행/급락후반등/재점화 가격기반 분류 미확인. 2차 당일 SEC 원문 대조 미완료, 최신 float/O/S, ATM/ELOC/Resale/PIPE/워런트/전환, 잠재 희석·실제 즉시 매도 가능 공급 및 A/B/C/D 분류 보류. 회사 공식 보도만 확인해 PROVISIONAL, 매수 신호 아님.",
-      "source_url": "https://www.businesswire.com/news/home/20261030889914/en/",
-      "verification": "PROVISIONAL"
-    },
-    {
-      "id": "NASDAQ7조기포착사전공시-LUCD-RVOL5_2P48-20261030T164500Z",
-      "task": "NASDAQ 7.0 조기포착·사전공시 일정",
-      "radar": "nasdaq7",
-      "ticker": "LUCD",
-      "category": "1차_5분상대거래량2.48배_재점화관찰_잠정",
-      "detected_utc": "2026-10-30T16:52:19Z",
-      "summary": "[2026-10-30 12:45 EDT 저장 5분봉, GitHub data.json 16:51:40 UTC 갱신] 관심종목 LUCD 5분 상대거래량 rvol5=2.48, 포착기 REVIEW. 직전 거래량 양수인 완료 5분봉 12개 평균 대비 자체 지표로 동시간대 보정·거래소 원시자료 대조는 아님. 기존 10/28 5.95배·10/29 4.60배 기록과 다른 10/30 분봉 신규 이상거래이며 '재점화 관찰'로 유지하되 재상승 확정 아님. GitHub Toss 2026-10-31 01:50:41 KST 비연속 가격 표본 $0.4187, 표시 1분봉 거래량 1,601주; 12:45 EDT 5분봉과 동시 시세 아님. 연속 5~15분 가속·저점방어·급등 전/진행/반등 가격기반 분류 미확인. 2차 최신 SEC, float/O/S, ATM/ELOC/Resale/PIPE/워런트/전환·상장 위험, 잠재 희석·즉시 매도 가능 공급 및 A/B/C/D 판정 미확인. 위험에 따른 1차 감점·재정렬·삭제 없음. 공식 시세 미대조로 PROVISIONAL, 매수 신호 아님.",
-      "source_url": "https://github.com/somiYu0720/nasdaq7-radar/blob/main/data.json",
-      "verification": "PROVISIONAL"
-    },
-    {
       "id": "중국계1.0급등전신호-AURE-POST_DROP_SHARP_PRICE_REBOUND_SAMPLED-20261030T171541Z",
       "task": "중국계 1.0 급등 전 신호",
       "radar": "china1",
@@ -5499,6 +5477,28 @@
       "detected_utc": "2026-12-12T09:32:18Z",
       "summary": "12월 9일 나스닥 최저 호가 요건 회복 통지, 12월 10일 발표. 해당 미달 사안 종료. 기타 상장 요건 및 공급 위험 미확인.",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1804469/000121390026128969/ea031526501ex99-1.htm",
+      "verification": "VERIFIED"
+    },
+    {
+      "id": "중국계 1.0 뉴스·사전공시 일정 감시|MATH|earnings|2026-12-11",
+      "task": "중국계 1.0 뉴스·사전공시 일정 감시",
+      "radar": "중국계 1.0",
+      "ticker": "MATH",
+      "category": "earnings",
+      "summary": "2026-12-11 반기 실적 발표: 매출 1,890만 달러(+56.9%), 순이익 480만 달러로 흑자 전환.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1682241/000121390026128650/ea031323001ex99-2.htm",
+      "detected_utc": "2026-12-12T10:32:17Z",
+      "verification": "VERIFIED"
+    },
+    {
+      "id": "중국계 1.0 뉴스·사전공시 일정 감시|TROO|shelf_registration|2026-12-11",
+      "task": "중국계 1.0 뉴스·사전공시 일정 감시",
+      "radar": "중국계 1.0",
+      "ticker": "TROO",
+      "category": "shelf_registration",
+      "summary": "2026-12-11 F-3 최대 1억 달러 증권 등록 신청. 효력 발생 및 실제 발행 미확인.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1412095/000110465926136572/tm2630151d2_f3.htm",
+      "detected_utc": "2026-12-12T10:32:17Z",
       "verification": "VERIFIED"
     }
   ]
