@@ -1,17 +1,6 @@
 {
-  "updated_utc": "2026-12-12T09:32:18Z",
+  "updated_utc": "2026-12-12T18:05:08Z",
   "events": [
-    {
-      "id": "중국계1.0급등전신호-AURE-POST_DROP_SHARP_PRICE_REBOUND_SAMPLED-20261030T171541Z",
-      "task": "중국계 1.0 급등 전 신호",
-      "radar": "china1",
-      "ticker": "AURE",
-      "category": "1차_급락후가격급반등_재점화관찰_비연속토스표본_PROVISIONAL",
-      "detected_utc": "2026-10-30T17:49:05Z",
-      "summary": "[2026-10-31 02:49 KST 점검, GitHub Toss 비연속 표본] Aurelion(AURE) 2026-10-31 01:52:26 KST 관측가 $0.9633(표시 1분봉 거래량 39주)에서 02:15:41 KST $1.10(표시 1분봉 거래량 7,417주)로 약 +14.19% 가격 회복(관측 간격 23분 15초). 마지막 표시 분봉 O/L $1.04, H/C $1.10. 앞서 2026-10-30 23:01:31 KST $1.05→01:52:26 KST $0.9633으로 약 -8.26% 하락한 뒤 회복. 1차 가격 이상 및 급락 후 반등 관찰/재점화 가능성만 독립 포착. 비연속 관측으로 거래량 2/3/5/10/30/50배 공식 RVOL, 연속 5~15분 가속, 지속 저점 방어, 상승 추세 확정 불가. 02:15:41 KST 이후 시세는 미확인. 2차 기존 2026-10-22 SEC 6-K에 Antalpha Capital (HK)와 Class B 신주 952,381주, 주당 $2.10, 약 $2m 인수계약 확인(종결 여부 미확인); 기존 2026-09-30 O/S 34,664,562주 및 PFW 2,222,224주·Class B 워런트 800,000주 관련 과거 검증 기록 존재. 잠재 B형 대기·D형 복합 요소와 실제 즉시 매도 가능 공급을 분리: 현재 잔여 워런트/PFW, 최신 Float/O/S, ATM/ELOC/Resale/PIPE 및 실제 매도 가능한 공급량과 최종 A/B/C/D 유형은 미확인/보류. 과거 자금조달 공시는 새 뉴스가 아니며 가격 회복의 원인으로 단정하지 않음. 공급 위험으로 1차 감점·순위변경·삭제 없음. 거래소 원시 체결 미대조 PROVISIONAL, 매수 신호 아님. SEC: https://www.sec.gov/Archives/edgar/data/1765850/000121390026111718/ea0309381-6k_aurelion.htm",
-      "source_url": "https://github.com/somiYu0720/nasdaq7-radar/blob/main/toss_live.json",
-      "verification": "PROVISIONAL"
-    },
     {
       "id": "NASDAQ7조기포착사전공시-CURR-TRANGLO_SPA_REINSTATED_PROPOSED_100PCT_SALE-20261030T120000Z",
       "task": "NASDAQ 7.0 조기포착·사전공시 일정",
@@ -5499,6 +5488,17 @@
       "detected_utc": "2026-12-12T15:05:09Z",
       "summary": "12월 11일 SEC 8-K 일정 변경: 30:1 병합 12월 14일 16:01 ET 예정, 합병 조건부 12월 14일 종결 예정, 12월 15일 SLTE 거래 예정. 거래량 및 즉시 매도 공급 미확인.",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1680581/000119312526494639/d196750d8k.htm",
+      "verification": "VERIFIED"
+    },
+    {
+      "id": "NASDAQ 7.0 조기포착·사전공시 일정|BGL|REVERSE_SPLIT|2026-12-11",
+      "task": "NASDAQ 7.0 조기포착·사전공시 일정",
+      "radar": "nasdaq7",
+      "ticker": "BGL",
+      "category": "REVERSE_SPLIT",
+      "detected_utc": "2026-12-12T18:05:08Z",
+      "summary": "20:1 병합 12월 15일 적용 거래 예정. 보통주 및 우선주 병합 승인. 거래량 및 실제 즉시 매도 공급 미확인.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2019435/000121390026128940/ea03152780ex99-1.htm",
       "verification": "VERIFIED"
     }
   ]
