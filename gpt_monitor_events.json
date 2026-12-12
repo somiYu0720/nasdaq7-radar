@@ -1,28 +1,6 @@
 {
-  "updated_utc": "2026-12-12T08:32:19Z",
+  "updated_utc": "2026-12-12T09:32:18Z",
   "events": [
-    {
-      "id": "중국계1.0급등전신호-BDAI-POST_DROP_PRICE_RECOVERY_SAMPLED-20261030T164824Z",
-      "task": "중국계 1.0 급등 전 신호",
-      "radar": "china1",
-      "ticker": "BDAI",
-      "category": "1차_가격이상_급락후가격회복_비연속토스표본_PROVISIONAL",
-      "detected_utc": "2026-10-30T16:51:40Z",
-      "summary": "[2026-10-31 01:52 KST 점검, GitHub Toss 비연속 표본] BDAI 2026-10-31 00:27:33 KST $2.515(표시 1분봉 200주)→01:15:51 $2.20(표시 1분봉 4주) 약 -12.52% 급락, 이후 01:48:24 $2.39(표시 1분봉 29주)로 +8.64% 가격 회복. 마지막 표시 봉 O/L $2.33 H/C $2.39. 분봉 거래량이 매우 적고 비연속이므로 2/3/5/10/30/50배 공식 RVOL·5~15분 가속·저점 방어·추세 반전 확정 불가. 1차 '급락 후 반등 관찰'로만 포착, 현재 실시간 시세 아님. 2026-10-30 SEC 6-K상 Ju Fu 인수 종결은 별도 VERIFIED 이벤트로 등록. 2차 신주 4m 발행·매각 제한 조항 존재하나 실제 즉시 매도 가능한 수량/최신 Float·O/S·ATM/ELOC/Resale/PIPE/워런트/전환 및 A/B/C/D 최종 분류 미확인. 위험으로 1차 감점·순위변경·삭제 없음. 매수 신호 아님.",
-      "source_url": "https://github.com/somiYu0720/nasdaq7-radar/blob/main/toss_live.json",
-      "verification": "PROVISIONAL"
-    },
-    {
-      "id": "NASDAQ7조기포착사전공시-PTHS-MERGER_CASTLE_CREEK_SIGNED-20261030T131700Z",
-      "task": "NASDAQ 7.0 조기포착·사전공시 일정",
-      "radar": "nasdaq7",
-      "ticker": "PTHS",
-      "category": "1차_MA확정합병계약_거래미종결_2차공급별도",
-      "detected_utc": "2026-10-30T16:52:19Z",
-      "summary": "[2026-10-30 09:17 EDT SEC 8-K 접수, 계약체결 10/30] Pelthos Therapeutics(PTHS, NYSE American)가 Castle Creek Biosciences와 확정 합병계약 체결. 거래 종결 시 기존 Castle Creek 주주에게 PTHS 보통주 5,200,000주 지급(거래 전환 후 PIPE 반영 전 완전희석 기준 약 32.5% 지분); D-Fi FDA 승인 등 조건 충족 시 최대 5,800,000주 추가 및 최대 $300m 조건부 마일스톤 지급 가능. 종결은 2027년 1분기 말 예상이나 미종결, S-4 효력·주주승인·PIPE 등 조건 존재. 1차는 강력 M&A 확정계약 뉴스 신호만 평가하고 2차 위험으로 감점·삭제·재정렬하지 않음. 급등 전/진행/급락 후 반등/재점화의 가격 기반 분류와 공식 거래량 2/3/5/10/30/50배 및 5~15분 연속 가속은 미확인. 2차 SEC 8-K에서 약 $57.5m Series B 전환우선주+496,951주 워런트 PIPE 계약(미종결), 추가 최대 $26.6m 옵션 및 일부 추가 $1.5m 가능, 합병대가 주식과 전환·워런트 잠재 공급 확인. 특정 합병/PIPE 수령인 180일 락업은 거래 종결일부터 시작, 예외 존재. 워런트는 거래종결 180일 후 행사 가능. B형 대기·D형 전환/워런트 요소 있으나 최신 float/O/S·기타 ATM/ELOC/Resale/전환잔량·실제 즉시매도 가능 물량과 전체 A/B/C/D 최종 분류는 미확인. 계약 체결 사실 SEC VERIFIED, 매수 신호 아님.",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1919246/000110465926120457/tm2628523d1_8k.htm",
-      "verification": "VERIFIED"
-    },
     {
       "id": "NASDAQ7조기포착사전공시-GPRE-45Z_TAX_CREDIT_TRANSFER_AGREEMENT-20261030T120000Z",
       "task": "NASDAQ 7.0 조기포착·사전공시 일정",
@@ -5499,6 +5477,28 @@
       "task": "중국계 1.0 뉴스·사전공시 일정 감시",
       "radar": "china1",
       "detected_utc": "2026-12-12T08:32:19Z",
+      "verification": "VERIFIED"
+    },
+    {
+      "id": "중국계 1.0 뉴스·사전공시 일정 감시|GFAI|ACQUISITION_CLOSED_LEYO|2026-12-11T09:10:00-05:00",
+      "task": "중국계 1.0 뉴스·사전공시 일정 감시",
+      "radar": "china1",
+      "ticker": "GFAI",
+      "category": "ACQUISITION_CLOSED_LEYO",
+      "detected_utc": "2026-12-12T09:32:18Z",
+      "summary": "12월 8일 Leyo 지분 60% 인수 종결, C$800,000. 12월 11일 발표 및 SEC 6-K 확인. 신주는 Leyo 발행분이며 GFAI 신주 발행으로 해석하지 않음.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1804469/000121390026128969/ea031526501ex99-2.htm",
+      "verification": "VERIFIED"
+    },
+    {
+      "id": "중국계 1.0 뉴스·사전공시 일정 감시|GFAI|NASDAQ_BID_COMPLIANCE_REGAINED|2026-12-10T08:30:00-05:00",
+      "task": "중국계 1.0 뉴스·사전공시 일정 감시",
+      "radar": "china1",
+      "ticker": "GFAI",
+      "category": "NASDAQ_BID_COMPLIANCE_REGAINED",
+      "detected_utc": "2026-12-12T09:32:18Z",
+      "summary": "12월 9일 나스닥 최저 호가 요건 회복 통지, 12월 10일 발표. 해당 미달 사안 종료. 기타 상장 요건 및 공급 위험 미확인.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1804469/000121390026128969/ea031526501ex99-1.htm",
       "verification": "VERIFIED"
     }
   ]
