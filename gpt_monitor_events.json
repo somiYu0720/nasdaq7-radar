@@ -1,28 +1,6 @@
 {
-  "updated_utc": "2026-12-11T13:32:19Z",
+  "updated_utc": "2026-12-12T08:32:19Z",
   "events": [
-    {
-      "id": "중국계1.0뉴스사전공시일정감시-CENN-POST_DROP_INTRAHOUR_PRICE_RECOVERY-20261030T164334Z",
-      "task": "중국계 1.0 뉴스·사전공시 일정 감시",
-      "radar": "china1",
-      "ticker": "CENN",
-      "category": "1차_급락후가격회복_재점화관찰_비연속토스표본_PROVISIONAL",
-      "detected_utc": "2026-10-30T16:45:22Z",
-      "summary": "[2026-10-31 01:45 KST 저장 표본 점검] 중국계 1.0 관심종목 CENN의 GitHub Toss 부분수집 비연속 관측가가 2026-10-31 01:11:02 KST $1.71(표시 1분봉 100주)에서 01:43:34 KST $1.85(표시 1분봉 2,500주)로 약 +8.19% 회복. 10/30 21:52:40 KST 관측 $1.67 이후의 회복 흐름이나 지속적인 저점방어·추세 전환은 확정되지 않음. 1차 가격 이상 움직임만 독립 포착하여 '급락 후 반등 관찰/재점화 가능성 관찰'로 분류. 두 비연속 분봉의 거래량을 RVOL 2/3/5/10/30/50배나 5~15분 연속 가속으로 해석하지 않으며 최신 체결·당일 공식 거래량·호재 원인은 미확인. 2차 별도: 기존 2026-10-13 424B5 및 10-15 8-K의 최대 $100m ATM 판매 경로는 잠재 C형 공급 요소이나 실제 당일 매각·즉시 매도 가능 물량·최신 float/O/S·최종 A/B/C/D 분류는 미확인. 희석·상장 위험으로 1차 포착 감점·순위변경·삭제 없음. 가격 표본 단독으로 매수 적합성 판단 불가.",
-      "source_url": "https://github.com/somiYu0720/nasdaq7-radar/blob/main/toss_live.json",
-      "verification": "PROVISIONAL"
-    },
-    {
-      "id": "중국계1.0급등전신호-BDAI-JU_FU_ACQUISITION_SECOND_CLOSING_6K-20261030T130000Z",
-      "task": "중국계 1.0 급등 전 신호",
-      "radar": "china1",
-      "ticker": "BDAI",
-      "category": "1차_MA_기존인수2차종결완료_SEC6K_확정이벤트",
-      "detected_utc": "2026-10-30T16:51:40Z",
-      "summary": "[2026-10-31 01:52 KST 점검, 2026-10-30 09:00 EDT SEC 6-K] Biddance AI Systems(BDAI)가 2026-10-29 Ju Fu Limited 인수 2차 종결 완료, 잔여 주식 전량 이전으로 Ju Fu 100% 자회사화. 1차 신규 M&A 종결 확정 뉴스 신호(기존 8/3 SPA·8월 1차 종결과 구분); 호재/이벤트만으로 독립 포착하며 위험을 감점·후순위·삭제에 사용하지 않음. 2차 SEC 원문상 종결 대가 현금 $5m 지급 및 Class A 4,000,000주 발행 확인, 최대 $3m 성과조건부 후불 현금 대가 가능. 신주에는 lock-up/leak-out/매도대금 제한 등 조건이 있어 잠재 공급은 B형 제한/대기 요소이나 실제 즉시 매도 가능한 수량은 미확인. 다른 ATM/ELOC/Resale/PIPE/워런트/전환 경로, 최신 Float/O/S, 최종 A/B/C/D는 미확인/보류. 2026-10-31 01:15:51 KST $2.20→01:48:24 KST $2.39(+8.64%) 비연속 토스 표본은 별도 잠정 가격 신호이며, 공식 거래량 가속·저점방어·급등 전 여부는 미확인. 매수 신호 아님.",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1742341/000121390026114093/ea0309251-6k_biddance.htm",
-      "verification": "VERIFIED"
-    },
     {
       "id": "중국계1.0급등전신호-BDAI-POST_DROP_PRICE_RECOVERY_SAMPLED-20261030T164824Z",
       "task": "중국계 1.0 급등 전 신호",
@@ -5499,6 +5477,28 @@
       "detected_utc": "2026-12-11T19:05:08Z",
       "summary": "12/7 교모세포종 라이선스 계약, 선급금 10만 달러 및 순매출 25% 로열티, 160455주 교환 발행 예정 및 12개월 락업. 종결 미확인.",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1875091/000121390026128669/ea0315088-6k_neurosense.htm",
+      "verification": "VERIFIED"
+    },
+    {
+      "ticker": "HLP",
+      "category": "MA_SEC_CONFIRMATION",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1855557/000121390026128976/ea031424401ex99-1.htm",
+      "summary": "12월 11일 SEC 6-K 첨부 확인: 11월 29일 Xell Energy 약 20% 인수 계약, 8천만 달러 중 현금 4천만 달러 및 HLP 신주 11,869,428주(계약가 $3.37). 120일 이내 조건부 종결, 12월 11일 미종결. 즉시 매도 공급 및 최신 float/O/S 미확인.",
+      "id": "중국계 1.0 뉴스·사전공시 일정 감시|HLP|MA_SEC_CONFIRMATION|2026-12-11",
+      "task": "중국계 1.0 뉴스·사전공시 일정 감시",
+      "radar": "china1",
+      "detected_utc": "2026-12-12T08:32:19Z",
+      "verification": "VERIFIED"
+    },
+    {
+      "ticker": "YAAS",
+      "category": "PLACEMENT_SEC_CONFIRMATION",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1964946/000149315226056456/form6-k.htm",
+      "summary": "12월 11일 SEC 6-K: 200만 달러 사모 계약, Class A 250만주 및 워런트 250만개, 묶음 $0.80. 종결 예정 12월 11일, 실제 종결 미확인. 대체 무현금 행사 조건 및 즉시 공급은 이번 원문 본문만으로 미확인.",
+      "id": "중국계 1.0 뉴스·사전공시 일정 감시|YAAS|PLACEMENT_SEC_CONFIRMATION|2026-12-11",
+      "task": "중국계 1.0 뉴스·사전공시 일정 감시",
+      "radar": "china1",
+      "detected_utc": "2026-12-12T08:32:19Z",
       "verification": "VERIFIED"
     }
   ]
