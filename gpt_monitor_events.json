@@ -1,17 +1,6 @@
 {
-  "updated_utc": "2026-12-12T18:05:08Z",
+  "updated_utc": "2026-12-13T21:32:18Z",
   "events": [
-    {
-      "id": "NASDAQ7조기포착사전공시-WLDN-MANTIS_ACQUISITION_CLOSED-20261030T142000Z",
-      "task": "NASDAQ 7.0 조기포착·사전공시 일정",
-      "radar": "NASDAQ7.0",
-      "ticker": "WLDN",
-      "category": "1차_MA_기존인수거래_종결완료_공식뉴스_가격거래량미확인",
-      "detected_utc": "2026-10-30T17:49:17Z",
-      "summary": "[2026-10-30 10:20 EDT 회사 공식 배포 보도자료] Willdan Group(WLDN)이 9/22 최초 계약을 발표했던 Mantis Innovation(Mantis Intermediate Holdings) 지분 100% 인수를 현금 기본대가 $285m(조정 전)에 종결했다고 발표. HSR 대기기간 만료 및 선행조건 충족. 11/5 예정 3분기 실적 콜에서 거래 및 전망 추가 설명 예정. 9/23 SEC 8-K 원문에서 기존 인수계약 확인, 10/30 종결 사실은 발행사 보도자료 확인(종결 후 SEC 원문 직접 대조 미완료). 1차 M&A 후속 이벤트 신호만 포착, 거래량/가격 가속 미확인. 희석 및 실제 공급은 2차 별도 검증.",
-      "source_url": "https://www.nasdaq.com/press-release/willdan-completes-acquisition-mantis-innovation-2026-10-30",
-      "verification": "PROVISIONAL"
-    },
     {
       "id": "중국계1.0뉴스사전공시일정감시-CBAT-INTRADAY_PRICE_ADVANCE_SAMPLED-20261030T171438Z",
       "task": "중국계 1.0 뉴스·사전공시 일정 감시",
@@ -5499,6 +5488,17 @@
       "detected_utc": "2026-12-13T08:05:09Z",
       "summary": "12/7 FDA 임상 3상 프로토콜 제출, 12/9 8-K 발표. 12/14 조건부 PIPE 1100만 달러 종결 예정. FDA 승인 및 종결 완료 아님. 보통주 또는 PFW 발행 예정, 미등록 증권으로 등록 또는 면제 필요. 즉시 매도 가능 물량, float/O/S, 거래량 미확인.",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1472091/000114036126047463/ef20087404_8k.htm",
+      "verification": "VERIFIED"
+    },
+    {
+      "id": "중국계 1.0 뉴스·사전공시 일정 감시|NCTY|EQUITY_LINE_PROSPECTUS|2026-12-11",
+      "task": "중국계 1.0 뉴스·사전공시 일정 감시",
+      "radar": "china1",
+      "ticker": "NCTY",
+      "category": "EQUITY_LINE_PROSPECTUS",
+      "detected_utc": "2026-12-13T21:32:18Z",
+      "summary": "12/11 SEC 424B5: 12/9 ARC Group과 최대 $14M ADS 매입 약정, 추가 약정 수수료 $260k 현금 또는 ADS. 일반 인출 최저 3거래일 VWAP의 96%, 신속 인출 최저 장중 가격의 90%. 유효 F-3 기반 조건부 발행 경로, 실제 인출/매도 및 최신 float/O/S 미확인. 공시 정확한 시각 미확인으로 날짜 키 사용. 1차 이벤트 포착, 가격/RVOL 미확인.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1296774/000110465926136431/tm2631566d2_424b5.htm",
       "verification": "VERIFIED"
     }
   ]
