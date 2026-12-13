@@ -2,17 +2,6 @@
   "updated_utc": "2026-12-12T18:05:08Z",
   "events": [
     {
-      "id": "NASDAQ7조기포착사전공시-CURR-TRANGLO_SPA_REINSTATED_PROPOSED_100PCT_SALE-20261030T120000Z",
-      "task": "NASDAQ 7.0 조기포착·사전공시 일정",
-      "radar": "NASDAQ7.0",
-      "ticker": "CURR",
-      "category": "1차_MA_기존SPA재발효_100퍼센트매각원칙합의_뉴스이벤트_가격거래량미확인",
-      "detected_utc": "2026-10-30T17:49:17Z",
-      "summary": "[2026-10-30 08:00 EDT 공식 발표; 재발효 서한 실제 체결 10/29] Currenc Group(CURR) 자회사 Seamless와 New Margin은 9/30 조건 미충족으로 자동종료된 Tranglo 지분 60% 매각 SPA(총 $400m)를 10/29 재발효, 종결 기한을 2027-03-31로 연장. Tranglo 100%를 총 $666.7m에 매각하는 확대 거래는 원칙적 합의일 뿐, Ripple Markets APAC과의 3자 최종계약·규제 승인·자금조달 등 미충족. 100% 거래 시 Seamless의 60% 지분 총대가는 약 $400m(채무 정산 전)이며 전체 $666.7m가 CURR 현금 유입액이 아님. 10/30 SEC 6-K의 제3자 재게시본 확인, SEC 원문 직접 대조 미완료. 1차 이벤트 신호만 포착, 주가·거래량 미확인. 희석·상장·채무 위험은 2차 별도 검증.",
-      "source_url": "https://www.globenewswire.com/news-release/2026/10/30/3392191/0/en/currenc-group-announces-signed-reinstatement-of-tranglo-spa-and-agreement-in-principle-for-proposed-100-acquisition-at-us-666-7-million-and-extension-of-longstop-date-to-march-31-2.html",
-      "verification": "PROVISIONAL"
-    },
-    {
       "id": "NASDAQ7조기포착사전공시-WLDN-MANTIS_ACQUISITION_CLOSED-20261030T142000Z",
       "task": "NASDAQ 7.0 조기포착·사전공시 일정",
       "radar": "NASDAQ7.0",
@@ -5499,6 +5488,17 @@
       "detected_utc": "2026-12-12T18:05:08Z",
       "summary": "20:1 병합 12월 15일 적용 거래 예정. 보통주 및 우선주 병합 승인. 거래량 및 실제 즉시 매도 공급 미확인.",
       "source_url": "https://www.sec.gov/Archives/edgar/data/2019435/000121390026128940/ea03152780ex99-1.htm",
+      "verification": "VERIFIED"
+    },
+    {
+      "id": "NASDAQ 7.0 조기포착·사전공시 일정|PDSB|PHASE3_PIPE_MILESTONE|2026-12-09",
+      "task": "NASDAQ 7.0 조기포착·사전공시 일정",
+      "radar": "nasdaq7",
+      "ticker": "PDSB",
+      "category": "PHASE3_PIPE_MILESTONE",
+      "detected_utc": "2026-12-13T08:05:09Z",
+      "summary": "12/7 FDA 임상 3상 프로토콜 제출, 12/9 8-K 발표. 12/14 조건부 PIPE 1100만 달러 종결 예정. FDA 승인 및 종결 완료 아님. 보통주 또는 PFW 발행 예정, 미등록 증권으로 등록 또는 면제 필요. 즉시 매도 가능 물량, float/O/S, 거래량 미확인.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1472091/000114036126047463/ef20087404_8k.htm",
       "verification": "VERIFIED"
     }
   ]
