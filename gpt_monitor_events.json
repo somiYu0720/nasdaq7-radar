@@ -1,17 +1,6 @@
 {
-  "updated_utc": "2026-12-14T14:05:08Z",
+  "updated_utc": "2026-12-14T14:32:19Z",
   "events": [
-    {
-      "id": "NASDAQ7조기포착사전공시-LUCD-RVOL5_3P98-20261030T182100Z",
-      "task": "NASDAQ 7.0 조기포착·사전공시 일정",
-      "radar": "nasdaq7",
-      "ticker": "LUCD",
-      "category": "1차_5분상대거래량3.98배_재점화관찰_급등전미확정_잠정",
-      "detected_utc": "2026-10-30T18:42:47Z",
-      "summary": "[2026-10-30 14:21 EDT 저장 5분봉, GitHub data.json 18:23:51 UTC 갱신] Lucid Diagnostics(LUCD) 자체 수집기 5분 상대거래량 rvol5=3.98, signal=EARLY_PROVISIONAL. 10/30 12:45 EDT 2.48배 기존 기록과 구별되는 후속 3배 이상 거래량 신호로 1차 재점화 관찰; 공식 거래소 RVOL, 동시간대 보정, 연속 5~15분 가속, 저점 방어 및 급등 전/진행 확정은 미확인. history에는 해당 14:21 봉 alert_sent=False로 표시돼 알림 발송 성공으로 주장하지 않음. 10/31 02:16:18 KST 비연속 Toss 가격 표본 $0.4178은 해당 14:21 EDT 신호와 동시 관측이 아니며 현재가 아님. 2차 별도: 2026-10-22 SEC 8-K에 10/21 $15m Series C 전환우선주 발행 종결, 전환가 $0.3519, 연 20% 주식배당, 기존 전환채 전환가 $0.3519로 조정 및 향후 resale 등록 의무 확인. 잠재 D형 전환·B/C형 재판매 경로 요소는 존재하나 주주승인/지분한도 등 조건, 최신 float/O/S, 실제 전환, 유효 resale 등록 및 즉시 매도 가능 주식수, ATM/ELOC/PIPE/워런트 잔량, 최종 A/B/C/D 유형 미확인. 잠재 공급을 당일 실제 매도와 동일시하지 않고 1차 포착 순위에 위험 감점·재정렬·삭제 없음. 매수 신호 아님. SEC: https://www.sec.gov/Archives/edgar/data/1799011/000149315226048114/form8-k.htm",
-      "source_url": "https://github.com/somiYu0720/nasdaq7-radar/blob/main/data.json",
-      "verification": "PROVISIONAL"
-    },
     {
       "id": "중국계1.0급등전신호-MASK-POST_SPLIT_SAMPLED_PRICE_DROP-20261030T171852Z",
       "task": "중국계 1.0 급등 전 신호",
@@ -5499,6 +5488,17 @@
       "detected_utc": "2026-12-14T14:05:08Z",
       "summary": "12월 14일 SEC 8-K: 임상 참여자 사망 관련 중대한 이상사례 후 RESET 임상 프로그램 자발적 중단, 기존 가이던스 철회. 원인 조사 중. 공시 정확한 시각 미확인으로 날짜 키 사용. 공급 위험 미검증.",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1759138/000119312526495254/d179503d8k.htm",
+      "verification": "VERIFIED"
+    },
+    {
+      "id": "중국계 1.0 뉴스·사전공시 일정 감시|MEGL|REVERSE_SPLIT_SEC_CONFIRMATION|2026-12-14",
+      "task": "중국계 1.0 뉴스·사전공시 일정 감시",
+      "radar": "china1",
+      "ticker": "MEGL",
+      "category": "REVERSE_SPLIT_SEC_CONFIRMATION",
+      "detected_utc": "2026-12-14T14:32:19Z",
+      "summary": "12월 14일 SEC 6-K: 100대1 병합, 12월 17일 00:01 ET 효력 및 당일 개장 조정 거래 예정. O/S 80,162,622주에서 약 801,627주로 감소 예정. float 및 즉시 매도 공급 미확인. 공시 접수 정확한 시각 미확인으로 날짜 키 사용.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1881472/000149315226056578/form6-k.htm",
       "verification": "VERIFIED"
     }
   ]
