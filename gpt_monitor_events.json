@@ -2,17 +2,6 @@
   "updated_utc": "2026-12-14T14:32:19Z",
   "events": [
     {
-      "id": "중국계1.0뉴스사전공시일정감시-PLAG-VOLUME_5M_RVOL_4P47-20261030T190500Z",
-      "task": "중국계 1.0 뉴스·사전공시 일정 감시",
-      "radar": "china1",
-      "ticker": "PLAG",
-      "category": "1차_5분상대거래량_이상신호_자체수집_PROVISIONAL",
-      "detected_utc": "2026-10-30T19:17:35.204Z",
-      "summary": "[2026-10-31 04:16 KST 점검, GitHub radar_bridge.json 2026-10-30 19:14:37 UTC 생성] Planet Green Holdings(PLAG, NYSE American, 중국 사업) 2026-10-30 19:05 UTC(15:05 EDT) 5분 상대거래량 rvol5=4.47, signal=EARLY_PROVISIONAL, source=intraday. 자체 수집/계산 지표로 공식 거래소 RVOL·동시간대 보정·분모/절대 거래량은 미대조. 1차 거래량 선행 잠정 신호(자체 3배 초과)로 포착, 가격·5~15분 연속 가속·저점 방어 및 급등 전/진행/급락 후 반등/재점화 가격분류 미확인. 10/30 신규 회사 호재 확인되지 않음. 2차 SEC 2026-10-02 8-K 및 424B5에 Craft Capital Management와 최대 $22,539,922 ATM 판매 경로 존재 확인(C형 활성 매도 가능 경로 요소); 실제 10/30 판매 실행·발행 주식수 및 잔여 한도 미확인, 최신 float/O/S와 다른 ATM/ELOC/Resale/PIPE·워런트·전환/상장 상태 미확인, 종목 전체 A/B/C/D 최종 판정 보류. 잠재 발행 가능과 실제 즉시 시장 매도 물량은 구별. 2차 위험은 1차 감점·순위변경·삭제에 반영하지 않음. PROVISIONAL, 매수 신호 아님. SEC https://www.sec.gov/Archives/edgar/data/1117057/000121390026106521/ea0307441-8k_planet.htm",
-      "source_url": "https://github.com/somiYu0720/nasdaq7-radar/blob/main/radar_bridge.json",
-      "verification": "PROVISIONAL"
-    },
-    {
       "id": "NASDAQ7마감10분전급락TOP10-PMN-CRASH_RVOL_STOCKTITAN-20261030T192900Z",
       "task": "NASDAQ 7.0 마감 10분 전 급락 TOP 10",
       "radar": "nasdaq7",
@@ -5499,6 +5488,17 @@
       "detected_utc": "2026-12-14T20:32:18Z",
       "summary": "12월 14일 SEC 6-K: Class A/B 20대1 병합 주주총회 승인. 실제 효력일 및 조정 거래일 미확정. 공시 시각은 보도 기준 12:05 ET(분 단위). 최신 float/O/S 및 즉시 매도 공급 미확인.",
       "source_url": "https://www.sec.gov/Archives/edgar/data/2018222/000149315226056623/form6-k.htm",
+      "verification": "VERIFIED"
+    },
+    {
+      "id": "중국계 1.0 뉴스·사전공시 일정 감시|LOBO|PIPE_AGREEMENT|2026-12-14T22:10Z",
+      "task": "중국계 1.0 뉴스·사전공시 일정 감시",
+      "radar": "china1",
+      "ticker": "LOBO",
+      "category": "PIPE_AGREEMENT",
+      "detected_utc": "2026-12-14T23:32:19Z",
+      "summary": "12월 14일 SEC 6-K: Regulation S PIPE, Class A 2,000만 주 및 Class B 500만 주, 주당 $0.44, 총 $1,100만. 12월 16일경 조건부 종결 예정. 실제 즉시 매도 가능 물량 미확인.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1932072/000149315226056714/form6-k.htm",
       "verification": "VERIFIED"
     }
   ]
