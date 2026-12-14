@@ -2,17 +2,6 @@
   "updated_utc": "2026-12-14T14:32:19Z",
   "events": [
     {
-      "id": "중국계1.0급등전신호-MASK-POST_SPLIT_SAMPLED_PRICE_DROP-20261030T171852Z",
-      "task": "중국계 1.0 급등 전 신호",
-      "radar": "china1",
-      "ticker": "MASK",
-      "category": "1차_주식병합후가격이상_급락후반등관찰_비연속표본_PROVISIONAL",
-      "detected_utc": "2026-10-30T18:45:41Z",
-      "summary": "[2026-10-31 03:45 KST 점검, 마지막 수집 02:19 KST] 중국계 1.0 관심종목 3 E Network(MASK)의 GitHub Toss 비연속 관측값 2026-10-31 01:54:43 KST $2.59(표시 1분봉 153주)→02:18:52 KST $2.33(표시 1분봉 2주), 약 24분 9초 사이 -10.04% 가격 이상 하락. 두 가격은 모두 2026-10-30 개장일부터 적용된 누적 4:1 주식병합 이후 기준이며 병합 전후 가격을 직접 비교한 급락률이 아님. 1차 '급락 후 반등 관찰'로 분류하지만 실제 반등·지속적 저점 방어는 미확인. 거래량 2/3/5/10/30/50배 공식 RVOL·5~15분 연속 가속·최신 체결 및 하락 원인 미확인. 02:18:52 KST 이후 가격 미확인, 현재 실시간 신호 아님. 2차 별도: 10/23 SEC 6-K의 약 $5m 사모발행 계약은 B형 발행/재판매 제한 대기 요소, 기존 전환·워런트는 D형 잠재 요소; 10/28 공식 발표에서 병합비율 누적 4:1로 변경 확인. 최신 float/O/S·발행 종결·ATM/ELOC/Resale/PIPE·워런트/전환 잔량, 등록 효력과 실제 즉시 매도 가능 물량 미확인, 최종 A/B/C/D 판정 보류. 잠재 희석과 실제 공급을 동일시하지 않으며 2차 위험으로 1차 감점·재정렬·삭제 없음. 10/28 병합 발표 및 10/23 사모발행은 기존 등록 이벤트로 중복 등록하지 않음. 거래소 원시 분봉 미대조 PROVISIONAL, 매수 신호 아님.",
-      "source_url": "https://github.com/somiYu0720/nasdaq7-radar/blob/main/toss_live.json",
-      "verification": "PROVISIONAL"
-    },
-    {
       "id": "중국계1.0뉴스사전공시일정감시-DXF-VOLUME_5M_RVOL_28P93-20261030T184500Z",
       "task": "중국계 1.0 뉴스·사전공시 일정 감시",
       "radar": "china1",
@@ -5499,6 +5488,17 @@
       "detected_utc": "2026-12-14T14:32:19Z",
       "summary": "12월 14일 SEC 6-K: 100대1 병합, 12월 17일 00:01 ET 효력 및 당일 개장 조정 거래 예정. O/S 80,162,622주에서 약 801,627주로 감소 예정. float 및 즉시 매도 공급 미확인. 공시 접수 정확한 시각 미확인으로 날짜 키 사용.",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1881472/000149315226056578/form6-k.htm",
+      "verification": "VERIFIED"
+    },
+    {
+      "id": "중국계 1.0 뉴스·사전공시 일정 감시|SXTC|warrant_amendment|2026-12-14T15:15Z",
+      "task": "중국계 1.0 뉴스·사전공시 일정 감시",
+      "radar": "china",
+      "ticker": "SXTC",
+      "category": "warrant_amendment",
+      "detected_utc": "2026-12-14T17:32:18Z",
+      "summary": "12월 14일 6-K: 워런트 1,941,332개의 무상행사 비율 9주에서 19주로 변경. 잠재 36,885,308주, 실제 행사 및 즉시 매도 가능 수량 미확인.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1723980/000121390026129164/ea0315380-6k_china.htm",
       "verification": "VERIFIED"
     }
   ]
