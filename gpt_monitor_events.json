@@ -1,17 +1,6 @@
 {
-  "updated_utc": "2026-12-13T21:32:18Z",
+  "updated_utc": "2026-12-14T14:05:08Z",
   "events": [
-    {
-      "id": "중국계1.0뉴스사전공시일정감시-CBAT-INTRADAY_PRICE_ADVANCE_SAMPLED-20261030T171438Z",
-      "task": "중국계 1.0 뉴스·사전공시 일정 감시",
-      "radar": "china1",
-      "ticker": "CBAT",
-      "category": "PRICE_ANOMALY",
-      "detected_utc": "2026-10-30T17:54:59Z",
-      "summary": "[2026-10-31 02:55 KST 점검; GitHub Toss 부분수집 비연속 관측] CBAK Energy Technology(CBAT) 2026-10-30 22:42:46 KST $0.9599(표시 1분봉 200주) → 23:34:04 $0.98715(2,434주) → 2026-10-31 00:12:35 $0.9966(7,411주) → 01:12:57 $1.075(100주) → 01:59:14 $1.10(220주) → 02:14:38 $1.115(3,069주). 첫 관측 대비 +16.16%, 00:12 대비 +11.88% 가격 이상 상승 잠정 포착. 비연속 표본이므로 연속 분봉·공식 RVOL 2/3/5/10/30/50배·저점 방어·거래량 가속·상승 원인 미확인. 최근 신규 기업 보도/SEC 직접 확인되지 않음. 1차 위험 감점 없음. 2차 최신 Float/O/S 및 실제 즉시 매도 공급 미확인, 공급 A/B/C/D 미분류. 급등 진행 관찰(가격 표본 기준), 매수 적합성 별도.",
-      "source_url": "https://github.com/somiYu0720/nasdaq7-radar/blob/main/toss_history.json",
-      "verification": "PROVISIONAL"
-    },
     {
       "id": "NASDAQ7조기포착사전공시-LUCD-RVOL5_3P98-20261030T182100Z",
       "task": "NASDAQ 7.0 조기포착·사전공시 일정",
@@ -5499,6 +5488,17 @@
       "detected_utc": "2026-12-13T21:32:18Z",
       "summary": "12/11 SEC 424B5: 12/9 ARC Group과 최대 $14M ADS 매입 약정, 추가 약정 수수료 $260k 현금 또는 ADS. 일반 인출 최저 3거래일 VWAP의 96%, 신속 인출 최저 장중 가격의 90%. 유효 F-3 기반 조건부 발행 경로, 실제 인출/매도 및 최신 float/O/S 미확인. 공시 정확한 시각 미확인으로 날짜 키 사용. 1차 이벤트 포착, 가격/RVOL 미확인.",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1296774/000110465926136431/tm2631566d2_424b5.htm",
+      "verification": "VERIFIED"
+    },
+    {
+      "id": "NASDAQ 7.0 조기포착·사전공시 일정|CABA|CLINICAL_PAUSE|2026-12-14",
+      "task": "NASDAQ 7.0 조기포착·사전공시 일정",
+      "radar": "nasdaq7",
+      "ticker": "CABA",
+      "category": "CLINICAL_PAUSE",
+      "detected_utc": "2026-12-14T14:05:08Z",
+      "summary": "12월 14일 SEC 8-K: 임상 참여자 사망 관련 중대한 이상사례 후 RESET 임상 프로그램 자발적 중단, 기존 가이던스 철회. 원인 조사 중. 공시 정확한 시각 미확인으로 날짜 키 사용. 공급 위험 미검증.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1759138/000119312526495254/d179503d8k.htm",
       "verification": "VERIFIED"
     }
   ]
