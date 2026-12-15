@@ -2,17 +2,6 @@
   "updated_utc": "2026-12-15T07:32:18Z",
   "events": [
     {
-      "id": "NASDAQ7마감10분전급락TOP10-BURU-CRASH_RVOL_STOCKTITAN-20261030T192900Z",
-      "task": "NASDAQ 7.0 마감 10분 전 급락 TOP 10",
-      "radar": "nasdaq7",
-      "ticker": "BURU",
-      "category": "1차_급락대량거래_급락후반등관찰_PROVISIONAL",
-      "detected_utc": "2026-10-30T20:07:24Z",
-      "summary": "[2026-10-30 15:29 EDT StockTitan 무료 15분 지연 공개 스냅샷] BURU: 전일 종가 대비 약 -24%, 20거래일 동일시각 누적 상대거래량 약 226배, 누적 거래량 약 456.8M주(StockTitan 표기 M=백만). 급락과 대량거래 동시 관찰(LABT형 포함), 1차 급락 후 반등 관찰; 반등 성공, 15:50 체결가, 연속 5~15분 가속, 저점 방어, 거래소 원시 시세는 미확인. 2차 SEC·최신 float/O/S·ATM/ELOC/Resale/PIPE·워런트/전환·상장 상태 및 실제 즉시 매도 가능한 공급 미검증, A/B/C/D 최종 유형 보류. 1차 순위에 공급 위험 감점·제외 없음. 실시간 매수 신호 아님.",
-      "source_url": "https://www.stocktitan.net/rankings/stock-movers-today/",
-      "verification": "PROVISIONAL"
-    },
-    {
       "id": "NASDAQ7마감10분전급락TOP10-JDZG-CRASH_RVOL_STOCKTITAN-20261030T192900Z",
       "task": "NASDAQ 7.0 마감 10분 전 급락 TOP 10",
       "radar": "china1",
@@ -5499,6 +5488,17 @@
       "detected_utc": "2026-12-15T07:32:18Z",
       "summary": "12/14 SEC 424B5: 추가 워런트 기초주식 3,816,809주 등록, 기존 Class A O/S 대비 약 292%. 행사 가격 $1.70, Series B 만기 12/21. 실제 행사 및 즉시 매도 가능 수량 미확인. 1차 가격·거래량 순위와 별도.",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026129175/ea0315192-424b5_inlif.htm",
+      "verification": "VERIFIED"
+    },
+    {
+      "id": "NASDAQ 7.0 조기포착·사전공시 일정|PYXS|clinical_results|2026-12-15",
+      "task": "NASDAQ 7.0 조기포착·사전공시 일정",
+      "radar": "NASDAQ 7.0",
+      "ticker": "PYXS",
+      "category": "clinical_results",
+      "detected_utc": "2026-12-15T15:05:08Z",
+      "summary": "12월 15일 MICVO와 KEYTRUDA 병용 임상 1/2상 용량증량 부분 예비 결과 발표. SEC 8-K 확인.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1782223/000119312526496732/pyxs-20261215.htm",
       "verification": "VERIFIED"
     }
   ]
