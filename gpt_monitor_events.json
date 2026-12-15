@@ -2,17 +2,6 @@
   "updated_utc": "2026-12-14T14:32:19Z",
   "events": [
     {
-      "id": "NASDAQ7마감10분전급락TOP10-SMTK-CRASH_RVOL_STOCKTITAN-20261030T192900Z",
-      "task": "NASDAQ 7.0 마감 10분 전 급락 TOP 10",
-      "radar": "nasdaq7",
-      "ticker": "SMTK",
-      "category": "1차_급락대량거래_급락후반등관찰_PROVISIONAL",
-      "detected_utc": "2026-10-30T20:07:24Z",
-      "summary": "[2026-10-30 15:29 EDT StockTitan 무료 15분 지연 공개 스냅샷] SMTK: 전일 종가 대비 약 -32%, 20거래일 동일시각 누적 상대거래량 약 9.2배, 누적 거래량 약 1.8M주(StockTitan 표기 M=백만). 급락과 대량거래 동시 관찰(LABT형 포함), 1차 급락 후 반등 관찰; 반등 성공, 15:50 체결가, 연속 5~15분 가속, 저점 방어, 거래소 원시 시세는 미확인. 2차 SEC·최신 float/O/S·ATM/ELOC/Resale/PIPE·워런트/전환·상장 상태 및 실제 즉시 매도 가능한 공급 미검증, A/B/C/D 최종 유형 보류. 1차 순위에 공급 위험 감점·제외 없음. 실시간 매수 신호 아님.",
-      "source_url": "https://www.stocktitan.net/rankings/stock-movers-today/",
-      "verification": "PROVISIONAL"
-    },
-    {
       "id": "NASDAQ7마감10분전급락TOP10-HUBC-CRASH_RVOL_STOCKTITAN-20261030T192900Z",
       "task": "NASDAQ 7.0 마감 10분 전 급락 TOP 10",
       "radar": "nasdaq7",
@@ -5499,6 +5488,17 @@
       "detected_utc": "2026-12-15T03:32:18Z",
       "summary": "12월 14일 전략적 대안 검토 개시: 투자 유치, 자본재편, 사업 일부 또는 전부 매각 가능성. 확정 거래 없음.",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1877333/000121390026129097/ea0315378-6k_thinter.htm",
+      "verification": "VERIFIED"
+    },
+    {
+      "id": "중국계 1.0 뉴스·사전공시 일정 감시|CLIK|LISTING_DEFICIENCY|2026-12-15",
+      "task": "중국계 1.0 뉴스·사전공시 일정 감시",
+      "radar": "중국계 1.0",
+      "ticker": "CLIK",
+      "category": "LISTING_DEFICIENCY",
+      "detected_utc": "2026-12-15T06:32:18Z",
+      "summary": "Nasdaq Trader 2026-12-15 효력일 기준 재무상태 코드 N(Normal)에서 D(Deficient)로 변경. 구체적 요건 및 시정 기한 미확인. 상장폐지 확정 아님.",
+      "source_url": "https://www.nasdaqtrader.com/Trader.aspx?id=nasdaq-security-status-updates",
       "verification": "VERIFIED"
     }
   ]
