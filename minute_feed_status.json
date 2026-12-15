@@ -1,12 +1,15 @@
 {
-  "checked_utc": "2026-12-15T02:22:27.971888+00:00",
+  "checked_utc": "2026-12-15T02:26:26.230168+00:00",
   "checked": 475,
-  "success": 123,
+  "success": 125,
   "failed": {
-    "ARBB": "insufficient completed bars",
-    "ARCI": "insufficient completed bars",
     "GCDT": "volume field unavailable",
-    "CREG": "volume field unavailable"
+    "CLRO": "insufficient positive-volume baseline",
+    "ARCI": "insufficient completed bars",
+    "ARBB": "insufficient completed bars",
+    "DUO": "insufficient positive-volume baseline",
+    "CREG": "volume field unavailable",
+    "CHNR": "insufficient positive-volume baseline"
   },
   "mode": "unofficial delayed/incomplete minute data",
   "fallback": "Toss recent quotes include price and 1m volume; RVOL unavailable without baseline"
