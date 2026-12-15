@@ -1,17 +1,6 @@
 {
-  "updated_utc": "2026-12-15T07:32:18Z",
+  "updated_utc": "2026-12-15T18:32:18Z",
   "events": [
-    {
-      "id": "NASDAQ7마감10분전급락TOP10-BDMD-CRASH_RVOL_STOCKTITAN-20261030T192900Z",
-      "task": "NASDAQ 7.0 마감 10분 전 급락 TOP 10",
-      "radar": "china1",
-      "ticker": "BDMD",
-      "category": "1차_급락대량거래_급락후반등관찰_PROVISIONAL",
-      "detected_utc": "2026-10-30T20:07:24Z",
-      "summary": "[2026-10-30 15:29 EDT StockTitan 무료 15분 지연 공개 스냅샷] BDMD: 전일 종가 대비 약 -22%, 20거래일 동일시각 누적 상대거래량 약 169배, 누적 거래량 약 9.4M주(StockTitan 표기 M=백만). 급락과 대량거래 동시 관찰(LABT형 포함), 1차 급락 후 반등 관찰; 반등 성공, 15:50 체결가, 연속 5~15분 가속, 저점 방어, 거래소 원시 시세는 미확인. 2차 SEC·최신 float/O/S·ATM/ELOC/Resale/PIPE·워런트/전환·상장 상태 및 실제 즉시 매도 가능한 공급 미검증, A/B/C/D 최종 유형 보류. 1차 순위에 공급 위험 감점·제외 없음. 실시간 매수 신호 아님.",
-      "source_url": "https://www.stocktitan.net/rankings/stock-movers-today/",
-      "verification": "PROVISIONAL"
-    },
     {
       "id": "NASDAQ7조기포착사전공시-GCDT-RVOL5_6P98-20261030T170500Z",
       "task": "NASDAQ 7.0 조기포착·사전공시 일정",
@@ -5499,6 +5488,17 @@
       "detected_utc": "2026-12-15T15:32:21Z",
       "summary": "12월 14일 주주총회 자본재편 승인, 12월 15일 6-K. 미발행 수권주식 100만 배 세분화 및 액면가 인하, 법적 조건 충족 후 효력 발생. 실제 신규 발행 및 즉시 매도 공급 미확인.",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1852440/000121390026129447/ea0315538-6k_jianzhi.htm",
+      "verification": "VERIFIED"
+    },
+    {
+      "id": "중국계 1.0 뉴스·사전공시 일정 감시|JYD|reverse_split_proposal|2026-12-15T11:30:00Z",
+      "task": "중국계 1.0 뉴스·사전공시 일정 감시",
+      "radar": "china1",
+      "ticker": "JYD",
+      "category": "reverse_split_proposal",
+      "detected_utc": "2026-12-15T18:32:18Z",
+      "summary": "12월 15일 SEC 6-K 첨부: 2027년 1월 12일 임시주총에서 10대1 병합 및 병합 후 수권주식 5천만주에서 5억주 확대 제안. 승인 및 Nasdaq 효력일 미확정. 즉시 매도 공급 미확인.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1938186/000121390026129455/ea031539601ex99-1.htm",
       "verification": "VERIFIED"
     }
   ]
