@@ -1,17 +1,17 @@
 {
-  "updated_utc": "2026-12-15T19:26:02.376835+00:00",
+  "updated_utc": "2026-12-15T19:28:16.722427+00:00",
   "rows": [
     {
-      "ticker": "STAK",
-      "signal": "REVIEW",
-      "rvol5": "0.34",
+      "ticker": "LUCD",
+      "signal": "EARLY_PROVISIONAL",
+      "rvol5": "9.09",
       "baseline_quality": "STANDARD",
-      "bar_time": "2026-12-15T19:15:00+00:00",
-      "bar_age_minutes": 6.0,
+      "bar_time": "2026-12-15T19:20:00+00:00",
+      "bar_age_minutes": 3.3,
       "freshness": "FRESH",
-      "fetched_utc": "2026-12-15T19:26:02.191524+00:00",
+      "fetched_utc": "2026-12-15T19:28:16.340439+00:00",
       "source": "Yahoo unofficial 5m",
-      "baseline": "8 positive-volume bars from previous 12 completed five-minute bars; not time-of-day adjusted"
+      "baseline": "9 positive-volume bars from previous 12 completed five-minute bars; not time-of-day adjusted"
     },
     {
       "ticker": "POLA",
@@ -19,45 +19,21 @@
       "rvol5": "0.19",
       "baseline_quality": "STANDARD",
       "bar_time": "2026-12-15T19:20:00+00:00",
-      "bar_age_minutes": 1.0,
+      "bar_age_minutes": 3.3,
       "freshness": "FRESH",
-      "fetched_utc": "2026-12-15T19:26:02.195268+00:00",
+      "fetched_utc": "2026-12-15T19:28:16.347845+00:00",
       "source": "Yahoo unofficial 5m",
       "baseline": "10 positive-volume bars from previous 12 completed five-minute bars; not time-of-day adjusted"
     },
     {
-      "ticker": "KTTA",
+      "ticker": "QURE",
       "signal": "REVIEW",
-      "rvol5": "0.09",
-      "baseline_quality": "LIMITED",
-      "bar_time": "2026-12-15T19:15:00+00:00",
-      "bar_age_minutes": 6.0,
-      "freshness": "FRESH",
-      "fetched_utc": "2026-12-15T19:26:02.197093+00:00",
-      "source": "Yahoo unofficial 5m",
-      "baseline": "3 positive-volume bars from previous 12 completed five-minute bars; not time-of-day adjusted"
-    },
-    {
-      "ticker": "REED",
-      "signal": "REVIEW",
-      "rvol5": "0.13",
-      "baseline_quality": "STANDARD",
-      "bar_time": "2026-12-15T19:15:00+00:00",
-      "bar_age_minutes": 6.0,
-      "freshness": "FRESH",
-      "fetched_utc": "2026-12-15T19:26:02.199673+00:00",
-      "source": "Yahoo unofficial 5m",
-      "baseline": "11 positive-volume bars from previous 12 completed five-minute bars; not time-of-day adjusted"
-    },
-    {
-      "ticker": "AIOT",
-      "signal": "REVIEW",
-      "rvol5": "2.84",
+      "rvol5": "1.15",
       "baseline_quality": "STANDARD",
       "bar_time": "2026-12-15T19:20:00+00:00",
-      "bar_age_minutes": 1.0,
+      "bar_age_minutes": 3.3,
       "freshness": "FRESH",
-      "fetched_utc": "2026-12-15T19:26:02.201206+00:00",
+      "fetched_utc": "2026-12-15T19:28:16.349899+00:00",
       "source": "Yahoo unofficial 5m",
       "baseline": "12 positive-volume bars from previous 12 completed five-minute bars; not time-of-day adjusted"
     },
@@ -67,9 +43,9 @@
       "rvol5": "0.43",
       "baseline_quality": "STANDARD",
       "bar_time": "2026-12-15T19:20:00+00:00",
-      "bar_age_minutes": 1.0,
+      "bar_age_minutes": 3.3,
       "freshness": "FRESH",
-      "fetched_utc": "2026-12-15T19:26:02.206570+00:00",
+      "fetched_utc": "2026-12-15T19:28:16.352805+00:00",
       "source": "Yahoo unofficial 5m",
       "baseline": "12 positive-volume bars from previous 12 completed five-minute bars; not time-of-day adjusted"
     },
@@ -79,23 +55,35 @@
       "rvol5": "0.96",
       "baseline_quality": "STANDARD",
       "bar_time": "2026-12-15T19:20:00+00:00",
-      "bar_age_minutes": 1.0,
+      "bar_age_minutes": 3.3,
       "freshness": "FRESH",
-      "fetched_utc": "2026-12-15T19:26:02.209832+00:00",
+      "fetched_utc": "2026-12-15T19:28:16.355005+00:00",
       "source": "Yahoo unofficial 5m",
       "baseline": "12 positive-volume bars from previous 12 completed five-minute bars; not time-of-day adjusted"
     },
     {
-      "ticker": "QURE",
+      "ticker": "AIOT",
       "signal": "REVIEW",
-      "rvol5": "0.78",
+      "rvol5": "2.84",
       "baseline_quality": "STANDARD",
       "bar_time": "2026-12-15T19:20:00+00:00",
-      "bar_age_minutes": 1.0,
+      "bar_age_minutes": 3.3,
       "freshness": "FRESH",
-      "fetched_utc": "2026-12-15T19:26:02.212783+00:00",
+      "fetched_utc": "2026-12-15T19:28:16.357972+00:00",
       "source": "Yahoo unofficial 5m",
       "baseline": "12 positive-volume bars from previous 12 completed five-minute bars; not time-of-day adjusted"
+    },
+    {
+      "ticker": "STAK",
+      "signal": "REVIEW",
+      "rvol5": "0.17",
+      "baseline_quality": "STANDARD",
+      "bar_time": "2026-12-15T19:20:00+00:00",
+      "bar_age_minutes": 3.3,
+      "freshness": "FRESH",
+      "fetched_utc": "2026-12-15T19:28:16.359514+00:00",
+      "source": "Yahoo unofficial 5m",
+      "baseline": "8 positive-volume bars from previous 12 completed five-minute bars; not time-of-day adjusted"
     },
     {
       "ticker": "SMMT",
@@ -103,11 +91,35 @@
       "rvol5": "1.99",
       "baseline_quality": "STANDARD",
       "bar_time": "2026-12-15T19:20:00+00:00",
-      "bar_age_minutes": 1.0,
+      "bar_age_minutes": 3.3,
       "freshness": "FRESH",
-      "fetched_utc": "2026-12-15T19:26:02.237981+00:00",
+      "fetched_utc": "2026-12-15T19:28:16.364208+00:00",
       "source": "Yahoo unofficial 5m",
       "baseline": "12 positive-volume bars from previous 12 completed five-minute bars; not time-of-day adjusted"
+    },
+    {
+      "ticker": "REED",
+      "signal": "REVIEW",
+      "rvol5": "0.14",
+      "baseline_quality": "STANDARD",
+      "bar_time": "2026-12-15T19:15:00+00:00",
+      "bar_age_minutes": 8.3,
+      "freshness": "FRESH",
+      "fetched_utc": "2026-12-15T19:28:16.389879+00:00",
+      "source": "Yahoo unofficial 5m",
+      "baseline": "11 positive-volume bars from previous 12 completed five-minute bars; not time-of-day adjusted"
+    },
+    {
+      "ticker": "KTTA",
+      "signal": "REVIEW",
+      "rvol5": "0.09",
+      "baseline_quality": "LIMITED",
+      "bar_time": "2026-12-15T19:15:00+00:00",
+      "bar_age_minutes": 8.3,
+      "freshness": "FRESH",
+      "fetched_utc": "2026-12-15T19:28:16.427106+00:00",
+      "source": "Yahoo unofficial 5m",
+      "baseline": "3 positive-volume bars from previous 12 completed five-minute bars; not time-of-day adjusted"
     },
     {
       "ticker": "CYTK",
@@ -115,9 +127,9 @@
       "rvol5": "13.05",
       "baseline_quality": "STANDARD",
       "bar_time": "2026-12-15T19:20:00+00:00",
-      "bar_age_minutes": 1.0,
+      "bar_age_minutes": 3.3,
       "freshness": "FRESH",
-      "fetched_utc": "2026-12-15T19:26:02.261932+00:00",
+      "fetched_utc": "2026-12-15T19:28:16.465915+00:00",
       "source": "Yahoo unofficial 5m",
       "baseline": "12 positive-volume bars from previous 12 completed five-minute bars; not time-of-day adjusted"
     },
@@ -127,33 +139,9 @@
       "rvol5": "1.17",
       "baseline_quality": "STANDARD",
       "bar_time": "2026-12-15T19:20:00+00:00",
-      "bar_age_minutes": 1.0,
+      "bar_age_minutes": 3.3,
       "freshness": "FRESH",
-      "fetched_utc": "2026-12-15T19:26:02.263771+00:00",
-      "source": "Yahoo unofficial 5m",
-      "baseline": "12 positive-volume bars from previous 12 completed five-minute bars; not time-of-day adjusted"
-    },
-    {
-      "ticker": "SMR",
-      "signal": "REVIEW",
-      "rvol5": "0.9",
-      "baseline_quality": "STANDARD",
-      "bar_time": "2026-12-15T19:20:00+00:00",
-      "bar_age_minutes": 1.0,
-      "freshness": "FRESH",
-      "fetched_utc": "2026-12-15T19:26:02.267465+00:00",
-      "source": "Yahoo unofficial 5m",
-      "baseline": "12 positive-volume bars from previous 12 completed five-minute bars; not time-of-day adjusted"
-    },
-    {
-      "ticker": "IONQ",
-      "signal": "REVIEW",
-      "rvol5": "0.9",
-      "baseline_quality": "STANDARD",
-      "bar_time": "2026-12-15T19:20:00+00:00",
-      "bar_age_minutes": 1.0,
-      "freshness": "FRESH",
-      "fetched_utc": "2026-12-15T19:26:02.270575+00:00",
+      "fetched_utc": "2026-12-15T19:28:16.480374+00:00",
       "source": "Yahoo unofficial 5m",
       "baseline": "12 positive-volume bars from previous 12 completed five-minute bars; not time-of-day adjusted"
     },
@@ -163,21 +151,45 @@
       "rvol5": "0.28",
       "baseline_quality": "STANDARD",
       "bar_time": "2026-12-15T19:20:00+00:00",
-      "bar_age_minutes": 1.0,
+      "bar_age_minutes": 3.3,
       "freshness": "FRESH",
-      "fetched_utc": "2026-12-15T19:26:02.272039+00:00",
+      "fetched_utc": "2026-12-15T19:28:16.482196+00:00",
       "source": "Yahoo unofficial 5m",
       "baseline": "12 positive-volume bars from previous 12 completed five-minute bars; not time-of-day adjusted"
     },
     {
-      "ticker": "ARM",
+      "ticker": "UUUU",
+      "signal": "REVIEW",
+      "rvol5": "0.72",
+      "baseline_quality": "STANDARD",
+      "bar_time": "2026-12-15T19:20:00+00:00",
+      "bar_age_minutes": 3.3,
+      "freshness": "FRESH",
+      "fetched_utc": "2026-12-15T19:28:16.492904+00:00",
+      "source": "Yahoo unofficial 5m",
+      "baseline": "12 positive-volume bars from previous 12 completed five-minute bars; not time-of-day adjusted"
+    },
+    {
+      "ticker": "SMR",
       "signal": "REVIEW",
       "rvol5": "0.89",
       "baseline_quality": "STANDARD",
       "bar_time": "2026-12-15T19:20:00+00:00",
-      "bar_age_minutes": 1.0,
+      "bar_age_minutes": 3.3,
       "freshness": "FRESH",
-      "fetched_utc": "2026-12-15T19:26:02.274676+00:00",
+      "fetched_utc": "2026-12-15T19:28:16.494470+00:00",
+      "source": "Yahoo unofficial 5m",
+      "baseline": "12 positive-volume bars from previous 12 completed five-minute bars; not time-of-day adjusted"
+    },
+    {
+      "ticker": "OKLO",
+      "signal": "REVIEW",
+      "rvol5": "1.03",
+      "baseline_quality": "STANDARD",
+      "bar_time": "2026-12-15T19:20:00+00:00",
+      "bar_age_minutes": 3.3,
+      "freshness": "FRESH",
+      "fetched_utc": "2026-12-15T19:28:16.497078+00:00",
       "source": "Yahoo unofficial 5m",
       "baseline": "12 positive-volume bars from previous 12 completed five-minute bars; not time-of-day adjusted"
     },
@@ -187,71 +199,47 @@
       "rvol5": "1.0",
       "baseline_quality": "STANDARD",
       "bar_time": "2026-12-15T19:20:00+00:00",
-      "bar_age_minutes": 1.0,
+      "bar_age_minutes": 3.3,
       "freshness": "FRESH",
-      "fetched_utc": "2026-12-15T19:26:02.276132+00:00",
+      "fetched_utc": "2026-12-15T19:28:16.501566+00:00",
       "source": "Yahoo unofficial 5m",
       "baseline": "12 positive-volume bars from previous 12 completed five-minute bars; not time-of-day adjusted"
     },
     {
-      "ticker": "OKLO",
+      "ticker": "CHGA",
       "signal": "REVIEW",
-      "rvol5": "1.02",
-      "baseline_quality": "STANDARD",
-      "bar_time": "2026-12-15T19:20:00+00:00",
-      "bar_age_minutes": 1.0,
+      "rvol5": "0.28",
+      "baseline_quality": "LIMITED",
+      "bar_time": "2026-12-15T19:15:00+00:00",
+      "bar_age_minutes": 8.3,
       "freshness": "FRESH",
-      "fetched_utc": "2026-12-15T19:26:02.281138+00:00",
+      "fetched_utc": "2026-12-15T19:28:16.515421+00:00",
       "source": "Yahoo unofficial 5m",
-      "baseline": "12 positive-volume bars from previous 12 completed five-minute bars; not time-of-day adjusted"
+      "baseline": "5 positive-volume bars from previous 12 completed five-minute bars; not time-of-day adjusted"
     },
     {
-      "ticker": "RGTI",
+      "ticker": "ARM",
       "signal": "REVIEW",
-      "rvol5": "0.44",
+      "rvol5": "0.89",
       "baseline_quality": "STANDARD",
       "bar_time": "2026-12-15T19:20:00+00:00",
-      "bar_age_minutes": 1.0,
+      "bar_age_minutes": 3.3,
       "freshness": "FRESH",
-      "fetched_utc": "2026-12-15T19:26:02.282632+00:00",
+      "fetched_utc": "2026-12-15T19:28:16.516922+00:00",
       "source": "Yahoo unofficial 5m",
       "baseline": "12 positive-volume bars from previous 12 completed five-minute bars; not time-of-day adjusted"
     },
     {
-      "ticker": "UUUU",
+      "ticker": "IONQ",
       "signal": "REVIEW",
-      "rvol5": "0.76",
+      "rvol5": "0.89",
       "baseline_quality": "STANDARD",
       "bar_time": "2026-12-15T19:20:00+00:00",
-      "bar_age_minutes": 1.0,
+      "bar_age_minutes": 3.3,
       "freshness": "FRESH",
-      "fetched_utc": "2026-12-15T19:26:02.286834+00:00",
+      "fetched_utc": "2026-12-15T19:28:16.520582+00:00",
       "source": "Yahoo unofficial 5m",
       "baseline": "12 positive-volume bars from previous 12 completed five-minute bars; not time-of-day adjusted"
-    },
-    {
-      "ticker": "QBTS",
-      "signal": "REVIEW",
-      "rvol5": "1.05",
-      "baseline_quality": "STANDARD",
-      "bar_time": "2026-12-15T19:20:00+00:00",
-      "bar_age_minutes": 1.0,
-      "freshness": "FRESH",
-      "fetched_utc": "2026-12-15T19:26:02.289161+00:00",
-      "source": "Yahoo unofficial 5m",
-      "baseline": "12 positive-volume bars from previous 12 completed five-minute bars; not time-of-day adjusted"
-    },
-    {
-      "ticker": "LUCD",
-      "signal": "EARLY_PROVISIONAL",
-      "rvol5": "9.09",
-      "baseline_quality": "STANDARD",
-      "bar_time": "2026-12-15T19:20:00+00:00",
-      "bar_age_minutes": 1.0,
-      "freshness": "FRESH",
-      "fetched_utc": "2026-12-15T19:26:02.300468+00:00",
-      "source": "Yahoo unofficial 5m",
-      "baseline": "9 positive-volume bars from previous 12 completed five-minute bars; not time-of-day adjusted"
     },
     {
       "ticker": "DTSS",
@@ -259,23 +247,11 @@
       "rvol5": "1.05",
       "baseline_quality": "STANDARD",
       "bar_time": "2026-12-15T19:10:00+00:00",
-      "bar_age_minutes": 11.0,
+      "bar_age_minutes": 13.3,
       "freshness": "FRESH",
-      "fetched_utc": "2026-12-15T19:26:02.313154+00:00",
+      "fetched_utc": "2026-12-15T19:28:16.523373+00:00",
       "source": "Yahoo unofficial 5m",
       "baseline": "7 positive-volume bars from previous 12 completed five-minute bars; not time-of-day adjusted"
-    },
-    {
-      "ticker": "BAOS",
-      "signal": "REVIEW",
-      "rvol5": "0.31",
-      "baseline_quality": "STANDARD",
-      "bar_time": "2026-12-15T19:20:00+00:00",
-      "bar_age_minutes": 1.0,
-      "freshness": "FRESH",
-      "fetched_utc": "2026-12-15T19:26:02.333829+00:00",
-      "source": "Yahoo unofficial 5m",
-      "baseline": "9 positive-volume bars from previous 12 completed five-minute bars; not time-of-day adjusted"
     },
     {
       "ticker": "DUO",
@@ -283,21 +259,69 @@
       "rvol5": "0.49",
       "baseline_quality": "STANDARD",
       "bar_time": "2026-12-15T19:20:00+00:00",
-      "bar_age_minutes": 1.0,
+      "bar_age_minutes": 3.3,
       "freshness": "FRESH",
-      "fetched_utc": "2026-12-15T19:26:02.334635+00:00",
+      "fetched_utc": "2026-12-15T19:28:16.526351+00:00",
       "source": "Yahoo unofficial 5m",
       "baseline": "8 positive-volume bars from previous 12 completed five-minute bars; not time-of-day adjusted"
     },
     {
+      "ticker": "QBTS",
+      "signal": "REVIEW",
+      "rvol5": "1.05",
+      "baseline_quality": "STANDARD",
+      "bar_time": "2026-12-15T19:20:00+00:00",
+      "bar_age_minutes": 3.3,
+      "freshness": "FRESH",
+      "fetched_utc": "2026-12-15T19:28:16.531481+00:00",
+      "source": "Yahoo unofficial 5m",
+      "baseline": "12 positive-volume bars from previous 12 completed five-minute bars; not time-of-day adjusted"
+    },
+    {
       "ticker": "TAOP",
       "signal": "REVIEW",
-      "rvol5": "0.08",
+      "rvol5": "0.55",
+      "baseline_quality": "STANDARD",
+      "bar_time": "2026-12-15T19:20:00+00:00",
+      "bar_age_minutes": 3.3,
+      "freshness": "FRESH",
+      "fetched_utc": "2026-12-15T19:28:16.573713+00:00",
+      "source": "Yahoo unofficial 5m",
+      "baseline": "8 positive-volume bars from previous 12 completed five-minute bars; not time-of-day adjusted"
+    },
+    {
+      "ticker": "RGTI",
+      "signal": "REVIEW",
+      "rvol5": "0.44",
+      "baseline_quality": "STANDARD",
+      "bar_time": "2026-12-15T19:20:00+00:00",
+      "bar_age_minutes": 3.3,
+      "freshness": "FRESH",
+      "fetched_utc": "2026-12-15T19:28:16.588152+00:00",
+      "source": "Yahoo unofficial 5m",
+      "baseline": "12 positive-volume bars from previous 12 completed five-minute bars; not time-of-day adjusted"
+    },
+    {
+      "ticker": "BAOS",
+      "signal": "REVIEW",
+      "rvol5": "0.31",
+      "baseline_quality": "STANDARD",
+      "bar_time": "2026-12-15T19:20:00+00:00",
+      "bar_age_minutes": 3.3,
+      "freshness": "FRESH",
+      "fetched_utc": "2026-12-15T19:28:16.616905+00:00",
+      "source": "Yahoo unofficial 5m",
+      "baseline": "9 positive-volume bars from previous 12 completed five-minute bars; not time-of-day adjusted"
+    },
+    {
+      "ticker": "PLAG",
+      "signal": "EARLY_PROVISIONAL",
+      "rvol5": "7.9",
       "baseline_quality": "STANDARD",
       "bar_time": "2026-12-15T19:15:00+00:00",
-      "bar_age_minutes": 6.0,
+      "bar_age_minutes": 8.3,
       "freshness": "FRESH",
-      "fetched_utc": "2026-12-15T19:26:02.350602+00:00",
+      "fetched_utc": "2026-12-15T19:28:16.649071+00:00",
       "source": "Yahoo unofficial 5m",
       "baseline": "8 positive-volume bars from previous 12 completed five-minute bars; not time-of-day adjusted"
     },
@@ -307,9 +331,9 @@
       "rvol5": "1.19",
       "baseline_quality": "STANDARD",
       "bar_time": "2026-12-15T19:20:00+00:00",
-      "bar_age_minutes": 1.0,
+      "bar_age_minutes": 3.3,
       "freshness": "FRESH",
-      "fetched_utc": "2026-12-15T19:26:02.375585+00:00",
+      "fetched_utc": "2026-12-15T19:28:16.678134+00:00",
       "source": "Yahoo unofficial 5m",
       "baseline": "12 positive-volume bars from previous 12 completed five-minute bars; not time-of-day adjusted"
     },
@@ -317,73 +341,61 @@
       "ticker": "ESYN",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 1.79,
-      "minute_volume": 26.0,
-      "bar_time": "2026-12-16T04:24:00+09:00",
-      "bar_age_minutes": 2.0,
+      "price_usd": 1.85,
+      "minute_volume": 203.0,
+      "bar_time": "2026-12-16T04:26:00+09:00",
+      "bar_age_minutes": 2.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "PPCB",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 4.02,
-      "minute_volume": 29753.0,
-      "bar_time": "2026-12-16T04:24:00+09:00",
-      "bar_age_minutes": 2.0,
+      "price_usd": 3.91,
+      "minute_volume": 73253.0,
+      "bar_time": "2026-12-16T04:26:00+09:00",
+      "bar_age_minutes": 2.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "TE",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 1.04,
-      "minute_volume": 4902.0,
-      "bar_time": "2026-12-16T04:24:00+09:00",
-      "bar_age_minutes": 2.0,
+      "price_usd": 1.03,
+      "minute_volume": 3682.0,
+      "bar_time": "2026-12-16T04:25:00+09:00",
+      "bar_age_minutes": 3.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "ONDS",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 3.61,
-      "minute_volume": 13289.0,
-      "bar_time": "2026-12-16T04:24:00+09:00",
-      "bar_age_minutes": 2.0,
+      "price_usd": 3.625,
+      "minute_volume": 157837.0,
+      "bar_time": "2026-12-16T04:26:00+09:00",
+      "bar_age_minutes": 2.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "JOBY",
       "signal": "REVIEW",
       "rvol5": null,
       "price_usd": 3.44,
-      "minute_volume": 5268.0,
-      "bar_time": "2026-12-16T04:24:00+09:00",
-      "bar_age_minutes": 2.0,
+      "minute_volume": 16722.0,
+      "bar_time": "2026-12-16T04:26:00+09:00",
+      "bar_age_minutes": 2.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
-    },
-    {
-      "ticker": "EVO",
-      "signal": "REVIEW",
-      "rvol5": null,
-      "price_usd": 1.47,
-      "minute_volume": 2321.0,
-      "bar_time": "2026-12-16T04:20:00+09:00",
-      "bar_age_minutes": 6.0,
-      "freshness": "FRESH",
-      "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "CURR",
@@ -392,46 +404,46 @@
       "price_usd": 0.61105,
       "minute_volume": 372.0,
       "bar_time": "2026-12-16T04:23:00+09:00",
-      "bar_age_minutes": 3.0,
+      "bar_age_minutes": 5.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "XHG",
       "signal": "REVIEW",
       "rvol5": null,
       "price_usd": 1.87,
-      "minute_volume": 85.0,
-      "bar_time": "2026-12-16T04:23:00+09:00",
-      "bar_age_minutes": 3.0,
+      "minute_volume": 117.0,
+      "bar_time": "2026-12-16T04:25:00+09:00",
+      "bar_age_minutes": 3.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "TRNR",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 0.145,
-      "minute_volume": 30258.0,
-      "bar_time": "2026-12-16T04:23:00+09:00",
-      "bar_age_minutes": 3.0,
+      "price_usd": 0.1502,
+      "minute_volume": 21605.0,
+      "bar_time": "2026-12-16T04:25:00+09:00",
+      "bar_age_minutes": 3.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "IZM",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 2.018,
-      "minute_volume": 1.0,
-      "bar_time": "2026-12-16T04:21:00+09:00",
-      "bar_age_minutes": 5.0,
+      "price_usd": 2.01,
+      "minute_volume": 60.0,
+      "bar_time": "2026-12-16T04:26:00+09:00",
+      "bar_age_minutes": 2.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "AZI",
@@ -440,34 +452,46 @@
       "price_usd": 0.1557,
       "minute_volume": 700.0,
       "bar_time": "2026-12-16T04:23:00+09:00",
-      "bar_age_minutes": 3.0,
+      "bar_age_minutes": 5.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "TLRY",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 1.815,
-      "minute_volume": 475.0,
-      "bar_time": "2026-12-16T04:20:00+09:00",
-      "bar_age_minutes": 6.0,
+      "price_usd": 1.81,
+      "minute_volume": 3354.0,
+      "bar_time": "2026-12-16T04:26:00+09:00",
+      "bar_age_minutes": 2.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "VATE",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 2.615,
-      "minute_volume": 10.0,
-      "bar_time": "2026-12-16T04:24:00+09:00",
-      "bar_age_minutes": 2.0,
+      "price_usd": 2.59,
+      "minute_volume": 1386.0,
+      "bar_time": "2026-12-16T04:25:00+09:00",
+      "bar_age_minutes": 3.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
+    },
+    {
+      "ticker": "XPON",
+      "signal": "REVIEW",
+      "rvol5": null,
+      "price_usd": 1.535,
+      "minute_volume": 3468.0,
+      "bar_time": "2026-12-16T04:26:00+09:00",
+      "bar_age_minutes": 2.3,
+      "freshness": "FRESH",
+      "source": "Toss quote fallback; RVOL unavailable",
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "AMPG",
@@ -476,34 +500,34 @@
       "price_usd": 1.66,
       "minute_volume": 240.0,
       "bar_time": "2026-12-16T04:23:00+09:00",
-      "bar_age_minutes": 3.0,
+      "bar_age_minutes": 5.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "TRUG",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 0.9158,
-      "minute_volume": 201087.0,
-      "bar_time": "2026-12-16T04:24:00+09:00",
-      "bar_age_minutes": 2.0,
+      "price_usd": 0.9502,
+      "minute_volume": 284932.0,
+      "bar_time": "2026-12-16T04:26:00+09:00",
+      "bar_age_minutes": 2.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "CABO",
       "signal": "REVIEW",
       "rvol5": null,
       "price_usd": 3.36,
-      "minute_volume": 1647.0,
-      "bar_time": "2026-12-16T04:24:00+09:00",
-      "bar_age_minutes": 2.0,
+      "minute_volume": 310.0,
+      "bar_time": "2026-12-16T04:26:00+09:00",
+      "bar_age_minutes": 2.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "FBLG",
@@ -512,10 +536,10 @@
       "price_usd": 0.062,
       "minute_volume": 2200.0,
       "bar_time": "2026-12-16T04:22:00+09:00",
-      "bar_age_minutes": 4.0,
+      "bar_age_minutes": 6.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "RMSG",
@@ -524,70 +548,106 @@
       "price_usd": 0.1889,
       "minute_volume": 3227.0,
       "bar_time": "2026-12-16T04:23:00+09:00",
-      "bar_age_minutes": 3.0,
+      "bar_age_minutes": 5.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
+    },
+    {
+      "ticker": "YCBD",
+      "signal": "REVIEW",
+      "rvol5": null,
+      "price_usd": 0.3663,
+      "minute_volume": 133.0,
+      "bar_time": "2026-12-16T04:25:00+09:00",
+      "bar_age_minutes": 3.3,
+      "freshness": "FRESH",
+      "source": "Toss quote fallback; RVOL unavailable",
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "STLN",
       "signal": "REVIEW",
       "rvol5": null,
       "price_usd": 3.17,
-      "minute_volume": 1546.0,
+      "minute_volume": 1645.0,
       "bar_time": "2026-12-16T04:24:00+09:00",
-      "bar_age_minutes": 2.0,
+      "bar_age_minutes": 4.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "ZSQR",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 2.97,
-      "minute_volume": 100.0,
-      "bar_time": "2026-12-16T04:22:00+09:00",
-      "bar_age_minutes": 4.0,
+      "price_usd": 2.95,
+      "minute_volume": 601.0,
+      "bar_time": "2026-12-16T04:25:00+09:00",
+      "bar_age_minutes": 3.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "RIME",
       "signal": "REVIEW",
       "rvol5": null,
       "price_usd": 0.17645,
-      "minute_volume": 13.0,
+      "minute_volume": 201.0,
       "bar_time": "2026-12-16T04:24:00+09:00",
-      "bar_age_minutes": 2.0,
+      "bar_age_minutes": 4.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "SVRE",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 0.8801,
-      "minute_volume": 2668.0,
-      "bar_time": "2026-12-16T04:24:00+09:00",
-      "bar_age_minutes": 2.0,
+      "price_usd": 0.8926,
+      "minute_volume": 822.0,
+      "bar_time": "2026-12-16T04:26:00+09:00",
+      "bar_age_minutes": 2.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "AIFC",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 1.83,
-      "minute_volume": 2808.0,
-      "bar_time": "2026-12-16T04:23:00+09:00",
-      "bar_age_minutes": 3.0,
+      "price_usd": 1.81,
+      "minute_volume": 314.0,
+      "bar_time": "2026-12-16T04:26:00+09:00",
+      "bar_age_minutes": 2.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
+    },
+    {
+      "ticker": "DAIC",
+      "signal": "REVIEW",
+      "rvol5": null,
+      "price_usd": 0.35,
+      "minute_volume": 2869.0,
+      "bar_time": "2026-12-16T04:26:00+09:00",
+      "bar_age_minutes": 2.3,
+      "freshness": "FRESH",
+      "source": "Toss quote fallback; RVOL unavailable",
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
+    },
+    {
+      "ticker": "CRMN",
+      "signal": "REVIEW",
+      "rvol5": null,
+      "price_usd": 0.9061,
+      "minute_volume": 300.0,
+      "bar_time": "2026-12-16T04:26:00+09:00",
+      "bar_age_minutes": 2.3,
+      "freshness": "FRESH",
+      "source": "Toss quote fallback; RVOL unavailable",
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "MYND",
@@ -596,22 +656,22 @@
       "price_usd": 1.69,
       "minute_volume": 37.0,
       "bar_time": "2026-12-16T04:23:00+09:00",
-      "bar_age_minutes": 3.0,
+      "bar_age_minutes": 5.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "IMUX",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 0.7858,
-      "minute_volume": 850.0,
-      "bar_time": "2026-12-16T04:19:00+09:00",
-      "bar_age_minutes": 7.0,
+      "price_usd": 0.7828,
+      "minute_volume": 213.0,
+      "bar_time": "2026-12-16T04:26:00+09:00",
+      "bar_age_minutes": 2.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "PDC",
@@ -620,34 +680,34 @@
       "price_usd": 0.44,
       "minute_volume": 2600.0,
       "bar_time": "2026-12-16T04:23:00+09:00",
-      "bar_age_minutes": 3.0,
+      "bar_age_minutes": 5.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "AKAN",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 1.53,
-      "minute_volume": 909.0,
-      "bar_time": "2026-12-16T04:24:00+09:00",
-      "bar_age_minutes": 2.0,
+      "price_usd": 1.55,
+      "minute_volume": 43.0,
+      "bar_time": "2026-12-16T04:26:00+09:00",
+      "bar_age_minutes": 2.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "TROO",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 2.565,
-      "minute_volume": 1436.0,
-      "bar_time": "2026-12-16T04:21:00+09:00",
-      "bar_age_minutes": 5.0,
+      "price_usd": 2.59,
+      "minute_volume": 289.0,
+      "bar_time": "2026-12-16T04:26:00+09:00",
+      "bar_age_minutes": 2.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "YFOR",
@@ -656,46 +716,34 @@
       "price_usd": 0.85,
       "minute_volume": 268.0,
       "bar_time": "2026-12-16T04:24:00+09:00",
-      "bar_age_minutes": 2.0,
+      "bar_age_minutes": 4.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "RUBI",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 0.0331,
-      "minute_volume": 3816.0,
-      "bar_time": "2026-12-16T04:24:00+09:00",
-      "bar_age_minutes": 2.0,
+      "price_usd": 0.03335,
+      "minute_volume": 11774.0,
+      "bar_time": "2026-12-16T04:26:00+09:00",
+      "bar_age_minutes": 2.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "INO",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 1.395,
-      "minute_volume": 3103.0,
-      "bar_time": "2026-12-16T04:21:00+09:00",
-      "bar_age_minutes": 5.0,
+      "price_usd": 1.405,
+      "minute_volume": 13207.0,
+      "bar_time": "2026-12-16T04:26:00+09:00",
+      "bar_age_minutes": 2.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
-    },
-    {
-      "ticker": "PYPD",
-      "signal": "REVIEW",
-      "rvol5": null,
-      "price_usd": 3.75,
-      "minute_volume": 20.0,
-      "bar_time": "2026-12-16T04:21:00+09:00",
-      "bar_age_minutes": 5.0,
-      "freshness": "FRESH",
-      "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "CHRS",
@@ -704,34 +752,34 @@
       "price_usd": 0.39555,
       "minute_volume": 110.0,
       "bar_time": "2026-12-16T04:22:00+09:00",
-      "bar_age_minutes": 4.0,
+      "bar_age_minutes": 6.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "NRXP",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 2.335,
-      "minute_volume": 2158.0,
-      "bar_time": "2026-12-16T04:23:00+09:00",
-      "bar_age_minutes": 3.0,
+      "price_usd": 2.34,
+      "minute_volume": 292.0,
+      "bar_time": "2026-12-16T04:26:00+09:00",
+      "bar_age_minutes": 2.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "SVRA",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 4.3,
-      "minute_volume": 2221.0,
-      "bar_time": "2026-12-16T04:24:00+09:00",
-      "bar_age_minutes": 2.0,
+      "price_usd": 4.29,
+      "minute_volume": 5257.0,
+      "bar_time": "2026-12-16T04:25:00+09:00",
+      "bar_age_minutes": 3.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "CAPR",
@@ -740,202 +788,214 @@
       "price_usd": 1.641,
       "minute_volume": 1510.0,
       "bar_time": "2026-12-16T04:24:00+09:00",
-      "bar_age_minutes": 2.0,
+      "bar_age_minutes": 4.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
-    },
-    {
-      "ticker": "BKYI",
-      "signal": "REVIEW",
-      "rvol5": null,
-      "price_usd": 2.04,
-      "minute_volume": 445.0,
-      "bar_time": "2026-12-16T04:19:00+09:00",
-      "bar_age_minutes": 7.0,
-      "freshness": "FRESH",
-      "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "LX",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 0.88655,
-      "minute_volume": 4500.0,
-      "bar_time": "2026-12-16T04:24:00+09:00",
-      "bar_age_minutes": 2.0,
+      "price_usd": 0.8864,
+      "minute_volume": 1315.0,
+      "bar_time": "2026-12-16T04:26:00+09:00",
+      "bar_age_minutes": 2.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "VREX",
       "signal": "REVIEW",
       "rvol5": null,
       "price_usd": 18.36,
-      "minute_volume": 155.0,
+      "minute_volume": 158.0,
       "bar_time": "2026-12-16T04:24:00+09:00",
-      "bar_age_minutes": 2.0,
+      "bar_age_minutes": 4.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "NMRA",
       "signal": "REVIEW",
       "rvol5": null,
       "price_usd": 0.21955,
-      "minute_volume": 1177.0,
-      "bar_time": "2026-12-16T04:24:00+09:00",
-      "bar_age_minutes": 2.0,
+      "minute_volume": 1425.0,
+      "bar_time": "2026-12-16T04:26:00+09:00",
+      "bar_age_minutes": 2.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "LZ",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 4.055,
-      "minute_volume": 917.0,
-      "bar_time": "2026-12-16T04:24:00+09:00",
-      "bar_age_minutes": 2.0,
+      "price_usd": 4.06,
+      "minute_volume": 1617.0,
+      "bar_time": "2026-12-16T04:27:00+09:00",
+      "bar_age_minutes": 1.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "XNCR",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 39.44,
-      "minute_volume": 215.0,
-      "bar_time": "2026-12-16T04:24:00+09:00",
-      "bar_age_minutes": 2.0,
+      "price_usd": 39.42,
+      "minute_volume": 1817.0,
+      "bar_time": "2026-12-16T04:26:00+09:00",
+      "bar_age_minutes": 2.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "SGRY",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 25.71,
-      "minute_volume": 454.0,
-      "bar_time": "2026-12-16T04:24:00+09:00",
-      "bar_age_minutes": 2.0,
+      "price_usd": 25.705,
+      "minute_volume": 107.0,
+      "bar_time": "2026-12-16T04:26:00+09:00",
+      "bar_age_minutes": 2.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "CRML",
       "signal": "REVIEW",
       "rvol5": null,
       "price_usd": 2.165,
-      "minute_volume": 4249.0,
-      "bar_time": "2026-12-16T04:24:00+09:00",
-      "bar_age_minutes": 2.0,
+      "minute_volume": 9043.0,
+      "bar_time": "2026-12-16T04:26:00+09:00",
+      "bar_age_minutes": 2.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "RCT",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 1.145,
-      "minute_volume": 731.0,
-      "bar_time": "2026-12-16T04:19:00+09:00",
-      "bar_age_minutes": 7.0,
+      "price_usd": 1.1,
+      "minute_volume": 4010.0,
+      "bar_time": "2026-12-16T04:26:00+09:00",
+      "bar_age_minutes": 2.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "XXII",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 0.19345,
-      "minute_volume": 465.0,
-      "bar_time": "2026-12-16T04:24:00+09:00",
-      "bar_age_minutes": 2.0,
+      "price_usd": 0.1911,
+      "minute_volume": 135.0,
+      "bar_time": "2026-12-16T04:26:00+09:00",
+      "bar_age_minutes": 2.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "SRTM",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 0.0871,
-      "minute_volume": 14067.0,
-      "bar_time": "2026-12-16T04:24:00+09:00",
-      "bar_age_minutes": 2.0,
+      "price_usd": 0.087,
+      "minute_volume": 17795.0,
+      "bar_time": "2026-12-16T04:27:00+09:00",
+      "bar_age_minutes": 1.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "BRAI",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 1.055,
-      "minute_volume": 592.0,
-      "bar_time": "2026-12-16T04:21:00+09:00",
-      "bar_age_minutes": 5.0,
+      "price_usd": 1.05,
+      "minute_volume": 500.0,
+      "bar_time": "2026-12-16T04:27:00+09:00",
+      "bar_age_minutes": 1.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
+    },
+    {
+      "ticker": "DAVI",
+      "signal": "REVIEW",
+      "rvol5": null,
+      "price_usd": 0.4399,
+      "minute_volume": 50.0,
+      "bar_time": "2026-12-16T04:25:00+09:00",
+      "bar_age_minutes": 3.3,
+      "freshness": "FRESH",
+      "source": "Toss quote fallback; RVOL unavailable",
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "RENT",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 1.1,
-      "minute_volume": 14.0,
-      "bar_time": "2026-12-16T04:23:00+09:00",
-      "bar_age_minutes": 3.0,
+      "price_usd": 1.12,
+      "minute_volume": 1734.0,
+      "bar_time": "2026-12-16T04:24:00+09:00",
+      "bar_age_minutes": 4.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "RDNT",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 66.78,
-      "minute_volume": 2926.0,
-      "bar_time": "2026-12-16T04:23:00+09:00",
-      "bar_age_minutes": 3.0,
+      "price_usd": 66.81,
+      "minute_volume": 322.0,
+      "bar_time": "2026-12-16T04:26:00+09:00",
+      "bar_age_minutes": 2.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
-      "ticker": "SNTI",
+      "ticker": "BOLT",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 0.8803,
-      "minute_volume": 90.0,
-      "bar_time": "2026-12-16T04:20:00+09:00",
-      "bar_age_minutes": 6.0,
+      "price_usd": 5.37,
+      "minute_volume": 9.0,
+      "bar_time": "2026-12-16T04:25:00+09:00",
+      "bar_age_minutes": 3.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "ABOS",
       "signal": "REVIEW",
       "rvol5": null,
       "price_usd": 0.18785,
-      "minute_volume": 17.0,
-      "bar_time": "2026-12-16T04:22:00+09:00",
-      "bar_age_minutes": 4.0,
+      "minute_volume": 114.0,
+      "bar_time": "2026-12-16T04:26:00+09:00",
+      "bar_age_minutes": 2.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
+    },
+    {
+      "ticker": "EFOI",
+      "signal": "REVIEW",
+      "rvol5": null,
+      "price_usd": 2.435,
+      "minute_volume": 100.0,
+      "bar_time": "2026-12-16T04:25:00+09:00",
+      "bar_age_minutes": 3.3,
+      "freshness": "FRESH",
+      "source": "Toss quote fallback; RVOL unavailable",
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "CTOR",
@@ -943,11 +1003,23 @@
       "rvol5": null,
       "price_usd": 0.6278,
       "minute_volume": 1.0,
-      "bar_time": "2026-12-16T04:23:00+09:00",
-      "bar_age_minutes": 3.0,
+      "bar_time": "2026-12-16T04:25:00+09:00",
+      "bar_age_minutes": 3.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
+    },
+    {
+      "ticker": "NCPL",
+      "signal": "REVIEW",
+      "rvol5": null,
+      "price_usd": 0.4759,
+      "minute_volume": 208.0,
+      "bar_time": "2026-12-16T04:26:00+09:00",
+      "bar_age_minutes": 2.3,
+      "freshness": "FRESH",
+      "source": "Toss quote fallback; RVOL unavailable",
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "DKI",
@@ -956,10 +1028,10 @@
       "price_usd": 0.9814,
       "minute_volume": 2.0,
       "bar_time": "2026-12-16T04:22:00+09:00",
-      "bar_age_minutes": 4.0,
+      "bar_age_minutes": 6.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "NUWE",
@@ -968,10 +1040,10 @@
       "price_usd": 5.11,
       "minute_volume": 160.0,
       "bar_time": "2026-12-16T04:23:00+09:00",
-      "bar_age_minutes": 3.0,
+      "bar_age_minutes": 5.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "WKHS",
@@ -980,46 +1052,58 @@
       "price_usd": 2.4,
       "minute_volume": 321.0,
       "bar_time": "2026-12-16T04:24:00+09:00",
-      "bar_age_minutes": 2.0,
+      "bar_age_minutes": 4.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
+    },
+    {
+      "ticker": "SLGB",
+      "signal": "REVIEW",
+      "rvol5": null,
+      "price_usd": 0.1412,
+      "minute_volume": 50.0,
+      "bar_time": "2026-12-16T04:25:00+09:00",
+      "bar_age_minutes": 3.3,
+      "freshness": "FRESH",
+      "source": "Toss quote fallback; RVOL unavailable",
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "HUBC",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 0.1291,
-      "minute_volume": 4683.0,
-      "bar_time": "2026-12-16T04:24:00+09:00",
-      "bar_age_minutes": 2.0,
+      "price_usd": 0.1295,
+      "minute_volume": 2726.0,
+      "bar_time": "2026-12-16T04:27:00+09:00",
+      "bar_age_minutes": 1.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "CPRI",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 14.76,
-      "minute_volume": 2515.0,
-      "bar_time": "2026-12-16T04:24:00+09:00",
-      "bar_age_minutes": 2.0,
+      "price_usd": 14.74,
+      "minute_volume": 627.0,
+      "bar_time": "2026-12-16T04:27:00+09:00",
+      "bar_age_minutes": 1.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "BGL",
       "signal": "REVIEW",
       "rvol5": null,
       "price_usd": 0.54,
-      "minute_volume": 107.0,
-      "bar_time": "2026-12-16T04:24:00+09:00",
-      "bar_age_minutes": 2.0,
+      "minute_volume": 304.0,
+      "bar_time": "2026-12-16T04:26:00+09:00",
+      "bar_age_minutes": 2.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "AMSS",
@@ -1028,10 +1112,10 @@
       "price_usd": 0.1275,
       "minute_volume": 800.0,
       "bar_time": "2026-12-16T04:24:00+09:00",
-      "bar_age_minutes": 2.0,
+      "bar_age_minutes": 4.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "PARA",
@@ -1040,22 +1124,34 @@
       "price_usd": 1.71,
       "minute_volume": 359.0,
       "bar_time": "2026-12-16T04:23:00+09:00",
-      "bar_age_minutes": 3.0,
+      "bar_age_minutes": 5.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
+    },
+    {
+      "ticker": "WHLR",
+      "signal": "REVIEW",
+      "rvol5": null,
+      "price_usd": 0.3113,
+      "minute_volume": 3248.0,
+      "bar_time": "2026-12-16T04:26:00+09:00",
+      "bar_age_minutes": 2.3,
+      "freshness": "FRESH",
+      "source": "Toss quote fallback; RVOL unavailable",
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "TTRX",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 5.67,
-      "minute_volume": 28.0,
-      "bar_time": "2026-12-16T04:24:00+09:00",
-      "bar_age_minutes": 2.0,
+      "price_usd": 5.65,
+      "minute_volume": 18.0,
+      "bar_time": "2026-12-16T04:25:00+09:00",
+      "bar_age_minutes": 3.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "WXM",
@@ -1064,94 +1160,70 @@
       "price_usd": 0.8814,
       "minute_volume": 73.0,
       "bar_time": "2026-12-16T04:22:00+09:00",
-      "bar_age_minutes": 4.0,
+      "bar_age_minutes": 6.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
-    },
-    {
-      "ticker": "YDKG",
-      "signal": "REVIEW",
-      "rvol5": null,
-      "price_usd": 0.5254,
-      "minute_volume": 107.0,
-      "bar_time": "2026-12-16T04:20:00+09:00",
-      "bar_age_minutes": 6.0,
-      "freshness": "FRESH",
-      "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "KYMR",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 154.36,
-      "minute_volume": 30.0,
-      "bar_time": "2026-12-16T04:25:00+09:00",
-      "bar_age_minutes": 1.0,
+      "price_usd": 154.55,
+      "minute_volume": 270.0,
+      "bar_time": "2026-12-16T04:26:00+09:00",
+      "bar_age_minutes": 2.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "ALAB",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 190.69,
-      "minute_volume": 1890.0,
-      "bar_time": "2026-12-16T04:24:00+09:00",
-      "bar_age_minutes": 2.0,
+      "price_usd": 190.51,
+      "minute_volume": 1193.0,
+      "bar_time": "2026-12-16T04:27:00+09:00",
+      "bar_age_minutes": 1.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "MRVL",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 152.22,
-      "minute_volume": 1448.0,
-      "bar_time": "2026-12-16T04:25:00+09:00",
-      "bar_age_minutes": 1.0,
+      "price_usd": 152.01,
+      "minute_volume": 7281.0,
+      "bar_time": "2026-12-16T04:27:00+09:00",
+      "bar_age_minutes": 1.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "DTIL",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 7.34,
-      "minute_volume": 127.0,
-      "bar_time": "2026-12-16T04:23:00+09:00",
-      "bar_age_minutes": 3.0,
+      "price_usd": 7.345,
+      "minute_volume": 304.0,
+      "bar_time": "2026-12-16T04:26:00+09:00",
+      "bar_age_minutes": 2.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "DFNS",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 0.80485,
-      "minute_volume": 4317.0,
-      "bar_time": "2026-12-16T04:21:00+09:00",
-      "bar_age_minutes": 5.0,
+      "price_usd": 0.8096,
+      "minute_volume": 14351.0,
+      "bar_time": "2026-12-16T04:27:00+09:00",
+      "bar_age_minutes": 1.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
-    },
-    {
-      "ticker": "HOWL",
-      "signal": "REVIEW",
-      "rvol5": null,
-      "price_usd": 1.0001,
-      "minute_volume": 110.0,
-      "bar_time": "2026-12-16T04:20:00+09:00",
-      "bar_age_minutes": 6.0,
-      "freshness": "FRESH",
-      "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "BCTX",
@@ -1160,10 +1232,10 @@
       "price_usd": 1.95,
       "minute_volume": 3.0,
       "bar_time": "2026-12-16T04:24:00+09:00",
-      "bar_age_minutes": 2.0,
+      "bar_age_minutes": 4.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "IMRX",
@@ -1172,10 +1244,10 @@
       "price_usd": 3.295,
       "minute_volume": 940.0,
       "bar_time": "2026-12-16T04:24:00+09:00",
-      "bar_age_minutes": 2.0,
+      "bar_age_minutes": 4.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "CLDI",
@@ -1184,34 +1256,34 @@
       "price_usd": 0.7502,
       "minute_volume": 64.0,
       "bar_time": "2026-12-16T04:22:00+09:00",
-      "bar_age_minutes": 4.0,
+      "bar_age_minutes": 6.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "CNSY",
       "signal": "REVIEW",
       "rvol5": null,
       "price_usd": 0.69695,
-      "minute_volume": 125.0,
-      "bar_time": "2026-12-16T04:20:00+09:00",
-      "bar_age_minutes": 6.0,
+      "minute_volume": 100.0,
+      "bar_time": "2026-12-16T04:25:00+09:00",
+      "bar_age_minutes": 3.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "DBGI",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 0.1236,
-      "minute_volume": 4200.0,
-      "bar_time": "2026-12-16T04:20:00+09:00",
-      "bar_age_minutes": 6.0,
+      "price_usd": 0.1258,
+      "minute_volume": 1579.0,
+      "bar_time": "2026-12-16T04:25:00+09:00",
+      "bar_age_minutes": 3.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "EDSA",
@@ -1220,46 +1292,46 @@
       "price_usd": 2.04,
       "minute_volume": 600.0,
       "bar_time": "2026-12-16T04:24:00+09:00",
-      "bar_age_minutes": 2.0,
+      "bar_age_minutes": 4.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "PCT",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 1.795,
-      "minute_volume": 1503.0,
-      "bar_time": "2026-12-16T04:23:00+09:00",
-      "bar_age_minutes": 3.0,
+      "price_usd": 1.77,
+      "minute_volume": 9098.0,
+      "bar_time": "2026-12-16T04:27:00+09:00",
+      "bar_age_minutes": 1.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "HPAI",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 6.1,
-      "minute_volume": 1243.0,
-      "bar_time": "2026-12-16T04:24:00+09:00",
-      "bar_age_minutes": 2.0,
+      "price_usd": 5.81,
+      "minute_volume": 62.0,
+      "bar_time": "2026-12-16T04:25:00+09:00",
+      "bar_age_minutes": 3.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "SATL",
       "signal": "REVIEW",
       "rvol5": null,
       "price_usd": 2.145,
-      "minute_volume": 8592.0,
-      "bar_time": "2026-12-16T04:24:00+09:00",
-      "bar_age_minutes": 2.0,
+      "minute_volume": 5464.0,
+      "bar_time": "2026-12-16T04:27:00+09:00",
+      "bar_age_minutes": 1.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "QTEX",
@@ -1268,58 +1340,58 @@
       "price_usd": 0.811,
       "minute_volume": 12100.0,
       "bar_time": "2026-12-16T04:24:00+09:00",
-      "bar_age_minutes": 2.0,
+      "bar_age_minutes": 4.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "CMPX",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 0.77305,
-      "minute_volume": 31680.0,
-      "bar_time": "2026-12-16T04:24:00+09:00",
-      "bar_age_minutes": 2.0,
+      "price_usd": 0.77705,
+      "minute_volume": 1844.0,
+      "bar_time": "2026-12-16T04:27:00+09:00",
+      "bar_age_minutes": 1.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "SMX",
       "signal": "REVIEW",
       "rvol5": null,
       "price_usd": 2.955,
-      "minute_volume": 10.0,
-      "bar_time": "2026-12-16T04:24:00+09:00",
-      "bar_age_minutes": 2.0,
+      "minute_volume": 17.0,
+      "bar_time": "2026-12-16T04:27:00+09:00",
+      "bar_age_minutes": 1.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "AUUD",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 1.8413,
-      "minute_volume": 7235.0,
-      "bar_time": "2026-12-16T04:25:00+09:00",
-      "bar_age_minutes": 1.0,
+      "price_usd": 1.8187,
+      "minute_volume": 8186.0,
+      "bar_time": "2026-12-16T04:27:00+09:00",
+      "bar_age_minutes": 1.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "ZURA",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 0.8832,
-      "minute_volume": 517.0,
-      "bar_time": "2026-12-16T04:20:00+09:00",
-      "bar_age_minutes": 6.0,
+      "price_usd": 0.889,
+      "minute_volume": 822.0,
+      "bar_time": "2026-12-16T04:27:00+09:00",
+      "bar_age_minutes": 1.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "BDMD",
@@ -1327,23 +1399,23 @@
       "rvol5": null,
       "price_usd": 0.0985,
       "minute_volume": 100.0,
-      "bar_time": "2026-12-16T04:23:00+09:00",
-      "bar_age_minutes": 3.0,
+      "bar_time": "2026-12-16T04:26:00+09:00",
+      "bar_age_minutes": 2.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "SOC",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 0.56565,
-      "minute_volume": 17199.0,
-      "bar_time": "2026-12-16T04:25:00+09:00",
-      "bar_age_minutes": 1.0,
+      "price_usd": 0.5656,
+      "minute_volume": 29173.0,
+      "bar_time": "2026-12-16T04:27:00+09:00",
+      "bar_age_minutes": 1.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "NNOX",
@@ -1352,10 +1424,10 @@
       "price_usd": 0.2135,
       "minute_volume": 700.0,
       "bar_time": "2026-12-16T04:23:00+09:00",
-      "bar_age_minutes": 3.0,
+      "bar_age_minutes": 5.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "OSTX",
@@ -1364,46 +1436,46 @@
       "price_usd": 0.908,
       "minute_volume": 5636.0,
       "bar_time": "2026-12-16T04:24:00+09:00",
-      "bar_age_minutes": 2.0,
+      "bar_age_minutes": 4.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "ATPC",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 1.63,
-      "minute_volume": 8162.0,
-      "bar_time": "2026-12-16T04:25:00+09:00",
-      "bar_age_minutes": 1.0,
+      "price_usd": 1.64,
+      "minute_volume": 10036.0,
+      "bar_time": "2026-12-16T04:27:00+09:00",
+      "bar_age_minutes": 1.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "CISS",
       "signal": "REVIEW",
       "rvol5": null,
       "price_usd": 1.27,
-      "minute_volume": 599.0,
-      "bar_time": "2026-12-16T04:24:00+09:00",
-      "bar_age_minutes": 2.0,
+      "minute_volume": 33.0,
+      "bar_time": "2026-12-16T04:25:00+09:00",
+      "bar_age_minutes": 3.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "NIVF",
       "signal": "REVIEW",
       "rvol5": null,
       "price_usd": 0.0318,
-      "minute_volume": 19685.0,
-      "bar_time": "2026-12-16T04:23:00+09:00",
-      "bar_age_minutes": 3.0,
+      "minute_volume": 32308.0,
+      "bar_time": "2026-12-16T04:26:00+09:00",
+      "bar_age_minutes": 2.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "JAGX",
@@ -1412,94 +1484,94 @@
       "price_usd": 6.09,
       "minute_volume": 58.0,
       "bar_time": "2026-12-16T04:23:00+09:00",
-      "bar_age_minutes": 3.0,
+      "bar_age_minutes": 5.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
+    },
+    {
+      "ticker": "FGL",
+      "signal": "REVIEW",
+      "rvol5": null,
+      "price_usd": 0.5826,
+      "minute_volume": 50.0,
+      "bar_time": "2026-12-16T04:26:00+09:00",
+      "bar_age_minutes": 2.3,
+      "freshness": "FRESH",
+      "source": "Toss quote fallback; RVOL unavailable",
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "SES",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 0.3735,
-      "minute_volume": 3310.0,
-      "bar_time": "2026-12-16T04:24:00+09:00",
-      "bar_age_minutes": 2.0,
+      "price_usd": 0.37395,
+      "minute_volume": 2251.0,
+      "bar_time": "2026-12-16T04:26:00+09:00",
+      "bar_age_minutes": 2.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "NIO",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 2.59,
-      "minute_volume": 84908.0,
-      "bar_time": "2026-12-16T04:25:00+09:00",
-      "bar_age_minutes": 1.0,
+      "price_usd": 2.596,
+      "minute_volume": 198905.0,
+      "bar_time": "2026-12-16T04:27:00+09:00",
+      "bar_age_minutes": 1.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "CTMX",
       "signal": "REVIEW",
       "rvol5": null,
       "price_usd": 2.16,
-      "minute_volume": 14029.0,
-      "bar_time": "2026-12-16T04:24:00+09:00",
-      "bar_age_minutes": 2.0,
+      "minute_volume": 16330.0,
+      "bar_time": "2026-12-16T04:26:00+09:00",
+      "bar_age_minutes": 2.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "RZAI",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 0.8301,
-      "minute_volume": 101.0,
-      "bar_time": "2026-12-16T04:22:00+09:00",
-      "bar_age_minutes": 4.0,
+      "price_usd": 0.83555,
+      "minute_volume": 10100.0,
+      "bar_time": "2026-12-16T04:27:00+09:00",
+      "bar_age_minutes": 1.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "PEPG",
       "signal": "REVIEW",
       "rvol5": null,
       "price_usd": 4.94,
-      "minute_volume": 1894.0,
-      "bar_time": "2026-12-16T04:24:00+09:00",
-      "bar_age_minutes": 2.0,
+      "minute_volume": 2727.0,
+      "bar_time": "2026-12-16T04:26:00+09:00",
+      "bar_age_minutes": 2.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
-    },
-    {
-      "ticker": "PXLW",
-      "signal": "REVIEW",
-      "rvol5": null,
-      "price_usd": 6.915,
-      "minute_volume": 30.0,
-      "bar_time": "2026-12-16T04:21:00+09:00",
-      "bar_age_minutes": 5.0,
-      "freshness": "FRESH",
-      "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "TTEC",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 3.89,
-      "minute_volume": 230.0,
-      "bar_time": "2026-12-16T04:21:00+09:00",
-      "bar_age_minutes": 5.0,
+      "price_usd": 3.875,
+      "minute_volume": 1938.0,
+      "bar_time": "2026-12-16T04:27:00+09:00",
+      "bar_age_minutes": 1.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "SKYE",
@@ -1508,22 +1580,22 @@
       "price_usd": 0.93265,
       "minute_volume": 100.0,
       "bar_time": "2026-12-16T04:24:00+09:00",
-      "bar_age_minutes": 2.0,
+      "bar_age_minutes": 4.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "IHRT",
       "signal": "REVIEW",
       "rvol5": null,
       "price_usd": 0.39045,
-      "minute_volume": 141.0,
-      "bar_time": "2026-12-16T04:24:00+09:00",
-      "bar_age_minutes": 2.0,
+      "minute_volume": 15.0,
+      "bar_time": "2026-12-16T04:27:00+09:00",
+      "bar_age_minutes": 1.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "RCKT",
@@ -1532,10 +1604,10 @@
       "price_usd": 2.36,
       "minute_volume": 918.0,
       "bar_time": "2026-12-16T04:23:00+09:00",
-      "bar_age_minutes": 3.0,
+      "bar_age_minutes": 5.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "SLXN",
@@ -1544,58 +1616,34 @@
       "price_usd": 1.46,
       "minute_volume": 33.0,
       "bar_time": "2026-12-16T04:23:00+09:00",
-      "bar_age_minutes": 3.0,
+      "bar_age_minutes": 5.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
-    },
-    {
-      "ticker": "WBUY",
-      "signal": "REVIEW",
-      "rvol5": null,
-      "price_usd": 0.5699,
-      "minute_volume": 2024.0,
-      "bar_time": "2026-12-16T04:20:00+09:00",
-      "bar_age_minutes": 6.0,
-      "freshness": "FRESH",
-      "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "EOSE",
       "signal": "REVIEW",
       "rvol5": null,
       "price_usd": 1.285,
-      "minute_volume": 11619.0,
-      "bar_time": "2026-12-16T04:23:00+09:00",
-      "bar_age_minutes": 3.0,
+      "minute_volume": 388.0,
+      "bar_time": "2026-12-16T04:27:00+09:00",
+      "bar_age_minutes": 1.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "WKSP",
       "signal": "REVIEW",
       "rvol5": null,
       "price_usd": 0.34545,
-      "minute_volume": 2371.0,
-      "bar_time": "2026-12-16T04:22:00+09:00",
-      "bar_age_minutes": 4.0,
+      "minute_volume": 14.0,
+      "bar_time": "2026-12-16T04:25:00+09:00",
+      "bar_age_minutes": 3.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
-    },
-    {
-      "ticker": "BMGL",
-      "signal": "REVIEW",
-      "rvol5": null,
-      "price_usd": 0.38015,
-      "minute_volume": 3888.0,
-      "bar_time": "2026-12-16T04:21:00+09:00",
-      "bar_age_minutes": 5.0,
-      "freshness": "FRESH",
-      "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "CRE",
@@ -1604,10 +1652,10 @@
       "price_usd": 2.7,
       "minute_volume": 155.0,
       "bar_time": "2026-12-16T04:24:00+09:00",
-      "bar_age_minutes": 2.0,
+      "bar_age_minutes": 4.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "VWAV",
@@ -1616,46 +1664,34 @@
       "price_usd": 1.3,
       "minute_volume": 100.0,
       "bar_time": "2026-12-16T04:25:00+09:00",
-      "bar_age_minutes": 1.0,
+      "bar_age_minutes": 3.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
-    },
-    {
-      "ticker": "GYGY",
-      "signal": "REVIEW",
-      "rvol5": null,
-      "price_usd": 0.235,
-      "minute_volume": 361.0,
-      "bar_time": "2026-12-16T04:21:00+09:00",
-      "bar_age_minutes": 5.0,
-      "freshness": "FRESH",
-      "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "POAS",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 1.93,
-      "minute_volume": 1241.0,
-      "bar_time": "2026-12-16T04:25:00+09:00",
-      "bar_age_minutes": 1.0,
+      "price_usd": 1.92,
+      "minute_volume": 993.0,
+      "bar_time": "2026-12-16T04:27:00+09:00",
+      "bar_age_minutes": 1.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "GP",
       "signal": "REVIEW",
       "rvol5": null,
       "price_usd": 0.93,
-      "minute_volume": 290.0,
+      "minute_volume": 390.0,
       "bar_time": "2026-12-16T04:25:00+09:00",
-      "bar_age_minutes": 1.0,
+      "bar_age_minutes": 3.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "SNAL",
@@ -1664,34 +1700,34 @@
       "price_usd": 1.7,
       "minute_volume": 110.0,
       "bar_time": "2026-12-16T04:22:00+09:00",
-      "bar_age_minutes": 4.0,
+      "bar_age_minutes": 6.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "QSI",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 1.1,
-      "minute_volume": 530.0,
-      "bar_time": "2026-12-16T04:25:00+09:00",
-      "bar_age_minutes": 1.0,
+      "price_usd": 1.11,
+      "minute_volume": 787.0,
+      "bar_time": "2026-12-16T04:27:00+09:00",
+      "bar_age_minutes": 1.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "AREC",
       "signal": "REVIEW",
       "rvol5": null,
       "price_usd": 1.135,
-      "minute_volume": 18319.0,
-      "bar_time": "2026-12-16T04:24:00+09:00",
-      "bar_age_minutes": 2.0,
+      "minute_volume": 101.0,
+      "bar_time": "2026-12-16T04:27:00+09:00",
+      "bar_age_minutes": 1.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "SOAR",
@@ -1700,22 +1736,22 @@
       "price_usd": 0.1859,
       "minute_volume": 776.0,
       "bar_time": "2026-12-16T04:23:00+09:00",
-      "bar_age_minutes": 3.0,
+      "bar_age_minutes": 5.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "HRTX",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 0.2523,
-      "minute_volume": 3444.0,
-      "bar_time": "2026-12-16T04:24:00+09:00",
-      "bar_age_minutes": 2.0,
+      "price_usd": 0.2519,
+      "minute_volume": 3615.0,
+      "bar_time": "2026-12-16T04:26:00+09:00",
+      "bar_age_minutes": 2.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "BIVI",
@@ -1724,22 +1760,22 @@
       "price_usd": 0.71,
       "minute_volume": 3.0,
       "bar_time": "2026-12-16T04:23:00+09:00",
-      "bar_age_minutes": 3.0,
+      "bar_age_minutes": 5.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "GNLN",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 1.68,
-      "minute_volume": 1648.0,
-      "bar_time": "2026-12-16T04:20:00+09:00",
-      "bar_age_minutes": 6.0,
+      "price_usd": 1.64,
+      "minute_volume": 3994.0,
+      "bar_time": "2026-12-16T04:27:00+09:00",
+      "bar_age_minutes": 1.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "ONFO",
@@ -1748,46 +1784,58 @@
       "price_usd": 0.4194,
       "minute_volume": 93.0,
       "bar_time": "2026-12-16T04:23:00+09:00",
-      "bar_age_minutes": 3.0,
+      "bar_age_minutes": 5.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "MEDS",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 1.025,
-      "minute_volume": 295.0,
-      "bar_time": "2026-12-16T04:20:00+09:00",
-      "bar_age_minutes": 6.0,
+      "price_usd": 0.9547,
+      "minute_volume": 26938.0,
+      "bar_time": "2026-12-16T04:27:00+09:00",
+      "bar_age_minutes": 1.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "FOXX",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 1.81,
-      "minute_volume": 24.0,
-      "bar_time": "2026-12-16T04:25:00+09:00",
-      "bar_age_minutes": 1.0,
+      "price_usd": 1.98,
+      "minute_volume": 60.0,
+      "bar_time": "2026-12-16T04:26:00+09:00",
+      "bar_age_minutes": 2.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
+    },
+    {
+      "ticker": "BRNX",
+      "signal": "REVIEW",
+      "rvol5": null,
+      "price_usd": 0.54,
+      "minute_volume": 200.0,
+      "bar_time": "2026-12-16T04:26:00+09:00",
+      "bar_age_minutes": 2.3,
+      "freshness": "FRESH",
+      "source": "Toss quote fallback; RVOL unavailable",
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "JDZG",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 1.455,
-      "minute_volume": 5397.0,
-      "bar_time": "2026-12-16T04:23:00+09:00",
-      "bar_age_minutes": 3.0,
+      "price_usd": 1.49,
+      "minute_volume": 3362.0,
+      "bar_time": "2026-12-16T04:27:00+09:00",
+      "bar_age_minutes": 1.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "CRDF",
@@ -1796,154 +1844,166 @@
       "price_usd": 0.6662,
       "minute_volume": 318.0,
       "bar_time": "2026-12-16T04:23:00+09:00",
-      "bar_age_minutes": 3.0,
+      "bar_age_minutes": 5.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "GPUS",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 0.1156,
-      "minute_volume": 2020.0,
-      "bar_time": "2026-12-16T04:25:00+09:00",
-      "bar_age_minutes": 1.0,
+      "price_usd": 0.1158,
+      "minute_volume": 24979.0,
+      "bar_time": "2026-12-16T04:27:00+09:00",
+      "bar_age_minutes": 1.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "ADAG",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 1.305,
-      "minute_volume": 986.0,
-      "bar_time": "2026-12-16T04:22:00+09:00",
-      "bar_age_minutes": 4.0,
+      "price_usd": 1.3,
+      "minute_volume": 7618.0,
+      "bar_time": "2026-12-16T04:26:00+09:00",
+      "bar_age_minutes": 2.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
+    },
+    {
+      "ticker": "WETH",
+      "signal": "REVIEW",
+      "rvol5": null,
+      "price_usd": 0.7995,
+      "minute_volume": 65.0,
+      "bar_time": "2026-12-16T04:27:00+09:00",
+      "bar_age_minutes": 1.3,
+      "freshness": "FRESH",
+      "source": "Toss quote fallback; RVOL unavailable",
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "FLX",
       "signal": "REVIEW",
       "rvol5": null,
       "price_usd": 1.5,
-      "minute_volume": 200.0,
-      "bar_time": "2026-12-16T04:25:00+09:00",
-      "bar_age_minutes": 1.0,
+      "minute_volume": 599.0,
+      "bar_time": "2026-12-16T04:26:00+09:00",
+      "bar_age_minutes": 2.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "MTEN",
       "signal": "REVIEW",
       "rvol5": null,
       "price_usd": 0.9412,
-      "minute_volume": 2001.0,
-      "bar_time": "2026-12-16T04:20:00+09:00",
-      "bar_age_minutes": 6.0,
+      "minute_volume": 119.0,
+      "bar_time": "2026-12-16T04:25:00+09:00",
+      "bar_age_minutes": 3.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "ZTG",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 0.2754,
-      "minute_volume": 364.0,
-      "bar_time": "2026-12-16T04:25:00+09:00",
-      "bar_age_minutes": 1.0,
+      "price_usd": 0.279,
+      "minute_volume": 1776.0,
+      "bar_time": "2026-12-16T04:26:00+09:00",
+      "bar_age_minutes": 2.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "BGIN",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 4.59,
+      "price_usd": 4.58,
       "minute_volume": 102.0,
-      "bar_time": "2026-12-16T04:22:00+09:00",
-      "bar_age_minutes": 4.0,
+      "bar_time": "2026-12-16T04:27:00+09:00",
+      "bar_age_minutes": 1.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "LVWR",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 0.23005,
-      "minute_volume": 490.0,
-      "bar_time": "2026-12-16T04:22:00+09:00",
-      "bar_age_minutes": 4.0,
+      "price_usd": 0.22985,
+      "minute_volume": 33.0,
+      "bar_time": "2026-12-16T04:27:00+09:00",
+      "bar_age_minutes": 1.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "PYXS",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 1.935,
-      "minute_volume": 2441.0,
-      "bar_time": "2026-12-16T04:24:00+09:00",
-      "bar_age_minutes": 2.0,
+      "price_usd": 1.945,
+      "minute_volume": 6068.0,
+      "bar_time": "2026-12-16T04:27:00+09:00",
+      "bar_age_minutes": 1.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "BHVN",
       "signal": "REVIEW",
       "rvol5": null,
       "price_usd": 13.57,
-      "minute_volume": 643.0,
-      "bar_time": "2026-12-16T04:23:00+09:00",
-      "bar_age_minutes": 3.0,
+      "minute_volume": 202.0,
+      "bar_time": "2026-12-16T04:27:00+09:00",
+      "bar_age_minutes": 1.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "INBX",
       "signal": "REVIEW",
       "rvol5": null,
       "price_usd": 74.9,
-      "minute_volume": 16.0,
-      "bar_time": "2026-12-16T04:23:00+09:00",
-      "bar_age_minutes": 3.0,
+      "minute_volume": 34.0,
+      "bar_time": "2026-12-16T04:27:00+09:00",
+      "bar_age_minutes": 1.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
+    },
+    {
+      "ticker": "APRE",
+      "signal": "REVIEW",
+      "rvol5": null,
+      "price_usd": 1.44,
+      "minute_volume": 1.0,
+      "bar_time": "2026-12-16T04:27:00+09:00",
+      "bar_age_minutes": 1.3,
+      "freshness": "FRESH",
+      "source": "Toss quote fallback; RVOL unavailable",
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "HUMA",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 0.4114,
-      "minute_volume": 1130.0,
-      "bar_time": "2026-12-16T04:25:00+09:00",
-      "bar_age_minutes": 1.0,
+      "price_usd": 0.4135,
+      "minute_volume": 425.0,
+      "bar_time": "2026-12-16T04:27:00+09:00",
+      "bar_age_minutes": 1.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
-    },
-    {
-      "ticker": "CRVO",
-      "signal": "REVIEW",
-      "rvol5": null,
-      "price_usd": 1.77,
-      "minute_volume": 72.0,
-      "bar_time": "2026-12-16T04:21:00+09:00",
-      "bar_age_minutes": 5.0,
-      "freshness": "FRESH",
-      "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "RAIN",
@@ -1952,106 +2012,82 @@
       "price_usd": 0.50505,
       "minute_volume": 72.0,
       "bar_time": "2026-12-16T04:24:00+09:00",
-      "bar_age_minutes": 2.0,
+      "bar_age_minutes": 4.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "GDHG",
       "signal": "REVIEW",
       "rvol5": null,
       "price_usd": 1.42,
-      "minute_volume": 3.0,
-      "bar_time": "2026-12-16T04:25:00+09:00",
-      "bar_age_minutes": 1.0,
+      "minute_volume": 7.0,
+      "bar_time": "2026-12-16T04:26:00+09:00",
+      "bar_age_minutes": 2.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "CUE",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 7.39,
-      "minute_volume": 118.0,
-      "bar_time": "2026-12-16T04:24:00+09:00",
-      "bar_age_minutes": 2.0,
+      "price_usd": 7.38,
+      "minute_volume": 314.0,
+      "bar_time": "2026-12-16T04:26:00+09:00",
+      "bar_age_minutes": 2.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
-    },
-    {
-      "ticker": "ANPA",
-      "signal": "REVIEW",
-      "rvol5": null,
-      "price_usd": 1.05,
-      "minute_volume": 46.0,
-      "bar_time": "2026-12-16T04:21:00+09:00",
-      "bar_age_minutes": 5.0,
-      "freshness": "FRESH",
-      "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "COGT",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 25.98,
-      "minute_volume": 2298.0,
-      "bar_time": "2026-12-16T04:25:00+09:00",
-      "bar_age_minutes": 1.0,
+      "price_usd": 26.06,
+      "minute_volume": 4567.0,
+      "bar_time": "2026-12-16T04:27:00+09:00",
+      "bar_age_minutes": 1.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "BBIO",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 91.51,
-      "minute_volume": 4245.0,
-      "bar_time": "2026-12-16T04:24:00+09:00",
-      "bar_age_minutes": 2.0,
+      "price_usd": 91.57,
+      "minute_volume": 1006.0,
+      "bar_time": "2026-12-16T04:27:00+09:00",
+      "bar_age_minutes": 1.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "VNDA",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 5.165,
-      "minute_volume": 296.0,
-      "bar_time": "2026-12-16T04:25:00+09:00",
-      "bar_age_minutes": 1.0,
+      "price_usd": 5.17,
+      "minute_volume": 1201.0,
+      "bar_time": "2026-12-16T04:27:00+09:00",
+      "bar_age_minutes": 1.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
-    },
-    {
-      "ticker": "TVRD",
-      "signal": "REVIEW",
-      "rvol5": null,
-      "price_usd": 1.035,
-      "minute_volume": 173.0,
-      "bar_time": "2026-12-16T04:21:00+09:00",
-      "bar_age_minutes": 5.0,
-      "freshness": "FRESH",
-      "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "RILY",
       "signal": "REVIEW",
       "rvol5": null,
       "price_usd": 2.355,
-      "minute_volume": 205.0,
-      "bar_time": "2026-12-16T04:25:00+09:00",
-      "bar_age_minutes": 1.0,
+      "minute_volume": 2552.0,
+      "bar_time": "2026-12-16T04:27:00+09:00",
+      "bar_age_minutes": 1.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "CMCT",
@@ -2060,46 +2096,46 @@
       "price_usd": 4.62,
       "minute_volume": 4.0,
       "bar_time": "2026-12-16T04:24:00+09:00",
-      "bar_age_minutes": 2.0,
+      "bar_age_minutes": 4.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "ELOG",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 2.615,
-      "minute_volume": 400.0,
-      "bar_time": "2026-12-16T04:25:00+09:00",
-      "bar_age_minutes": 1.0,
+      "price_usd": 2.62,
+      "minute_volume": 600.0,
+      "bar_time": "2026-12-16T04:27:00+09:00",
+      "bar_age_minutes": 1.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "ZBAO",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 0.1468,
-      "minute_volume": 16546.0,
-      "bar_time": "2026-12-16T04:24:00+09:00",
-      "bar_age_minutes": 2.0,
+      "price_usd": 0.1469,
+      "minute_volume": 70507.0,
+      "bar_time": "2026-12-16T04:26:00+09:00",
+      "bar_age_minutes": 2.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "INLF",
       "signal": "REVIEW",
       "rvol5": null,
       "price_usd": 1.65,
-      "minute_volume": 263.0,
-      "bar_time": "2026-12-16T04:24:00+09:00",
-      "bar_age_minutes": 2.0,
+      "minute_volume": 441.0,
+      "bar_time": "2026-12-16T04:26:00+09:00",
+      "bar_age_minutes": 2.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "FLD",
@@ -2107,47 +2143,59 @@
       "rvol5": null,
       "price_usd": 0.21375,
       "minute_volume": 1.0,
-      "bar_time": "2026-12-16T04:23:00+09:00",
-      "bar_age_minutes": 3.0,
+      "bar_time": "2026-12-16T04:26:00+09:00",
+      "bar_age_minutes": 2.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "BAER",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 0.2152,
-      "minute_volume": 100.0,
-      "bar_time": "2026-12-16T04:25:00+09:00",
-      "bar_age_minutes": 1.0,
+      "price_usd": 0.2151,
+      "minute_volume": 312.0,
+      "bar_time": "2026-12-16T04:27:00+09:00",
+      "bar_age_minutes": 1.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
+    },
+    {
+      "ticker": "ABTS",
+      "signal": "REVIEW",
+      "rvol5": null,
+      "price_usd": 0.7799,
+      "minute_volume": 1433.0,
+      "bar_time": "2026-12-16T04:27:00+09:00",
+      "bar_age_minutes": 1.3,
+      "freshness": "FRESH",
+      "source": "Toss quote fallback; RVOL unavailable",
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "VLN",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 1.21,
-      "minute_volume": 8704.0,
-      "bar_time": "2026-12-16T04:22:00+09:00",
-      "bar_age_minutes": 4.0,
+      "price_usd": 1.215,
+      "minute_volume": 3032.0,
+      "bar_time": "2026-12-16T04:26:00+09:00",
+      "bar_age_minutes": 2.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "ARBE",
       "signal": "REVIEW",
       "rvol5": null,
       "price_usd": 0.3007,
-      "minute_volume": 3.0,
+      "minute_volume": 415.0,
       "bar_time": "2026-12-16T04:25:00+09:00",
-      "bar_age_minutes": 1.0,
+      "bar_age_minutes": 3.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "JYD",
@@ -2156,34 +2204,34 @@
       "price_usd": 0.2056,
       "minute_volume": 447.0,
       "bar_time": "2026-12-16T04:25:00+09:00",
-      "bar_age_minutes": 1.0,
+      "bar_age_minutes": 3.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "WVE",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 2.79,
-      "minute_volume": 8248.0,
-      "bar_time": "2026-12-16T04:22:00+09:00",
-      "bar_age_minutes": 4.0,
+      "price_usd": 2.795,
+      "minute_volume": 122.0,
+      "bar_time": "2026-12-16T04:28:00+09:00",
+      "bar_age_minutes": 0.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "RXRX",
       "signal": "REVIEW",
       "rvol5": null,
       "price_usd": 2.765,
-      "minute_volume": 9822.0,
-      "bar_time": "2026-12-16T04:25:00+09:00",
-      "bar_age_minutes": 1.0,
+      "minute_volume": 5815.0,
+      "bar_time": "2026-12-16T04:26:00+09:00",
+      "bar_age_minutes": 2.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "SSM",
@@ -2192,34 +2240,34 @@
       "price_usd": 0.6389,
       "minute_volume": 8.0,
       "bar_time": "2026-12-16T04:24:00+09:00",
-      "bar_age_minutes": 2.0,
+      "bar_age_minutes": 4.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "MRLN",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 0.6568,
-      "minute_volume": 1189.0,
-      "bar_time": "2026-12-16T04:23:00+09:00",
-      "bar_age_minutes": 3.0,
+      "price_usd": 0.65445,
+      "minute_volume": 14786.0,
+      "bar_time": "2026-12-16T04:27:00+09:00",
+      "bar_age_minutes": 1.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "SPRC",
       "signal": "REVIEW",
       "rvol5": null,
       "price_usd": 0.37195,
-      "minute_volume": 2602.0,
-      "bar_time": "2026-12-16T04:23:00+09:00",
-      "bar_age_minutes": 3.0,
+      "minute_volume": 11960.0,
+      "bar_time": "2026-12-16T04:27:00+09:00",
+      "bar_age_minutes": 1.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "NAUT",
@@ -2228,10 +2276,10 @@
       "price_usd": 2.43,
       "minute_volume": 1551.0,
       "bar_time": "2026-12-16T04:23:00+09:00",
-      "bar_age_minutes": 3.0,
+      "bar_age_minutes": 5.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "MIRA",
@@ -2240,22 +2288,22 @@
       "price_usd": 0.1309,
       "minute_volume": 1096.0,
       "bar_time": "2026-12-16T04:25:00+09:00",
-      "bar_age_minutes": 1.0,
+      "bar_age_minutes": 3.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "BBAI",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 1.535,
-      "minute_volume": 43637.0,
-      "bar_time": "2026-12-16T04:25:00+09:00",
-      "bar_age_minutes": 1.0,
+      "price_usd": 1.54,
+      "minute_volume": 13512.0,
+      "bar_time": "2026-12-16T04:27:00+09:00",
+      "bar_age_minutes": 1.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "MBOT",
@@ -2264,82 +2312,70 @@
       "price_usd": 0.4843,
       "minute_volume": 420.0,
       "bar_time": "2026-12-16T04:23:00+09:00",
-      "bar_age_minutes": 3.0,
+      "bar_age_minutes": 5.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "SPRO",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 0.9563,
+      "price_usd": 0.95365,
       "minute_volume": 200.0,
-      "bar_time": "2026-12-16T04:25:00+09:00",
-      "bar_age_minutes": 1.0,
+      "bar_time": "2026-12-16T04:26:00+09:00",
+      "bar_age_minutes": 2.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "OPK",
       "signal": "REVIEW",
       "rvol5": null,
       "price_usd": 1.705,
-      "minute_volume": 700.0,
-      "bar_time": "2026-12-16T04:24:00+09:00",
-      "bar_age_minutes": 2.0,
+      "minute_volume": 1114.0,
+      "bar_time": "2026-12-16T04:27:00+09:00",
+      "bar_age_minutes": 1.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "OTLK",
       "signal": "REVIEW",
       "rvol5": null,
       "price_usd": 0.38395,
-      "minute_volume": 268.0,
-      "bar_time": "2026-12-16T04:25:00+09:00",
-      "bar_age_minutes": 1.0,
+      "minute_volume": 122.0,
+      "bar_time": "2026-12-16T04:28:00+09:00",
+      "bar_age_minutes": 0.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
-    },
-    {
-      "ticker": "NXAT",
-      "signal": "REVIEW",
-      "rvol5": null,
-      "price_usd": 0.349,
-      "minute_volume": 76.0,
-      "bar_time": "2026-12-16T04:20:00+09:00",
-      "bar_age_minutes": 6.0,
-      "freshness": "FRESH",
-      "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "GMEX",
       "signal": "REVIEW",
       "rvol5": null,
       "price_usd": 0.9173,
-      "minute_volume": 9.0,
-      "bar_time": "2026-12-16T04:24:00+09:00",
-      "bar_age_minutes": 2.0,
+      "minute_volume": 1232.0,
+      "bar_time": "2026-12-16T04:28:00+09:00",
+      "bar_age_minutes": 0.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "NRGV",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 2.825,
-      "minute_volume": 1731.0,
-      "bar_time": "2026-12-16T04:25:00+09:00",
-      "bar_age_minutes": 1.0,
+      "price_usd": 2.815,
+      "minute_volume": 101.0,
+      "bar_time": "2026-12-16T04:28:00+09:00",
+      "bar_age_minutes": 0.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "FCHL",
@@ -2348,82 +2384,70 @@
       "price_usd": 0.6211,
       "minute_volume": 28.0,
       "bar_time": "2026-12-16T04:24:00+09:00",
-      "bar_age_minutes": 2.0,
+      "bar_age_minutes": 4.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "ADBT",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 0.095,
-      "minute_volume": 1.0,
-      "bar_time": "2026-12-16T04:21:00+09:00",
-      "bar_age_minutes": 5.0,
+      "price_usd": 0.09685,
+      "minute_volume": 1500.0,
+      "bar_time": "2026-12-16T04:28:00+09:00",
+      "bar_age_minutes": 0.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
-    },
-    {
-      "ticker": "CMND",
-      "signal": "REVIEW",
-      "rvol5": null,
-      "price_usd": 3.06,
-      "minute_volume": 148.0,
-      "bar_time": "2026-12-16T04:20:00+09:00",
-      "bar_age_minutes": 6.0,
-      "freshness": "FRESH",
-      "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "COUR",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 3.68,
-      "minute_volume": 7578.0,
-      "bar_time": "2026-12-16T04:25:00+09:00",
-      "bar_age_minutes": 1.0,
+      "price_usd": 3.675,
+      "minute_volume": 244.0,
+      "bar_time": "2026-12-16T04:28:00+09:00",
+      "bar_age_minutes": 0.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "BNAI",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 15.555,
-      "minute_volume": 1446.0,
-      "bar_time": "2026-12-16T04:25:00+09:00",
-      "bar_age_minutes": 1.0,
+      "price_usd": 15.65,
+      "minute_volume": 100.0,
+      "bar_time": "2026-12-16T04:28:00+09:00",
+      "bar_age_minutes": 0.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "FFAI",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 0.0912,
-      "minute_volume": 24529.0,
-      "bar_time": "2026-12-16T04:25:00+09:00",
-      "bar_age_minutes": 1.0,
+      "price_usd": 0.0916,
+      "minute_volume": 4525.0,
+      "bar_time": "2026-12-16T04:28:00+09:00",
+      "bar_age_minutes": 0.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "OPEN",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 0.93775,
-      "minute_volume": 228966.0,
-      "bar_time": "2026-12-16T04:25:00+09:00",
-      "bar_age_minutes": 1.0,
+      "price_usd": 0.9311,
+      "minute_volume": 22537.0,
+      "bar_time": "2026-12-16T04:28:00+09:00",
+      "bar_age_minutes": 0.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "BOXL",
@@ -2432,130 +2456,130 @@
       "price_usd": 0.1365,
       "minute_volume": 268.0,
       "bar_time": "2026-12-16T04:25:00+09:00",
-      "bar_age_minutes": 1.0,
+      "bar_age_minutes": 3.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
-    },
-    {
-      "ticker": "SNSC",
-      "signal": "REVIEW",
-      "rvol5": null,
-      "price_usd": 0.3248,
-      "minute_volume": 100.0,
-      "bar_time": "2026-12-16T04:21:00+09:00",
-      "bar_age_minutes": 5.0,
-      "freshness": "FRESH",
-      "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "SIDU",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 0.9531,
-      "minute_volume": 411.0,
-      "bar_time": "2026-12-16T04:24:00+09:00",
-      "bar_age_minutes": 2.0,
+      "price_usd": 0.955,
+      "minute_volume": 722.0,
+      "bar_time": "2026-12-16T04:28:00+09:00",
+      "bar_age_minutes": 0.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "CDT",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 0.0389,
-      "minute_volume": 18933.0,
-      "bar_time": "2026-12-16T04:25:00+09:00",
-      "bar_age_minutes": 1.0,
+      "price_usd": 0.0399,
+      "minute_volume": 1268.0,
+      "bar_time": "2026-12-16T04:28:00+09:00",
+      "bar_age_minutes": 0.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "SURG",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 0.0994,
-      "minute_volume": 40116.0,
-      "bar_time": "2026-12-16T04:24:00+09:00",
-      "bar_age_minutes": 2.0,
+      "price_usd": 0.1004,
+      "minute_volume": 400.0,
+      "bar_time": "2026-12-16T04:26:00+09:00",
+      "bar_age_minutes": 2.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "ACHR",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 2.765,
-      "minute_volume": 17970.0,
-      "bar_time": "2026-12-16T04:25:00+09:00",
-      "bar_age_minutes": 1.0,
+      "price_usd": 2.766,
+      "minute_volume": 4140.0,
+      "bar_time": "2026-12-16T04:28:00+09:00",
+      "bar_age_minutes": 0.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "HDRN",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 0.19655,
-      "minute_volume": 551.0,
-      "bar_time": "2026-12-16T04:22:00+09:00",
-      "bar_age_minutes": 4.0,
+      "price_usd": 0.1966,
+      "minute_volume": 420.0,
+      "bar_time": "2026-12-16T04:27:00+09:00",
+      "bar_age_minutes": 1.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "GRAB",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 2.76,
-      "minute_volume": 46708.0,
-      "bar_time": "2026-12-16T04:25:00+09:00",
-      "bar_age_minutes": 1.0,
+      "price_usd": 2.7568,
+      "minute_volume": 33221.0,
+      "bar_time": "2026-12-16T04:28:00+09:00",
+      "bar_age_minutes": 0.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "DUOT",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 2.505,
-      "minute_volume": 833.0,
-      "bar_time": "2026-12-16T04:24:00+09:00",
-      "bar_age_minutes": 2.0,
+      "price_usd": 2.55,
+      "minute_volume": 3420.0,
+      "bar_time": "2026-12-16T04:27:00+09:00",
+      "bar_age_minutes": 1.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
+    },
+    {
+      "ticker": "WETO",
+      "signal": "REVIEW",
+      "rvol5": null,
+      "price_usd": 0.89005,
+      "minute_volume": 633.0,
+      "bar_time": "2026-12-16T04:27:00+09:00",
+      "bar_age_minutes": 1.3,
+      "freshness": "FRESH",
+      "source": "Toss quote fallback; RVOL unavailable",
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "ALDX",
       "signal": "REVIEW",
       "rvol5": null,
       "price_usd": 1.05,
-      "minute_volume": 691.0,
-      "bar_time": "2026-12-16T04:25:00+09:00",
-      "bar_age_minutes": 1.0,
+      "minute_volume": 16146.0,
+      "bar_time": "2026-12-16T04:26:00+09:00",
+      "bar_age_minutes": 2.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "OBAI",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 0.19,
-      "minute_volume": 985.0,
-      "bar_time": "2026-12-16T04:25:00+09:00",
-      "bar_age_minutes": 1.0,
+      "price_usd": 0.1881,
+      "minute_volume": 600.0,
+      "bar_time": "2026-12-16T04:28:00+09:00",
+      "bar_age_minutes": 0.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "ZNB",
@@ -2564,10 +2588,10 @@
       "price_usd": 0.18095,
       "minute_volume": 287.0,
       "bar_time": "2026-12-16T04:25:00+09:00",
-      "bar_age_minutes": 1.0,
+      "bar_age_minutes": 3.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "GLXG",
@@ -2576,34 +2600,34 @@
       "price_usd": 1.17,
       "minute_volume": 100.0,
       "bar_time": "2026-12-16T04:23:00+09:00",
-      "bar_age_minutes": 3.0,
+      "bar_age_minutes": 5.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "KYNB",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 2.7,
-      "minute_volume": 1588.0,
-      "bar_time": "2026-12-16T04:25:00+09:00",
-      "bar_age_minutes": 1.0,
+      "price_usd": 2.67,
+      "minute_volume": 7772.0,
+      "bar_time": "2026-12-16T04:28:00+09:00",
+      "bar_age_minutes": 0.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "XRX",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 0.6123,
-      "minute_volume": 87747.0,
-      "bar_time": "2026-12-16T04:25:00+09:00",
-      "bar_age_minutes": 1.0,
+      "price_usd": 0.6042,
+      "minute_volume": 25153.0,
+      "bar_time": "2026-12-16T04:28:00+09:00",
+      "bar_age_minutes": 0.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "BENF",
@@ -2612,58 +2636,46 @@
       "price_usd": 0.5705,
       "minute_volume": 1389.0,
       "bar_time": "2026-12-16T04:24:00+09:00",
-      "bar_age_minutes": 2.0,
+      "bar_age_minutes": 4.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "QS",
       "signal": "REVIEW",
       "rvol5": null,
       "price_usd": 2.63,
-      "minute_volume": 28016.0,
-      "bar_time": "2026-12-16T04:23:00+09:00",
-      "bar_age_minutes": 3.0,
+      "minute_volume": 4220.0,
+      "bar_time": "2026-12-16T04:28:00+09:00",
+      "bar_age_minutes": 0.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "LCID",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 2.735,
-      "minute_volume": 106.0,
-      "bar_time": "2026-12-16T04:26:00+09:00",
-      "bar_age_minutes": 0.0,
+      "price_usd": 2.7311,
+      "minute_volume": 4272.0,
+      "bar_time": "2026-12-16T04:27:00+09:00",
+      "bar_age_minutes": 1.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
-    },
-    {
-      "ticker": "OPTT",
-      "signal": "REVIEW",
-      "rvol5": null,
-      "price_usd": 0.2325,
-      "minute_volume": 2024.0,
-      "bar_time": "2026-12-16T04:22:00+09:00",
-      "bar_age_minutes": 4.0,
-      "freshness": "FRESH",
-      "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "DCX",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 0.1679,
-      "minute_volume": 1100.0,
-      "bar_time": "2026-12-16T04:26:00+09:00",
-      "bar_age_minutes": 0.0,
+      "price_usd": 0.1724,
+      "minute_volume": 8451.0,
+      "bar_time": "2026-12-16T04:28:00+09:00",
+      "bar_age_minutes": 0.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "MNDR",
@@ -2672,22 +2684,34 @@
       "price_usd": 0.7704,
       "minute_volume": 80.0,
       "bar_time": "2026-12-16T04:24:00+09:00",
-      "bar_age_minutes": 2.0,
+      "bar_age_minutes": 4.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
+    },
+    {
+      "ticker": "QNME",
+      "signal": "REVIEW",
+      "rvol5": null,
+      "price_usd": 0.0982,
+      "minute_volume": 201.0,
+      "bar_time": "2026-12-16T04:28:00+09:00",
+      "bar_age_minutes": 0.3,
+      "freshness": "FRESH",
+      "source": "Toss quote fallback; RVOL unavailable",
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "CHA",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 14.04,
-      "minute_volume": 72.0,
-      "bar_time": "2026-12-16T04:21:00+09:00",
-      "bar_age_minutes": 5.0,
+      "price_usd": 14.06,
+      "minute_volume": 869.0,
+      "bar_time": "2026-12-16T04:28:00+09:00",
+      "bar_age_minutes": 0.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "PSIG",
@@ -2696,10 +2720,22 @@
       "price_usd": 0.37,
       "minute_volume": 250.0,
       "bar_time": "2026-12-16T04:26:00+09:00",
-      "bar_age_minutes": 0.0,
+      "bar_age_minutes": 2.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
+    },
+    {
+      "ticker": "LOOP",
+      "signal": "REVIEW",
+      "rvol5": null,
+      "price_usd": 0.15,
+      "minute_volume": 1604.0,
+      "bar_time": "2026-12-16T04:28:00+09:00",
+      "bar_age_minutes": 0.3,
+      "freshness": "FRESH",
+      "source": "Toss quote fallback; RVOL unavailable",
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "CHSN",
@@ -2708,22 +2744,22 @@
       "price_usd": 3.47,
       "minute_volume": 23.0,
       "bar_time": "2026-12-16T04:25:00+09:00",
-      "bar_age_minutes": 1.0,
+      "bar_age_minutes": 3.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "PONY",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 2.865,
-      "minute_volume": 6228.0,
-      "bar_time": "2026-12-16T04:26:00+09:00",
-      "bar_age_minutes": 0.0,
+      "price_usd": 2.855,
+      "minute_volume": 559.0,
+      "bar_time": "2026-12-16T04:27:00+09:00",
+      "bar_age_minutes": 1.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "MEGL",
@@ -2732,10 +2768,22 @@
       "price_usd": 0.134,
       "minute_volume": 499.0,
       "bar_time": "2026-12-16T04:23:00+09:00",
-      "bar_age_minutes": 3.0,
+      "bar_age_minutes": 5.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
+    },
+    {
+      "ticker": "APUS",
+      "signal": "REVIEW",
+      "rvol5": null,
+      "price_usd": 3.5,
+      "minute_volume": 183.0,
+      "bar_time": "2026-12-16T04:27:00+09:00",
+      "bar_age_minutes": 1.3,
+      "freshness": "FRESH",
+      "source": "Toss quote fallback; RVOL unavailable",
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "CIRC",
@@ -2744,10 +2792,22 @@
       "price_usd": 0.2428,
       "minute_volume": 58385.0,
       "bar_time": "2026-12-16T04:25:00+09:00",
-      "bar_age_minutes": 1.0,
+      "bar_age_minutes": 3.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
+    },
+    {
+      "ticker": "TOPS",
+      "signal": "REVIEW",
+      "rvol5": null,
+      "price_usd": 2.725,
+      "minute_volume": 40.0,
+      "bar_time": "2026-12-16T04:26:00+09:00",
+      "bar_age_minutes": 2.3,
+      "freshness": "FRESH",
+      "source": "Toss quote fallback; RVOL unavailable",
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "UFG",
@@ -2756,22 +2816,22 @@
       "price_usd": 0.8101,
       "minute_volume": 50.0,
       "bar_time": "2026-12-16T04:23:00+09:00",
-      "bar_age_minutes": 3.0,
+      "bar_age_minutes": 5.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "CADL",
       "signal": "REVIEW",
       "rvol5": null,
       "price_usd": 2.575,
-      "minute_volume": 1149.0,
-      "bar_time": "2026-12-16T04:25:00+09:00",
-      "bar_age_minutes": 1.0,
+      "minute_volume": 163.0,
+      "bar_time": "2026-12-16T04:28:00+09:00",
+      "bar_age_minutes": 0.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "ESLA",
@@ -2780,10 +2840,10 @@
       "price_usd": 0.5269,
       "minute_volume": 266.0,
       "bar_time": "2026-12-16T04:23:00+09:00",
-      "bar_age_minutes": 3.0,
+      "bar_age_minutes": 5.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "APVO",
@@ -2792,70 +2852,46 @@
       "price_usd": 0.271,
       "minute_volume": 132.0,
       "bar_time": "2026-12-16T04:26:00+09:00",
-      "bar_age_minutes": 0.0,
+      "bar_age_minutes": 2.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
-    },
-    {
-      "ticker": "HCAI",
-      "signal": "REVIEW",
-      "rvol5": null,
-      "price_usd": 2.58,
-      "minute_volume": 571.0,
-      "bar_time": "2026-12-16T04:21:00+09:00",
-      "bar_age_minutes": 5.0,
-      "freshness": "FRESH",
-      "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "LAES",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 4.49,
-      "minute_volume": 3848.0,
-      "bar_time": "2026-12-16T04:26:00+09:00",
-      "bar_age_minutes": 0.0,
+      "price_usd": 4.475,
+      "minute_volume": 6453.0,
+      "bar_time": "2026-12-16T04:28:00+09:00",
+      "bar_age_minutes": 0.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
-    },
-    {
-      "ticker": "ZYN",
-      "signal": "REVIEW",
-      "rvol5": null,
-      "price_usd": 0.2381,
-      "minute_volume": 200.0,
-      "bar_time": "2026-12-16T04:22:00+09:00",
-      "bar_age_minutes": 4.0,
-      "freshness": "FRESH",
-      "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "SDOT",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 1.15,
-      "minute_volume": 15.0,
-      "bar_time": "2026-12-16T04:24:00+09:00",
-      "bar_age_minutes": 2.0,
+      "price_usd": 1.135,
+      "minute_volume": 280.0,
+      "bar_time": "2026-12-16T04:27:00+09:00",
+      "bar_age_minutes": 1.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "USAS",
       "signal": "REVIEW",
       "rvol5": null,
       "price_usd": 1.77,
-      "minute_volume": 501.0,
-      "bar_time": "2026-12-16T04:22:00+09:00",
-      "bar_age_minutes": 4.0,
+      "minute_volume": 8973.0,
+      "bar_time": "2026-12-16T04:27:00+09:00",
+      "bar_age_minutes": 1.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "LASE",
@@ -2864,82 +2900,70 @@
       "price_usd": 0.4222,
       "minute_volume": 274.0,
       "bar_time": "2026-12-16T04:24:00+09:00",
-      "bar_age_minutes": 2.0,
+      "bar_age_minutes": 4.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "ONCO",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 1.275,
-      "minute_volume": 10.0,
-      "bar_time": "2026-12-16T04:23:00+09:00",
-      "bar_age_minutes": 3.0,
+      "price_usd": 1.26,
+      "minute_volume": 418.0,
+      "bar_time": "2026-12-16T04:27:00+09:00",
+      "bar_age_minutes": 1.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "QCLS",
       "signal": "REVIEW",
       "rvol5": null,
       "price_usd": 0.2865,
-      "minute_volume": 1052.0,
+      "minute_volume": 1070.0,
       "bar_time": "2026-12-16T04:26:00+09:00",
-      "bar_age_minutes": 0.0,
+      "bar_age_minutes": 2.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "AMOD",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 0.0508,
-      "minute_volume": 3000.0,
-      "bar_time": "2026-12-16T04:24:00+09:00",
-      "bar_age_minutes": 2.0,
+      "price_usd": 0.05045,
+      "minute_volume": 49996.0,
+      "bar_time": "2026-12-16T04:27:00+09:00",
+      "bar_age_minutes": 1.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "CYPH",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 9.33,
-      "minute_volume": 646.0,
+      "price_usd": 9.32,
+      "minute_volume": 1096.0,
       "bar_time": "2026-12-16T04:26:00+09:00",
-      "bar_age_minutes": 0.0,
+      "bar_age_minutes": 2.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "YMAT",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 1.88,
-      "minute_volume": 250.0,
-      "bar_time": "2026-12-16T04:23:00+09:00",
-      "bar_age_minutes": 3.0,
+      "price_usd": 1.915,
+      "minute_volume": 101.0,
+      "bar_time": "2026-12-16T04:28:00+09:00",
+      "bar_age_minutes": 0.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
-    },
-    {
-      "ticker": "RMCF",
-      "signal": "REVIEW",
-      "rvol5": null,
-      "price_usd": 0.71625,
-      "minute_volume": 15.0,
-      "bar_time": "2026-12-16T04:21:00+09:00",
-      "bar_age_minutes": 5.0,
-      "freshness": "FRESH",
-      "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "OXSQ",
@@ -2948,22 +2972,22 @@
       "price_usd": 0.73615,
       "minute_volume": 611.0,
       "bar_time": "2026-12-16T04:24:00+09:00",
-      "bar_age_minutes": 2.0,
+      "bar_age_minutes": 4.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "AUID",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 0.39815,
-      "minute_volume": 600.0,
-      "bar_time": "2026-12-16T04:26:00+09:00",
-      "bar_age_minutes": 0.0,
+      "price_usd": 0.3935,
+      "minute_volume": 2066.0,
+      "bar_time": "2026-12-16T04:27:00+09:00",
+      "bar_age_minutes": 1.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "BTGO",
@@ -2972,94 +2996,70 @@
       "price_usd": 3.18,
       "minute_volume": 5317.0,
       "bar_time": "2026-12-16T04:23:00+09:00",
-      "bar_age_minutes": 3.0,
+      "bar_age_minutes": 5.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "MVST",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 0.2476,
-      "minute_volume": 5685.0,
-      "bar_time": "2026-12-16T04:24:00+09:00",
-      "bar_age_minutes": 2.0,
+      "price_usd": 0.248,
+      "minute_volume": 8257.0,
+      "bar_time": "2026-12-16T04:28:00+09:00",
+      "bar_age_minutes": 0.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "ANNX",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 2.865,
-      "minute_volume": 10783.0,
-      "bar_time": "2026-12-16T04:25:00+09:00",
-      "bar_age_minutes": 1.0,
+      "price_usd": 2.855,
+      "minute_volume": 500.0,
+      "bar_time": "2026-12-16T04:28:00+09:00",
+      "bar_age_minutes": 0.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
-    },
-    {
-      "ticker": "OXBR",
-      "signal": "REVIEW",
-      "rvol5": null,
-      "price_usd": 0.50075,
-      "minute_volume": 30.0,
-      "bar_time": "2026-12-16T04:22:00+09:00",
-      "bar_age_minutes": 4.0,
-      "freshness": "FRESH",
-      "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
-    },
-    {
-      "ticker": "BYAH",
-      "signal": "REVIEW",
-      "rvol5": null,
-      "price_usd": 1.185,
-      "minute_volume": 532.0,
-      "bar_time": "2026-12-16T04:22:00+09:00",
-      "bar_age_minutes": 4.0,
-      "freshness": "FRESH",
-      "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "CYAB",
       "signal": "REVIEW",
       "rvol5": null,
       "price_usd": 1.71,
-      "minute_volume": 37.0,
-      "bar_time": "2026-12-16T04:26:00+09:00",
-      "bar_age_minutes": 0.0,
+      "minute_volume": 58.0,
+      "bar_time": "2026-12-16T04:28:00+09:00",
+      "bar_age_minutes": 0.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "ANVS",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 1.59,
-      "minute_volume": 492.0,
-      "bar_time": "2026-12-16T04:26:00+09:00",
-      "bar_age_minutes": 0.0,
+      "price_usd": 1.57,
+      "minute_volume": 40016.0,
+      "bar_time": "2026-12-16T04:27:00+09:00",
+      "bar_age_minutes": 1.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "KEEL",
       "signal": "REVIEW",
       "rvol5": null,
       "price_usd": 1.37,
-      "minute_volume": 156886.0,
-      "bar_time": "2026-12-16T04:26:00+09:00",
-      "bar_age_minutes": 0.0,
+      "minute_volume": 41498.0,
+      "bar_time": "2026-12-16T04:28:00+09:00",
+      "bar_age_minutes": 0.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "KSCP",
@@ -3068,10 +3068,10 @@
       "price_usd": 0.3928,
       "minute_volume": 268.0,
       "bar_time": "2026-12-16T04:24:00+09:00",
-      "bar_age_minutes": 2.0,
+      "bar_age_minutes": 4.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "NCT",
@@ -3080,22 +3080,22 @@
       "price_usd": 6.28,
       "minute_volume": 700.0,
       "bar_time": "2026-12-16T04:25:00+09:00",
-      "bar_age_minutes": 1.0,
+      "bar_age_minutes": 3.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "JTAI",
       "signal": "REVIEW",
       "rvol5": null,
       "price_usd": 0.3689,
-      "minute_volume": 14895.0,
+      "minute_volume": 16895.0,
       "bar_time": "2026-12-16T04:26:00+09:00",
-      "bar_age_minutes": 0.0,
+      "bar_age_minutes": 2.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "RKTO",
@@ -3104,142 +3104,154 @@
       "price_usd": 0.2635,
       "minute_volume": 312.0,
       "bar_time": "2026-12-16T04:26:00+09:00",
-      "bar_age_minutes": 0.0,
+      "bar_age_minutes": 2.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "JEM",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 0.479,
-      "minute_volume": 503.0,
-      "bar_time": "2026-12-16T04:24:00+09:00",
-      "bar_age_minutes": 2.0,
+      "price_usd": 0.4767,
+      "minute_volume": 1332.0,
+      "bar_time": "2026-12-16T04:27:00+09:00",
+      "bar_age_minutes": 1.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "IVA",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 0.6338,
-      "minute_volume": 247.0,
-      "bar_time": "2026-12-16T04:26:00+09:00",
-      "bar_age_minutes": 0.0,
+      "price_usd": 0.63595,
+      "minute_volume": 5657.0,
+      "bar_time": "2026-12-16T04:28:00+09:00",
+      "bar_age_minutes": 0.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "OLOX",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 0.2186,
-      "minute_volume": 3293.0,
-      "bar_time": "2026-12-16T04:23:00+09:00",
-      "bar_age_minutes": 3.0,
+      "price_usd": 0.216,
+      "minute_volume": 3529.0,
+      "bar_time": "2026-12-16T04:27:00+09:00",
+      "bar_age_minutes": 1.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "WOOF",
       "signal": "REVIEW",
       "rvol5": null,
       "price_usd": 1.435,
-      "minute_volume": 813.0,
-      "bar_time": "2026-12-16T04:26:00+09:00",
-      "bar_age_minutes": 0.0,
+      "minute_volume": 1999.0,
+      "bar_time": "2026-12-16T04:27:00+09:00",
+      "bar_age_minutes": 1.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "MAMA",
       "signal": "REVIEW",
       "rvol5": null,
       "price_usd": 9.03,
-      "minute_volume": 1188.0,
+      "minute_volume": 1195.0,
       "bar_time": "2026-12-16T04:26:00+09:00",
-      "bar_age_minutes": 0.0,
+      "bar_age_minutes": 2.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "SXTP",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 2.745,
-      "minute_volume": 29.0,
-      "bar_time": "2026-12-16T04:26:00+09:00",
-      "bar_age_minutes": 0.0,
+      "price_usd": 2.83,
+      "minute_volume": 72.0,
+      "bar_time": "2026-12-16T04:28:00+09:00",
+      "bar_age_minutes": 0.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "FAMI",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 0.24,
-      "minute_volume": 21042.0,
-      "bar_time": "2026-12-16T04:25:00+09:00",
-      "bar_age_minutes": 1.0,
+      "price_usd": 0.2458,
+      "minute_volume": 85.0,
+      "bar_time": "2026-12-16T04:28:00+09:00",
+      "bar_age_minutes": 0.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "ENLV",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 0.3693,
-      "minute_volume": 193.0,
-      "bar_time": "2026-12-16T04:24:00+09:00",
-      "bar_age_minutes": 2.0,
+      "price_usd": 0.36965,
+      "minute_volume": 1787.0,
+      "bar_time": "2026-12-16T04:26:00+09:00",
+      "bar_age_minutes": 2.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "CURE",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 141.62,
-      "minute_volume": 2.0,
-      "bar_time": "2026-12-16T04:26:00+09:00",
-      "bar_age_minutes": 0.0,
+      "price_usd": 141.67,
+      "minute_volume": 102.0,
+      "bar_time": "2026-12-16T04:28:00+09:00",
+      "bar_age_minutes": 0.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
-      "ticker": "AXG",
+      "ticker": "YJ",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 0.57755,
-      "minute_volume": 200.0,
-      "bar_time": "2026-12-16T04:21:00+09:00",
-      "bar_age_minutes": 5.0,
+      "price_usd": 1.03,
+      "minute_volume": 30.0,
+      "bar_time": "2026-12-16T04:26:00+09:00",
+      "bar_age_minutes": 2.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
+    },
+    {
+      "ticker": "BDAI",
+      "signal": "REVIEW",
+      "rvol5": null,
+      "price_usd": 1.29,
+      "minute_volume": 100.0,
+      "bar_time": "2026-12-16T04:27:00+09:00",
+      "bar_age_minutes": 1.3,
+      "freshness": "FRESH",
+      "source": "Toss quote fallback; RVOL unavailable",
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "SXTC",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 0.0379,
-      "minute_volume": 3926.0,
-      "bar_time": "2026-12-16T04:23:00+09:00",
-      "bar_age_minutes": 3.0,
+      "price_usd": 0.03789,
+      "minute_volume": 1600.0,
+      "bar_time": "2026-12-16T04:28:00+09:00",
+      "bar_age_minutes": 0.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "NWGL",
@@ -3248,10 +3260,22 @@
       "price_usd": 6.51,
       "minute_volume": 56961.0,
       "bar_time": "2026-12-16T04:25:00+09:00",
-      "bar_age_minutes": 1.0,
+      "bar_age_minutes": 3.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
+    },
+    {
+      "ticker": "AIXI",
+      "signal": "REVIEW",
+      "rvol5": null,
+      "price_usd": 1.59,
+      "minute_volume": 22.0,
+      "bar_time": "2026-12-16T04:28:00+09:00",
+      "bar_age_minutes": 0.3,
+      "freshness": "FRESH",
+      "source": "Toss quote fallback; RVOL unavailable",
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "BUUU",
@@ -3260,22 +3284,22 @@
       "price_usd": 3.59,
       "minute_volume": 100.0,
       "bar_time": "2026-12-16T04:26:00+09:00",
-      "bar_age_minutes": 0.0,
+      "bar_age_minutes": 2.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "SEED",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 0.5711,
-      "minute_volume": 679.0,
-      "bar_time": "2026-12-16T04:26:00+09:00",
-      "bar_age_minutes": 0.0,
+      "price_usd": 0.5895,
+      "minute_volume": 74.0,
+      "bar_time": "2026-12-16T04:27:00+09:00",
+      "bar_age_minutes": 1.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "TWG",
@@ -3284,10 +3308,22 @@
       "price_usd": 1.52,
       "minute_volume": 2340.0,
       "bar_time": "2026-12-16T04:25:00+09:00",
-      "bar_age_minutes": 1.0,
+      "bar_age_minutes": 3.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
+    },
+    {
+      "ticker": "LHSW",
+      "signal": "REVIEW",
+      "rvol5": null,
+      "price_usd": 1.5,
+      "minute_volume": 4.0,
+      "bar_time": "2026-12-16T04:26:00+09:00",
+      "bar_age_minutes": 2.3,
+      "freshness": "FRESH",
+      "source": "Toss quote fallback; RVOL unavailable",
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "EPOW",
@@ -3296,34 +3332,22 @@
       "price_usd": 3.83,
       "minute_volume": 4.0,
       "bar_time": "2026-12-16T04:24:00+09:00",
-      "bar_age_minutes": 2.0,
+      "bar_age_minutes": 4.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "CANG",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 1.05,
-      "minute_volume": 100.0,
-      "bar_time": "2026-12-16T04:25:00+09:00",
-      "bar_age_minutes": 1.0,
+      "price_usd": 1.055,
+      "minute_volume": 417.0,
+      "bar_time": "2026-12-16T04:26:00+09:00",
+      "bar_age_minutes": 2.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
-    },
-    {
-      "ticker": "AIIO",
-      "signal": "REVIEW",
-      "rvol5": null,
-      "price_usd": 7.14,
-      "minute_volume": 282.0,
-      "bar_time": "2026-12-16T04:22:00+09:00",
-      "bar_age_minutes": 4.0,
-      "freshness": "FRESH",
-      "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "SGLY",
@@ -3332,106 +3356,142 @@
       "price_usd": 1.92,
       "minute_volume": 2.0,
       "bar_time": "2026-12-16T04:23:00+09:00",
-      "bar_age_minutes": 3.0,
+      "bar_age_minutes": 5.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
+    },
+    {
+      "ticker": "JFIN",
+      "signal": "REVIEW",
+      "rvol5": null,
+      "price_usd": 1.07,
+      "minute_volume": 2050.0,
+      "bar_time": "2026-12-16T04:27:00+09:00",
+      "bar_age_minutes": 1.3,
+      "freshness": "FRESH",
+      "source": "Toss quote fallback; RVOL unavailable",
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "HUHU",
       "signal": "REVIEW",
       "rvol5": null,
       "price_usd": 0.14645,
-      "minute_volume": 200.0,
-      "bar_time": "2026-12-16T04:23:00+09:00",
-      "bar_age_minutes": 3.0,
+      "minute_volume": 302.0,
+      "bar_time": "2026-12-16T04:27:00+09:00",
+      "bar_age_minutes": 1.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "WFF",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 0.05315,
-      "minute_volume": 1410.0,
-      "bar_time": "2026-12-16T04:26:00+09:00",
-      "bar_age_minutes": 0.0,
+      "price_usd": 0.0538,
+      "minute_volume": 42587.0,
+      "bar_time": "2026-12-16T04:27:00+09:00",
+      "bar_age_minutes": 1.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "FTFT",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 3.17,
-      "minute_volume": 10.0,
-      "bar_time": "2026-12-16T04:24:00+09:00",
-      "bar_age_minutes": 2.0,
+      "price_usd": 3.1,
+      "minute_volume": 23.0,
+      "bar_time": "2026-12-16T04:28:00+09:00",
+      "bar_age_minutes": 0.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "CPOP",
       "signal": "REVIEW",
       "rvol5": null,
       "price_usd": 2.505,
-      "minute_volume": 102.0,
+      "minute_volume": 206.0,
       "bar_time": "2026-12-16T04:26:00+09:00",
-      "bar_age_minutes": 0.0,
+      "bar_age_minutes": 2.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
+    },
+    {
+      "ticker": "CBAT",
+      "signal": "REVIEW",
+      "rvol5": null,
+      "price_usd": 0.85,
+      "minute_volume": 832.0,
+      "bar_time": "2026-12-16T04:27:00+09:00",
+      "bar_age_minutes": 1.3,
+      "freshness": "FRESH",
+      "source": "Toss quote fallback; RVOL unavailable",
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "ZLAB",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 24.04,
-      "minute_volume": 3443.0,
-      "bar_time": "2026-12-16T04:24:00+09:00",
-      "bar_age_minutes": 2.0,
+      "price_usd": 24.215,
+      "minute_volume": 2671.0,
+      "bar_time": "2026-12-16T04:28:00+09:00",
+      "bar_age_minutes": 0.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "WRD",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 3.035,
-      "minute_volume": 11322.0,
-      "bar_time": "2026-12-16T04:26:00+09:00",
-      "bar_age_minutes": 0.0,
+      "price_usd": 3.03,
+      "minute_volume": 2269.0,
+      "bar_time": "2026-12-16T04:28:00+09:00",
+      "bar_age_minutes": 0.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "AEHL",
       "signal": "REVIEW",
       "rvol5": null,
-      "price_usd": 9.89,
-      "minute_volume": 103.0,
-      "bar_time": "2026-12-16T04:26:00+09:00",
-      "bar_age_minutes": 0.0,
+      "price_usd": 9.3,
+      "minute_volume": 2.0,
+      "bar_time": "2026-12-16T04:28:00+09:00",
+      "bar_age_minutes": 0.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
+    },
+    {
+      "ticker": "CIIT",
+      "signal": "REVIEW",
+      "rvol5": null,
+      "price_usd": 1.3,
+      "minute_volume": 5.0,
+      "bar_time": "2026-12-16T04:26:00+09:00",
+      "bar_age_minutes": 2.3,
+      "freshness": "FRESH",
+      "source": "Toss quote fallback; RVOL unavailable",
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     },
     {
       "ticker": "SDA",
       "signal": "REVIEW",
       "rvol5": null,
       "price_usd": 0.3055,
-      "minute_volume": 100.0,
+      "minute_volume": 600.0,
       "bar_time": "2026-12-16T04:26:00+09:00",
-      "bar_age_minutes": 0.0,
+      "bar_age_minutes": 2.3,
       "freshness": "FRESH",
       "source": "Toss quote fallback; RVOL unavailable",
-      "fetched_utc": "2026-12-15T19:26:02.377473+00:00"
+      "fetched_utc": "2026-12-15T19:28:16.723251+00:00"
     }
   ],
   "history": [
