@@ -1,5 +1,5 @@
 {
-  "checked_utc": "2026-12-16T05:58:39.722894+00:00",
+  "checked_utc": "2026-12-16T17:18:04.166685+00:00",
   "method": "SEC filing text keyword screening; not legal verification",
   "tickers": {
     "ARCI": {
@@ -1077,15 +1077,8 @@
       "classification_level": "KEYWORD_ONLY"
     },
     "AIIO": {
-      "status": "EVIDENCE_FOUND",
-      "evidence": [
-        {
-          "category": "CONVERTIBLE",
-          "source_url": "https://www.sec.gov/Archives/edgar/data/1932737/000121390026115706/ea0310451-424b3_roboai.htm",
-          "form": "424B3",
-          "excerpt": "In connection with the reverse stock split, the floor prices of all outstanding convertible notes will be proportionately adjusted by a factor of 25, in accordance with the terms of the notes, subject to further adjustments as set out in the notes. No Acco"
-        }
-      ],
+      "status": "SEC_SUBMISSIONS_FETCHED",
+      "evidence": [],
       "errors": [],
       "supply_type": null,
       "immediately_sellable_supply": null,
@@ -1334,24 +1327,6 @@
           "source_url": "https://www.sec.gov/Archives/edgar/data/1512762/000110465926103316/chrs-20260828x8k.htm",
           "form": "8-K",
           "excerpt": "ents. On August 28, 2026, Coherus Oncology, Inc. (the “Company”) entered into a sales agreement (the “Sales Agreement”) with Leerink Partners LLC (the “Agent”), pursuant to which the Company may offer and sell, from time to time, through or to the Agent, "
-        },
-        {
-          "category": "ATM",
-          "source_url": "https://www.sec.gov/Archives/edgar/data/1512762/000110465926103241/tm2623944-1_424b5.htm",
-          "form": "424B5",
-          "excerpt": "pectus dated December 8, 2025) Up to $50,000,000 Common Stock We entered into a sales agreement with Leerink Partners LLC, or Leerink Partners, dated as of August 28, 2026, relating to shares of our common stock, $0.0001 par value per share, offered by th"
-        },
-        {
-          "category": "WARRANT",
-          "source_url": "https://www.sec.gov/Archives/edgar/data/1512762/000110465926103241/tm2623944-1_424b5.htm",
-          "form": "424B5",
-          "excerpt": "incipal amount of debt securities that may be purchased upon exercise of a debt warrant and the exercise price for the warrants, which may be payable in cash, securities or other property; ​ • the date, if any, on and after which the warrants and the related debt "
-        },
-        {
-          "category": "CONVERTIBLE",
-          "source_url": "https://www.sec.gov/Archives/edgar/data/1512762/000110465926103241/tm2623944-1_424b5.htm",
-          "form": "424B5",
-          "excerpt": "per share in this offering. The exercise or settlement of outstanding warrants, convertible notes and equity awards, or sale of shares under our employee stock purchase plan, would also result in further dilution of your investment. The actual number of sh"
         }
       ],
       "errors": [],
@@ -1533,8 +1508,15 @@
       "classification_level": "KEYWORD_ONLY"
     },
     "DAVI": {
-      "status": "SEC_SUBMISSIONS_FETCHED",
-      "evidence": [],
+      "status": "EVIDENCE_FOUND",
+      "evidence": [
+        {
+          "category": "CONVERTIBLE",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2039072/000168316826009565/davion_i6k-063026.htm",
+          "form": "6-K",
+          "excerpt": " 1,058,338 907,671 Current liabilities Trade and other payables 153,395 256,149 Convertible note payable 8 1,435,952 – Total liabilities 2,647,685 1,163,820 Total equity and liabilities € 2,887,284 € 2,924,630 The notes are an integral part of these unaudi"
+        }
+      ],
       "errors": [],
       "supply_type": null,
       "immediately_sellable_supply": null,
