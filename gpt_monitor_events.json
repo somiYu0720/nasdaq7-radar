@@ -2,17 +2,6 @@
   "updated_utc": "2026-12-16T04:05:09Z",
   "events": [
     {
-      "id": "중국계1.0급등전신호|JYD|AFTERHOURS_PRICE_REBOUND|2026-10-30T22:19:24Z",
-      "task": "중국계 1.0 급등 전 신호",
-      "radar": "중국계 1.0",
-      "ticker": "JYD",
-      "category": "1차_급락후반등관찰_시간외가격이상_PROVISIONAL",
-      "detected_utc": "2026-10-30T22:21:58.877520+00:00",
-      "summary": "[2026-10-31 07:22 KST 저장본, 비연속 표본] JYD 시간외 표시가 06:05:07 KST $1.64(표시 분봉 거래량 3주) → 07:19:24 KST $1.79(표시 분봉 거래량 221주), 관측 가격차 +9.15%. 약 74분 간격 비연속 표본이며 같은 분봉의 거래량 비교가 아니므로 RVOL 2/3/5배 가속, 저점 방어, 상승 지속성, 체결 가능가 및 뉴스 촉매는 미검증. 기존 10/29 종가 $1.92 대비 아직 낮은 가격이며 급등 전 확정 신호 아님. 1차 신호는 SEC/희석과 독립 평가. 2차 최신 SEC/float/O-S/ATM/ELOC/Resale/PIPE/워런트/전환 및 실제 즉시 매도 가능 공급, A/B/C/D 판정은 미확인. 매수 권유 아님.",
-      "source_url": "https://github.com/somiYu0720/nasdaq7-radar/blob/main/toss_live.json",
-      "verification": "PROVISIONAL"
-    },
-    {
       "id": "중국계1.0뉴스사전공시일정감시-JKS-Q3_2026_RESULTS_SEC6K-20261030T124900Z",
       "task": "중국계 1.0 뉴스·사전공시 일정 감시",
       "radar": "china1",
@@ -5499,6 +5488,17 @@
       "detected_utc": "2026-12-16T10:05:09Z",
       "summary": "모기지 사업 매각 계약, 12월 16일 계약금 10만 달러 납부 기한, 12월 30일 조건부 종결 예정.",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1753162/000143774926039873/fthm20261215_8k.htm",
+      "verification": "VERIFIED"
+    },
+    {
+      "id": "NASDAQ 7.0 조기포착·사전공시 일정|GANX|clinical_biomarker|2026-12-16",
+      "task": "NASDAQ 7.0 조기포착·사전공시 일정",
+      "radar": "NASDAQ 7.0",
+      "ticker": "GANX",
+      "category": "clinical_biomarker",
+      "detected_utc": "2026-12-16T12:05:09Z",
+      "summary": "Phase 1b rexaceract: 9 paired CSF samples showed reduced GluSph at day 360, median reduction 87.1%; clinical efficacy not established.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1819411/000110465926137565/tm2632009d1_8k.htm",
       "verification": "VERIFIED"
     }
   ]
