@@ -2,17 +2,6 @@
   "updated_utc": "2026-12-17T08:32:21Z",
   "events": [
     {
-      "id": "중국계1.0뉴스사전공시일정감시-GIGM-Q3_2026_EARNINGS_SEC6K-20261030T100600Z",
-      "task": "중국계 1.0 뉴스·사전공시 일정 감시",
-      "radar": "china1",
-      "ticker": "GIGM",
-      "category": "1차_3분기실적_매출전년245P4퍼센트증가_영업흑자전환_SEC검증",
-      "detected_utc": "2026-10-30T23:47:56Z",
-      "summary": "[SEC 2026-10-30 06:06 EDT 접수 6-K, Exhibit 99.1 확인] GigaMedia(GIGM) 2026Q3 미감사 매출 $3.164m(전년 +245.4%, 전분기 +48.8%), 영업이익 $0.682m(전년 -$0.998m, 전분기 -$0.103m에서 흑자전환), 순이익 $1.925m(전년 -$0.971m). 그러나 순이익에는 Aeolus Robotics 채권의 이전 분기 전환에 따른 비현금성 간주 처분이익 $1.702m 및 지분법 투자손실 $0.713m 반영; 홍콩 라이선스 게임 IP 협업 종료로 회사는 다음 분기 매출 둔화 전망. 1차 확정 실적 뉴스 신호만 독립 포착; 거래량 2/3/5/10/30/50배 가속·연속 분봉·현재 가격·저점 방어·급등 전/급등 진행/급락 후 반등/재점화 분류는 미확인. 2차 SEC 6-K 실적 사실은 VERIFIED이나 최신 Float/O/S·ATM/ELOC/Resale/PIPE·워런트/전환·상장 상태, 잠재 희석 및 실제 즉시 매도 가능한 공급량 미확인, A/B/C/D 최종 판정 보류. 공급/상장 위험으로 1차 순위 감점·삭제·재정렬 없음. 매수 신호 아님.",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1105101/000119312526439805/gigm-ex99.htm",
-      "verification": "VERIFIED"
-    },
-    {
       "id": "NASDAQ7조기포착사전공시-SLGB-AFTERHOURS_REBOUND_AFTER_DROP-20261030T235956Z",
       "task": "NASDAQ 7.0 조기포착·사전공시 일정",
       "radar": "nasdaq7",
@@ -5499,6 +5488,17 @@
       "detected_utc": "2026-12-17T08:32:21Z",
       "summary": "Nasdaq 12월 15일 공식 통지: 12월 17일 A종 50:1 병합 시행 예정. 공시 시각 및 최신 Float/O/S, 공급 미확인. 거래소 공식 통지 검증.",
       "source_url": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-937",
+      "verification": "VERIFIED"
+    },
+    {
+      "id": "NASDAQ 7.0 조기포착·사전공시 일정|NXGL|private_placement_second_closing|2026-12-16T21:05Z",
+      "task": "NASDAQ 7.0 조기포착·사전공시 일정",
+      "radar": "nasdaq7",
+      "ticker": "NXGL",
+      "category": "private_placement_second_closing",
+      "detected_utc": "2026-12-17T09:05:11Z",
+      "summary": "SEC 8-K: 12월 14일 111만 달러 추가 사모조달 종결, 보통주 202,693주 및 동일 수량 $10 워런트. 누적 종결 231만 달러. 미등록 증권으로 즉시 공개시장 매도 가능량 미확인. 관계사 합병 검토 및 조건부 채권 전환, 2027-03-31 조건부 기한. 최신 분봉/Float/O/S 미확인.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1468929/000149315226057029/form8-k.htm",
       "verification": "VERIFIED"
     }
   ]
