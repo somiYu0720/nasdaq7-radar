@@ -1,12 +1,13 @@
 {
-  "checked_utc": "2026-12-17T04:43:28.424268+00:00",
+  "checked_utc": "2026-12-17T12:28:20.055433+00:00",
   "checked": 496,
-  "success": 80,
+  "success": 161,
   "failed": {
-    "GCDT": "volume field unavailable",
-    "ARBB": "insufficient completed bars",
     "ARCI": "insufficient completed bars",
-    "CREG": "volume field unavailable"
+    "ARBB": "insufficient completed bars",
+    "GCDT": "volume field unavailable",
+    "CREG": "insufficient completed bars",
+    "OKLO": "<urlopen error _ssl.c:1001: The handshake operation timed out>"
   },
   "mode": "unofficial delayed/incomplete minute data",
   "fallback": "Toss recent quotes include price and 1m volume; RVOL unavailable without baseline"
