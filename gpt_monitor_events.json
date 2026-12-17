@@ -1,39 +1,6 @@
 {
-  "updated_utc": "2026-12-17T01:32:21Z",
+  "updated_utc": "2026-12-17T03:05:08Z",
   "events": [
-    {
-      "id": "NASDAQ7조기포착사전공시-CHOW-PRIVATE_PLACEMENT_SHARES_ISSUED-20261030T173000Z",
-      "task": "NASDAQ 7.0 조기포착·사전공시 일정",
-      "radar": "nasdaq7",
-      "ticker": "CHOW",
-      "category": "1차_사모발행종결_신규이벤트_PROVISIONAL",
-      "detected_utc": "2026-10-30T23:02:53Z",
-      "summary": "[2026-10-30 13:30 EDT 발행사 GlobeNewswire 발표] ChowChow Cloud(CHOW)는 기존 2026-06-16 계약의 $500,000 사모발행을 2026-10-29 실제 종결했고 투자자에게 86,207주 제한부 Class A 보통주를 발행했다고 발표. 10/23 1:10 병합 후 조정 발행가격 $5.80/주. $500,000 대금 전액 수령은 10/26로 이전 SEC 10/27 6-K 및 중국계 레이더 기록에 이미 존재하므로 이번에는 '실제 발행/종결' 단계만 신규 기록. 1차 뉴스·자본 이벤트 신호로만 분류하며 가격·거래량 가속·급등 전 성공·저점방어 미확인, 공급 위험을 1차 감점·삭제·재정렬하지 않음. 2차 신규 발행된 제한부 주식은 잠재 향후 공급(A형 제한 요소), 당일 즉시 자유 매도 가능 여부는 미확인. 최신 float/O/S·ATM/ELOC/Resale/PIPE·워런트/전환 및 실제 즉시 매도 가능 물량, A/B/C/D 최종 판정 보류. 신규 종결 SEC 6-K 직접 교차검증 전 PROVISIONAL, 매수 신호 아님.",
-      "source_url": "https://www.globenewswire.com/news-release/2026/10/30/3392562/0/en/chowchow-cloud-international-holdings-limited-announces-closing-of-previously-announced-private-placement.html",
-      "verification": "PROVISIONAL"
-    },
-    {
-      "id": "NASDAQ7조기포착사전공시-MFIC-NOV5_EARNINGS_CALL_CANCELLED-20261030T211000Z",
-      "task": "NASDAQ 7.0 조기포착·사전공시 일정",
-      "radar": "nasdaq7",
-      "ticker": "MFIC",
-      "category": "1차_MA후속_실적일정변경_SEC425_VERIFIED",
-      "detected_utc": "2026-10-30T23:02:53Z",
-      "summary": "[2026-10-30 17:10 EDT SEC Rule 425 접수 원문 확인] MidCap Financial Investment(MFIC)은 ARCC와의 기존 확정 합병계약 때문에 2026-11-05 08:30 EST로 예정된 3분기 실적 설명회·웹캐스트를 취소. 그러나 2026-11-05 미국 장 시작 전 실적 발표는 그대로 예정. 10/27 기존 합병 계약 신규 체결과는 다른 D+7 일정변경 후속 이벤트이며 합병 완료는 아님. 1차 M&A 관련 뉴스/일정 신호만 포착, 거래량·가격·저점방어·급등 전/진행/반등/재점화 단계 미확인, 희석/상장 위험 감점·삭제·재정렬 없음. 2차 최신 float/O/S·ATM/ELOC/Resale/PIPE·워런트/전환·즉시 매도 가능한 공급량 및 A/B/C/D 최종 판정 미확인. SEC 원문 일정변경 사실 VERIFIED, 매수 신호 아님.",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1278752/000119312526441849/d124875d425.htm",
-      "verification": "VERIFIED"
-    },
-    {
-      "id": "중국계1.0뉴스사전공시일정감시-SEED-NASDAQ_MINIMUM_BID_DEFICIENCY_SEC6K-20261030T201500Z",
-      "task": "중국계 1.0 뉴스·사전공시 일정 감시",
-      "radar": "china1",
-      "ticker": "SEED",
-      "category": "2차_상장유지위험_최저호가1달러미달통지_2027년4월26일시한_SEC검증",
-      "detected_utc": "2026-10-30T23:14:13Z",
-      "summary": "[SEC 2026-10-30 16:15 EDT 6-K 접수 원문 확인] 중국계 Origin Agritech(SEED)는 2026-10-27 나스닥으로부터 30거래일 연속 종가 매수호가 $1 미만에 따른 최저호가 요건 미충족 통지를 받음. 180일 유예기한은 2027-04-26. 통지는 즉시 상장폐지 또는 거래정지를 뜻하지 않으며, 회사는 최소 10거래일 연속 $1 이상 종가 매수호가로 회복해야 함(나스닥 재량에 따라 최대 일반적으로 20일 요구 가능). 추가 180일 유예는 조건부, 역병합은 가능성일 뿐 확정 아님. 기존 10/26 옥수수 품종 예비심사 뉴스와 다른 2차 상장위험 공시. 1차 포착 후보/신호 순위에 감점·배제·삭제·재정렬 적용 금지. 현재 거래량 2/3/5/10/30/50배 가속, 최신 연속 분봉·가격·저점방어/반등·재점화 미확인. 최신 float/O-S/ATM/ELOC/Resale/PIPE/워런트/전환, 잠재 희석 및 실제 즉시 매도 가능한 공급량 미확인, A/B/C/D 종합 판정 보류. SEC 통지 사실만 VERIFIED; 매수 신호 아님.",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1321851/000110465926120676/tm2628531d1_6k.htm",
-      "verification": "VERIFIED"
-    },
     {
       "id": "NASDAQ7조기포착사전공시-SLGB-AFTERHOURS_PRICE_PULLBACK-20261030T233113Z",
       "task": "NASDAQ 7.0 조기포착·사전공시 일정",
@@ -5500,6 +5467,39 @@
       "source_url": "https://www.sec.gov/Archives/edgar/data/1897532/000121390026129459/ea0315242-6k_pingan.htm",
       "detected_utc": "2026-12-17T01:32:21Z",
       "verification": "VERIFIED"
+    },
+    {
+      "id": "NASDAQ 7.0 조기포착·사전공시 일정|COOT|REVERSE_SPLIT|2026-12-16T16:53Z",
+      "task": "NASDAQ 7.0 조기포착·사전공시 일정",
+      "radar": "nasdaq7",
+      "ticker": "COOT",
+      "category": "REVERSE_SPLIT",
+      "detected_utc": "2026-12-17T03:05:08Z",
+      "summary": "12/18 80:1 병합 예정, Nasdaq 확인 또는 이의 없음 조건. 11/10 주총 승인.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1959994/000121390026130009/ea0315223-6k_australian.htm",
+      "verification": "VERIFIED"
+    },
+    {
+      "id": "NASDAQ 7.0 조기포착·사전공시 일정|COOT|OFFERING_PRICED|2026-12-16T16:24:33Z",
+      "task": "NASDAQ 7.0 조기포착·사전공시 일정",
+      "radar": "nasdaq7",
+      "ticker": "COOT",
+      "category": "OFFERING_PRICED",
+      "detected_utc": "2026-12-17T03:05:08Z",
+      "summary": "등록 직접공모 보통주 330만주 및 선납워런트 4670만개, 주당 총 $0.02, 즉시 행사 가능.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1959994/000121390026129995/ea0315346-424b5_australian.htm",
+      "verification": "VERIFIED"
+    },
+    {
+      "id": "NASDAQ 7.0 조기포착·사전공시 일정|COOT|OFFERING_CLOSED|2026-12-16T22:30:00Z",
+      "task": "NASDAQ 7.0 조기포착·사전공시 일정",
+      "radar": "nasdaq7",
+      "ticker": "COOT",
+      "category": "OFFERING_CLOSED",
+      "detected_utc": "2026-12-17T03:05:08Z",
+      "summary": "주관사 Univest가 약 $1M 등록 직접공모 종결 발표. 종결 SEC 별도 공시 미확인.",
+      "source_url": "https://www.fidelity.com/news/article/technology/202612161730PRIMZONEFULLFEED9897741",
+      "verification": "PROVISIONAL"
     }
   ]
 }
