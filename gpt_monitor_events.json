@@ -1,17 +1,6 @@
 {
-  "updated_utc": "2026-12-17T03:05:08Z",
+  "updated_utc": "2026-12-17T08:32:21Z",
   "events": [
-    {
-      "id": "중국계1.0급등전신호-PLAG-AFTERHOURS_REBOUND_REVERSAL-20261030T233535Z",
-      "task": "중국계 1.0 급등 전 신호",
-      "radar": "china1",
-      "ticker": "PLAG",
-      "category": "1차_반등실패_급락후반등관찰_PROVISIONAL",
-      "detected_utc": "2026-10-30T23:35:59Z",
-      "summary": "[2026-10-31 08:46 KST 점검, GitHub Toss 비연속 수집 표본] PLAG 07:21:07 KST $0.3238(표시 1분봉 3,548주) → 07:31:05 $0.3573(7,605주), +10.35% 반등 → 08:35:35 $0.3304(400주), 반등 고점 표본 대비 -7.53%, 07:21 대비 +2.04%. 기존 07:31 급반등 기록과 구별되는 08:35 후속 반락이며 비연속 가격 표본으로 연속 분봉, 공식 RVOL/가속, 실제 매도 가능 가격 및 저점 방어 미확인. 1차 급락 후 반등 관찰의 실패/재검토 신호로만 분류. 2차 2026-10-02 SEC 8-K·424B5 ATM 최대 $22,539,922 공시 및 당시 O/S 14,232,714주 확인, 최신 실제 매각·잔여 한도·현재 O/S/float·즉시 매도 가능 물량 미확인. C형 ATM 판매 경로 가능성(실제 공급 확인 아님), 최종 A/B/C/D 판정 보류. 희석 위험은 1차 순위 감점/삭제 없음. 매수 신호 아님.",
-      "source_url": "https://github.com/somiYu0720/nasdaq7-radar/blob/main/toss_history.json",
-      "verification": "PROVISIONAL"
-    },
     {
       "id": "중국계1.0뉴스사전공시일정감시-GIGM-Q3_2026_EARNINGS_SEC6K-20261030T100600Z",
       "task": "중국계 1.0 뉴스·사전공시 일정 감시",
@@ -5499,6 +5488,17 @@
       "detected_utc": "2026-12-17T07:32:20Z",
       "summary": "12월 15일 Nasdaq 최소 호가 $1 요건 회복 통지, 12월 16일 6-K 공시. 12월 1~14일 10거래일 충족, 해당 사안 종결. 기타 상장 요건 및 공급 미확인.",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1931717/000121390026130128/ea0315699-6k_ccsc.htm",
+      "verification": "VERIFIED"
+    },
+    {
+      "id": "중국계 1.0 뉴스·사전공시 일정 감시|DPU|reverse_split|2026-12-15",
+      "task": "중국계 1.0 뉴스·사전공시 일정 감시",
+      "radar": "china",
+      "ticker": "DPU",
+      "category": "reverse_split",
+      "detected_utc": "2026-12-17T08:32:21Z",
+      "summary": "Nasdaq 12월 15일 공식 통지: 12월 17일 A종 50:1 병합 시행 예정. 공시 시각 및 최신 Float/O/S, 공급 미확인. 거래소 공식 통지 검증.",
+      "source_url": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-937",
       "verification": "VERIFIED"
     }
   ]
