@@ -2,17 +2,6 @@
   "updated_utc": "2026-12-17T11:05:09Z",
   "events": [
     {
-      "id": "NASDAQ7조기포착사전공시-PULM-EOS_RAT_INTERIM_PRECLINICAL_DATA-20261030T120000Z",
-      "task": "NASDAQ 7.0 조기포착·사전공시 일정",
-      "radar": "nasdaq7",
-      "ticker": "PULM",
-      "category": "1차_MA대상회사_비임상중간결과_회사발표_PROVISIONAL",
-      "detected_utc": "2026-10-31T03:38:06Z",
-      "summary": "[2026-10-30 08:00 EDT Eos SENOLYTIX GlobeNewswire] PULM 합병 대상 Eos가 PTC-2105 고령 쥐 2번째 동물종 비임상 중간결과 발표. 16주 Rotarod 운동기능 저하가 투약군에서 억제되었다고 회사 주장(p=0.012, 투약 n=3 대조 n=4), 8주 지방량 감소 결과도 보고(p=0.018, n=8/군). 극소 표본·비임상·중간자료이므로 사람 대상 임상효능이나 FDA 승인 아님. 합병 관련 주주승인(10/26)과 구별되는 신규 연구 뉴스. 합병 종결/MTXL 거래일은 미확정, 2026 Q4 종결 예상. 1차 뉴스 신호만 독립 포착, 가격·5분 RVOL·연속 가속·저점 방어·급등 전/진행/반등/재점화 단계 미확인. 2차 SEC 합병 관련 424B3의 대규모 조건부 신주·워런트/RSU 및 일부 락업·자금조달 요소는 별도 위험표로 관리; 실제 즉시 매도 가능한 물량/최신 float/O/S 및 최종 A/B/C/D 미확인. 공급위험은 1차 감점/배제/순위변경 없음. 해당 10/30 비임상 보도 SEC 직접 대조 전 PROVISIONAL. 매수 신호 아님.",
-      "source_url": "https://rss.globenewswire.com/news-release/2026/10/30/3392194/0/en/eos-senolytix-reports-interim-data-showing-preserved-physical-function-with-mitoxcel-geropeptide-ptc-2105-in-a-second-species-aged-rat-study.html",
-      "verification": "PROVISIONAL"
-    },
-    {
       "id": "중국계1.0뉴스사전공시일정감시-YMT-EGM_AUTHORIZED_CAPITAL_CLASSB_VOTES-20261029T200000Z",
       "task": "중국계 1.0 뉴스·사전공시 일정 감시",
       "radar": "china1",
@@ -5499,6 +5488,17 @@
       "detected_utc": "2026-12-17T13:05:09Z",
       "summary": "SEC 8-K accepted Dec 16 17:08 ET: STI subsidiary RangeVolt agreed Dec 11 to acquire substantially all XPON battery business assets; approximately $2M base cash plus up to $4M contingent earnout; expected December closing subject to conditions, not confirmed. XPON premarket rebound observed in delayed public scanner; volume acceleration and supply unconfirmed.",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1881551/000121390026130177/0001213900-26-130177-index.htm",
+      "verification": "VERIFIED"
+    },
+    {
+      "id": "NASDAQ 7.0 조기포착·사전공시 일정|CDT|reverse_split_80|2026-12-17T13:00:00Z",
+      "task": "NASDAQ 7.0 조기포착·사전공시 일정",
+      "radar": "nasdaq7",
+      "ticker": "CDT",
+      "category": "reverse_split_80",
+      "detected_utc": "2026-12-17T15:05:11Z",
+      "summary": "SEC 8-K (424B3 첨부): 80:1 병합 12/18 20:01 ET 효력, 12/21 08:00 ET 조정 거래 예정. O/S 41,007,344→약 512,592주. Float 및 즉시 매도 공급 미확인. 반등 신호 미확인, 공급 위험은 1차 감점에 미적용.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1896212/000149315226057133/form424b3.htm",
       "verification": "VERIFIED"
     }
   ]
