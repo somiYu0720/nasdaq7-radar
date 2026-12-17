@@ -2,17 +2,6 @@
   "updated_utc": "2026-12-17T11:05:09Z",
   "events": [
     {
-      "id": "NASDAQ7조기포착사전공시-CCXI-MA_EXPECTED_465M_FINANCING_CLOSING_SCHEDULE-20261030T112700Z",
-      "task": "NASDAQ 7.0 조기포착·사전공시 일정",
-      "radar": "nasdaq7",
-      "ticker": "CCXI",
-      "category": "1차_MA_예상자금조달규모_주주총회및상장일정_SEC8K_VERIFIED",
-      "detected_utc": "2026-10-31T01:31:51Z",
-      "summary": "[2026-10-30 07:27 EDT SEC 8-K 접수 및 07:00 EDT 공동 회사발표] Churchill Capital Corp XI(CCXI)-Agility Robotics 기존 6/24 합병계약의 신규 후속 이벤트. 주주 환매 신청기한 종료 후 예상 총 조달액 약 $465m(거래비용 전): SPAC 신탁 약 $164m, Foxconn 주도 $10/주 보통주 PIPE 약 $201m, 기존 수령 자기자본 자금 $100m. 11/02 09:00 EST 주주총회 승인 투표, 조건 충족 시 11/04 거래 종결 예정, 11/05 Nasdaq AGLT 신규 거래 예정; 아직 합병·PIPE 종결 및 신규 티커 거래 개시 확정 아님. 기존 Agility 주주 지분은 종결 시 180일 락업 예정. 1차 강한 확정 공시 이벤트(일정 및 조달 규모 예상 내용 자체가 확인됨), 가격·거래량 2/3/5/10/30/50배 RVOL·저점 방어·급등 전/진행/반등/재점화 단계 미확인. 2차 공급 별도: PIPE 약 $201m은 종결 대기형 B 요소, 기존 주주 180일 락업은 A 요소, 기존 CCXIW 워런트는 D 요소 가능하나 행사·등록·즉시 매도 가능 수량 확인 전 최종 A/B/C/D 판정 보류. 최신 실제 float/O/S, ATM/ELOC/Resale/기타 PIPE·워런트 전환·상장위험 및 즉시 자유매도 가능 공급량 미확인. 1차 포착 순위에는 공급·희석·상장 위험 감점/배제/재정렬 없음. SEC 8-K 발표 및 일정 VERIFIED, 실제 합병 완료/현금 수령은 미확정. 매수 신호 아님.",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/2074973/000121390026114063/ea0310303-8k425_church11.htm",
-      "verification": "VERIFIED"
-    },
-    {
       "id": "NASDAQ7조기포착사전공시-BMM-ROPA_33_PROJECT_ACQUISITION_TERMINATED-20261030T210000Z",
       "task": "NASDAQ 7.0 조기포착·사전공시 일정",
       "radar": "nasdaq7",
@@ -5500,6 +5489,17 @@
       "summary": "회사 발표: MediaPay에 적격 Coinbase 및 Crypto.com 직불카드 결제 지원 추가. 직접 암호화폐 결제나 확정 매출 계약 아님. SEC 원문 및 최신 시세 미확인.",
       "source_url": "https://www.businesswire.com/news/home/20261217097195/en/",
       "verification": "PROVISIONAL"
+    },
+    {
+      "id": "중국계 1.0 뉴스·사전공시 일정 감시|YMAT|listing_compliance_public_shares|2026-12-17T11:15Z",
+      "task": "중국계 1.0 뉴스·사전공시 일정 감시",
+      "radar": "중국계 1.0",
+      "ticker": "YMAT",
+      "category": "listing_compliance_public_shares",
+      "detected_utc": "2026-12-17T11:32:19Z",
+      "summary": "12월 16일 Nasdaq 공개 보유주식 50만주 요건 회복 통지, 12월 17일 6-K 공시. 정확한 최신 주식 수 미공개.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1875016/000149315226057107/form6-k.htm",
+      "verification": "VERIFIED"
     }
   ]
 }
