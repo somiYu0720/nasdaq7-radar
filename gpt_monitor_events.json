@@ -2,17 +2,6 @@
   "updated_utc": "2026-12-17T11:05:09Z",
   "events": [
     {
-      "id": "NASDAQ7조기포착사전공시-BMM-ROPA_33_PROJECT_ACQUISITION_TERMINATED-20261030T210000Z",
-      "task": "NASDAQ 7.0 조기포착·사전공시 일정",
-      "radar": "nasdaq7",
-      "ticker": "BMM",
-      "category": "1차_MA_기존인수추진종료_발행사발표_PROVISIONAL",
-      "detected_utc": "2026-10-31T01:31:51Z",
-      "summary": "[2026-10-30 17:00 EDT 회사 PRNewswire 발표] Blue Moon Metals(BMM)는 기존 2026-08-10 의향서에 따른 미국 서부 텅스텐·안티몬 33개 프로젝트 인수 추진을 매도인과 상호 합의로 종료했다고 발표. 기존 진행 중 M&A의 종료 후속 이벤트이며 신규 인수 완료가 아님. 별도로 브리티시컬럼비아에서 온타리오로의 법인 계속등록(continuance)은 10/23 효력 발생으로 완료됐다고 회사가 발표. 1차 M&A 일정/뉴스 신호만 독립 포착; 가격·거래량 2/3/5/10/30/50배 가속·저점방어·급등 전/진행/반등/재점화 분류 미확인. 2차 SEC 원문 교차검증 미완료, 최신 float/O/S·ATM/ELOC/Resale/PIPE·워런트/전환·상장유지·잠재 희석·실제 즉시 매도 가능 공급 및 A/B/C/D 최종 판정 미확인. 위험 요인은 1차 감점/삭제/재정렬 없음. 발행사 보도만 확인하여 PROVISIONAL, 매수 신호 아님.",
-      "source_url": "https://www.prnewswire.com/news-releases/blue-moon-metals-announces-termination-of-ropa-acquisition-and-completion-of-continuance-to-ontario-302925202.html",
-      "verification": "PROVISIONAL"
-    },
-    {
       "id": "NASDAQ7조기포착사전공시-PULM-EOS_MERGER_SHAREHOLDER_APPROVAL-20261027",
       "task": "NASDAQ 7.0 조기포착·사전공시 일정",
       "radar": "nasdaq7",
@@ -5499,6 +5488,17 @@
       "detected_utc": "2026-12-17T11:32:19Z",
       "summary": "12월 16일 Nasdaq 공개 보유주식 50만주 요건 회복 통지, 12월 17일 6-K 공시. 정확한 최신 주식 수 미공개.",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1875016/000149315226057107/form6-k.htm",
+      "verification": "VERIFIED"
+    },
+    {
+      "id": "NASDAQ 7.0 조기포착·사전공시 일정|DBGI|delisting_determination|2026-12-16T21:15:37Z",
+      "task": "NASDAQ 7.0 조기포착·사전공시 일정",
+      "radar": "NASDAQ 7.0",
+      "ticker": "DBGI",
+      "category": "delisting_determination",
+      "detected_utc": "2026-12-17T12:05:09Z",
+      "summary": "Nasdaq delisting determination; hearing request deadline Dec 18 2026 4pm ET; absent timely appeal, suspension at Dec 22 open. Actual appeal unconfirmed.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1668010/000149315226057035/form8-k.htm",
       "verification": "VERIFIED"
     }
   ]
