@@ -1,28 +1,6 @@
 {
-  "updated_utc": "2026-12-17T08:32:21Z",
+  "updated_utc": "2026-12-17T11:05:09Z",
   "events": [
-    {
-      "id": "NASDAQ7조기포착사전공시-SLGB-AFTERHOURS_REBOUND_AFTER_DROP-20261030T235956Z",
-      "task": "NASDAQ 7.0 조기포착·사전공시 일정",
-      "radar": "nasdaq7",
-      "ticker": "SLGB",
-      "category": "1차_급락후반등관찰_시간외후속가격회복_PROVISIONAL",
-      "detected_utc": "2026-10-31T01:00:52Z",
-      "summary": "[2026-10-31 10:00 KST 점검, GitHub Toss 비연속 수집 표본] SLGB 10/31 08:35:33 KST $0.3147(표시 1분 거래량 17,677주) → 08:59:56 KST $0.3600(표시 1분 거래량 100,908주), 두 표본 사이 +14.39% 반등. 07:28:43 KST $0.4040 고점 표본 대비 여전히 -10.89%. 기존 08:31 KST 시간외 급락(-20.22%) 기록과 구별되는 08:59 후속 반등 관측. 표본 간 연속 분봉 및 실제 저점 형성·지속 방어, 공식 5분 RVOL 2/3/5/10/30/50배 가속, 최신 체결 가능가 미확인. 1차 급락 후 반등 관찰, 확정 재점화 아님. 2차 최신 float/O/S·ATM/ELOC/Resale/PIPE·워런트/전환 및 실제 즉시 매도 가능한 공급 미확인, A/B/C/D 보류; 기존 나스닥 최저호가 시정기간 연장 기록은 별개. 공급/상장 위험은 1차 감점·배제·재정렬 없음. PROVISIONAL, 매수 신호 아님.",
-      "source_url": "https://github.com/somiYu0720/nasdaq7-radar/blob/main/toss_history.json",
-      "verification": "PROVISIONAL"
-    },
-    {
-      "id": "NASDAQ7조기포착사전공시-CLRO-AFTERHOURS_SPIKE_PULLBACK-20261030T235958Z",
-      "task": "NASDAQ 7.0 조기포착·사전공시 일정",
-      "radar": "nasdaq7",
-      "ticker": "CLRO",
-      "category": "1차_급등후급락_재점화실패관찰_PROVISIONAL",
-      "detected_utc": "2026-10-31T01:00:52Z",
-      "summary": "[2026-10-31 10:00 KST 점검, GitHub Toss 비연속 수집 표본] CLRO 10/31 05:55:09 KST $3.84 → 06:24:08 KST $5.64(+46.88%) → 08:59:58 KST $4.60(06:24 표본 대비 -18.44%, 05:55 대비 +19.79%). 마지막 표본 표시 1분 거래량 6,470주. 외부 Investing.com 10/30 17:00 EDT 시간외 $4.599와 비슷한 수준이지만 관측 시점이 달라 동일 체결가 검증 아님. 기존 10/28 5분 RVOL 5.29배 기록과 별도 시간외 가격 이상 신호. 1차 급등 진행 후 되밀림/재점화 실패 관찰(실제 반등 실패 확정 아님), 연속 5~15분 가속·저점 방어·현재 체결 가능가 미확인. 2차 기존 Cortigent M&A 계약은 과거 기록; 최신 float/O/S·ATM/ELOC/Resale/PIPE·워런트/전환·즉시 매도 가능한 공급 미확인, A/B/C/D 보류. 위험으로 1차 감점·배제·재정렬 없음. PROVISIONAL, 매수 신호 아님.",
-      "source_url": "https://github.com/somiYu0720/nasdaq7-radar/blob/main/toss_history.json",
-      "verification": "PROVISIONAL"
-    },
     {
       "id": "NASDAQ7조기포착사전공시-CCXI-MA_EXPECTED_465M_FINANCING_CLOSING_SCHEDULE-20261030T112700Z",
       "task": "NASDAQ 7.0 조기포착·사전공시 일정",
@@ -5500,6 +5478,28 @@
       "summary": "SEC 8-K: 12월 14일 111만 달러 추가 사모조달 종결, 보통주 202,693주 및 동일 수량 $10 워런트. 누적 종결 231만 달러. 미등록 증권으로 즉시 공개시장 매도 가능량 미확인. 관계사 합병 검토 및 조건부 채권 전환, 2027-03-31 조건부 기한. 최신 분봉/Float/O/S 미확인.",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1468929/000149315226057029/form8-k.htm",
       "verification": "VERIFIED"
+    },
+    {
+      "id": "NASDAQ 7.0 조기포착·사전공시 일정|FGC|buyback_update|2026-12-17T09:48Z",
+      "task": "NASDAQ 7.0 조기포착·사전공시 일정",
+      "radar": "nasdaq7",
+      "ticker": "FGC",
+      "category": "buyback_update",
+      "detected_utc": "2026-12-17T11:05:09Z",
+      "summary": "회사 발표: 12월 16일까지 보통주 약 440만 주 누적 매입, 11월 업데이트 이후 23만 주 이상 추가 매입. O/S 4,341,793주. SEC 원문 및 최신 시세 미확인.",
+      "source_url": "https://www.stocktitan.net/news/FGC/fg-communities-holdings-provides-update-on-its-common-and-preferred-supn87gkt2kw.html",
+      "verification": "PROVISIONAL"
+    },
+    {
+      "id": "NASDAQ 7.0 조기포착·사전공시 일정|CAST|product_update|2026-12-17T09:00Z",
+      "task": "NASDAQ 7.0 조기포착·사전공시 일정",
+      "radar": "nasdaq7",
+      "ticker": "CAST",
+      "category": "product_update",
+      "detected_utc": "2026-12-17T11:05:09Z",
+      "summary": "회사 발표: MediaPay에 적격 Coinbase 및 Crypto.com 직불카드 결제 지원 추가. 직접 암호화폐 결제나 확정 매출 계약 아님. SEC 원문 및 최신 시세 미확인.",
+      "source_url": "https://www.businesswire.com/news/home/20261217097195/en/",
+      "verification": "PROVISIONAL"
     }
   ]
 }
