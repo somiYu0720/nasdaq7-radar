@@ -1,5 +1,5 @@
 {
-  "checked_utc": "2026-12-21T10:42:43.772506+00:00",
+  "checked_utc": "2026-12-21T21:06:24.915996+00:00",
   "method": "SEC filing text keyword screening; not legal verification",
   "tickers": {
     "ARCI": {
@@ -1439,8 +1439,15 @@
       "classification_level": "KEYWORD_ONLY"
     },
     "CRML": {
-      "status": "SEC_SUBMISSIONS_FETCHED",
-      "evidence": [],
+      "status": "EVIDENCE_FOUND",
+      "evidence": [
+        {
+          "category": "RESALE",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1951089/000121390026131140/ea0315954-6k_critical.htm",
+          "form": "6-K",
+          "excerpt": "within ten trading days after issuance of the First Tranche Shares and a second resale registration statement within ten trading days after issuance of the Second Tranche Shares, with the second registration statement also covering any Make-Whole Shares issue"
+        }
+      ],
       "errors": [],
       "supply_type": null,
       "immediately_sellable_supply": null,
@@ -1731,15 +1738,8 @@
       "classification_level": "KEYWORD_ONLY"
     },
     "HOWL": {
-      "status": "EVIDENCE_FOUND",
-      "evidence": [
-        {
-          "category": "WARRANT",
-          "source_url": "https://www.sec.gov/Archives/edgar/data/1785530/000114036126043455/ny20081588x7_424b3.htm",
-          "form": "424B3",
-          "excerpt": " holder to exceed the Beneficial Ownership Limitation. Each Werewolf Pre-Funded Warrant will have an exercise price of $0.001 per share, will be exercisable at any time on or after the applicable commencement date, including on a cashless basis, and will not expire unt"
-        }
-      ],
+      "status": "SEC_SUBMISSIONS_FETCHED",
+      "evidence": [],
       "errors": [],
       "supply_type": null,
       "immediately_sellable_supply": null,
