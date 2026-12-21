@@ -20,7 +20,7 @@ def universe(path):
 
 
 def scan(ticker, max_age_min, min_volume):
-    h = yf.download(ticker, period='5d', interval='1m', prepost=False,
+    h = yf.download(ticker, period='5d', interval='1m', prepost=True,
                     auto_adjust=False, progress=False, threads=False, timeout=12)
     if h.empty:
         return dict(ticker=ticker, signal='NO_DATA', data_status='NO_DATA')
@@ -32,10 +32,17 @@ def scan(ticker, max_age_min, min_volume):
     idx = h.index
     if idx.tz is None:
         raise ValueError('Intraday data has no timezone')
-    dates = idx.tz_convert('America/New_York').date
+    local = idx.tz_convert('America/New_York')
+    dates = local.date
+    minute = local.hour * 60 + local.minute
+    sessions = pd.Index(['PREMARKET' if 240 <= m < 570 else 'REGULAR' if 570 <= m < 960 else 'AFTERHOURS' if 960 <= m < 1200 else 'OTHER' for m in minute])
     last_day = dates[-1]
-    today = h.loc[dates == last_day]
-    history = h.loc[dates < last_day]
+    session = sessions[-1]
+    if session == 'OTHER':
+        return dict(ticker=ticker, signal='REVIEW', data_status='OUTSIDE_SESSION')
+    # Compare like sessions only: regular bars must not dilute the extended-hours baseline.
+    today = h.loc[(dates == last_day) & (sessions == session)]
+    history = h.loc[(dates < last_day) & (sessions == session)]
     stamp = today.index[-1].to_pydatetime().astimezone(timezone.utc)
     age = (datetime.now(timezone.utc) - stamp).total_seconds() / 60
     if age < -2 or age > max_age_min:
@@ -92,7 +99,7 @@ def scan(ticker, max_age_min, min_volume):
         signal = 'LOW_VOLUME_REVIEW'
     else:
         signal = 'WATCH'
-    return dict(ticker=ticker, signal=signal, price=round(price, 5),
+    return dict(ticker=ticker, signal=signal, session=session, price=round(price, 5),
                 change_window_pct=round(pct, 2) if pct is not None else None,
                 change_window_minutes=lookback,
                 rvol5=round(r5, 2),
