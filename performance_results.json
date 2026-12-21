@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-12-21T09:44:39.930672+00:00",
+  "updated_utc": "2026-12-21T19:31:00.050381+00:00",
   "source": "toss_live.json snapshots; noncontinuous",
   "records": {
     "cn1-LHSW-sales-contract-20261019T160700Z": {
@@ -9304,6 +9304,24 @@
       "ticker": "IZM",
       "radar": "china1",
       "detected_utc": "2026-12-21T05:32:20Z",
+      "entry_price_usd": null,
+      "entry_time_utc": null,
+      "status": "NO_ENTRY_PRICE",
+      "outcomes": {}
+    },
+    "NASDAQ 7.0 조기포착·사전공시 일정|BOLD|MERGER_CLOSING_TICKER_CHANGE|2026-12-18T14:00:00Z": {
+      "ticker": "BOLD",
+      "radar": "NASDAQ 7.0",
+      "detected_utc": "2026-12-21T16:05:17Z",
+      "entry_price_usd": null,
+      "entry_time_utc": null,
+      "status": "NO_ENTRY_PRICE",
+      "outcomes": {}
+    },
+    "중국계 1.0 뉴스·사전공시 일정 감시|YAAS|ELOC_AGREEMENT|2026-12-21": {
+      "ticker": "YAAS",
+      "radar": "china1",
+      "detected_utc": "2026-12-21T18:32:17Z",
       "entry_price_usd": null,
       "entry_time_utc": null,
       "status": "NO_ENTRY_PRICE",
