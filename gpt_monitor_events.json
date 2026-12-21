@@ -1,17 +1,6 @@
 {
-  "updated_utc": "2026-12-20T01:05:09Z",
+  "updated_utc": "2026-12-21T16:05:17Z",
   "events": [
-    {
-      "id": "NASDAQ7조기포착사전공시-ANVS-NYSE_LISTING_STANDARD_NOTICE-20261030_DATE_ONLY",
-      "task": "NASDAQ 7.0 조기포착·사전공시 일정",
-      "radar": "nasdaq7",
-      "ticker": "ANVS",
-      "category": "2차_SEC_상장기준미달통지_독립위험표시_1차감점금지",
-      "detected_utc": "2026-10-31T12:53:10Z",
-      "summary": "[SEC 8-K 2026-10-30 제출, 최초 사건 2026-10-29, 제출 시각 미확인으로 날짜 단위 중복키] Annovis Bio(ANVS)가 2026-10-29 NYSE Section 802.01B 상장유지 요건 미달 통지 수령. 2026-10-28 기준 30거래일 평균 시가총액 약 $48.4m(<$50m), 2026-06-30 주주자본 결손 약 -$4.3m. 통지 후 45일 이내 준수계획 제출 의향, 9개월 내 준수 목표; 즉시 상장폐지 확정 아님, 현재 ANVS 거래 지속(BC 표시 추가). 이는 2차 독립 상장 위험이며 1차 후보 감점·삭제·순위 하락 금지. 최신 float/O/S·ATM/ELOC/Resale/PIPE·워런트/전환·잠재희석/실제 즉시매도가능 공급 미확인, A/B/C/D 최종 분류 보류. SEC 8-K 원문 검증 완료.",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1477845/000110465926120732/tm2628596d1_8k.htm",
-      "verification": "VERIFIED"
-    },
     {
       "id": "중국계1.0뉴스사전공시일정감시-OTAI-SPIDER_DIGITAL_DEFINITIVE_BUSINESS_COMBINATION-20261030T223000Z",
       "task": "중국계 1.0 뉴스·사전공시 일정 감시",
@@ -5500,6 +5489,18 @@
       "summary": "12/17 6-K: 12/21 2:1 병합 예정, Class A 약 818,872주, Class B 약 382,950주. 12/18 20-F: 2027/1/21 청문 예정, 거래정지 유예 연장 여부 미확인. Float 및 즉시 매도량 미확인.",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1854572/000121390026130298/ea031569201ex99-1.htm",
       "verification": "VERIFIED"
+    },
+    {
+      "id": "NASDAQ 7.0 조기포착·사전공시 일정|BOLD|MERGER_CLOSING_TICKER_CHANGE|2026-12-18T14:00:00Z",
+      "task": "NASDAQ 7.0 조기포착·사전공시 일정",
+      "radar": "NASDAQ 7.0",
+      "ticker": "BOLD",
+      "category": "MERGER_CLOSING_TICKER_CHANGE",
+      "detected_utc": "2026-12-21T16:05:17Z",
+      "summary": "12/18 회사 발표: Serapha 합병 및 $230M 사모조달 종결, 12/22 AATD 조정 거래 예정. 30:1 병합 및 특별배당 관련 가격 왜곡 검증 필요. SEC 종결 본문 미확보, PROVISIONAL. 최신 float 및 즉시 공급 미확인. 신규 티커 거래 미확인.",
+      "source_url": "https://www.globenewswire.com/news-release/2026/12/18/3424384/0/en/serapha-bio-completes-closing-of-merger-with-boundless-bio-and-previously-announced-230m-private-financings.html",
+      "verification": "PROVISIONAL",
+      "auto_add": false
     }
   ]
 }
