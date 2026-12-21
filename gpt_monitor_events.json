@@ -2,17 +2,6 @@
   "updated_utc": "2026-12-20T01:05:09Z",
   "events": [
     {
-      "id": "NASDAQ7조기포착사전공시-ANVS-CTAD_2026_THREE_PRESENTATIONS-20261022T120000Z",
-      "task": "NASDAQ 7.0 조기포착·사전공시 일정",
-      "radar": "nasdaq7",
-      "ticker": "ANVS",
-      "category": "1차_D30_임상3상관련학회발표_20261116_19_기존발표신규발굴",
-      "detected_utc": "2026-10-31T12:53:10Z",
-      "summary": "[기존 2026-10-22 08:00 EDT 발행사 공식 발표를 2026-10-31 신규 발굴, 실시간 조기포착 성공 아님] Annovis Bio(ANVS, NYSE)가 2026-11-16~19 보스턴 CTAD 2026에서 buntanetap 관련 3건 발표 예정. 11/16 14:00~11/17 17:30 EDT 임상 3상 초기 알츠하이머 연구 설계·기저특성 포스터 및 AI BBB 투과 예측 포스터; 11/19 15:52 EDT 작용기전 구두발표. 새로운 임상 3상 효능 톱라인 발표가 확정된 것은 아님(회사 예상 주요 결과는 2027년 1분기). 1차 뉴스/일정 이벤트 관찰만, 최신 2/3/5/10/30/50배 거래량 가속·5~15분봉·저점방어·급등 전/진행/급락후반등/재점화 분류 미확인. 2차 2026-10-29 NYSE 상장기준 미달 통지(별도 SEC 검증 기록)는 1차 순위 감점/배제에 사용하지 않음. 최신 float/O/S, ATM/ELOC/Resale/PIPE/워런트/전환 및 실제 즉시 매도 가능 공급 미확인, A/B/C/D 판정 보류. 회사 공식 발표 확인, CTAD 원본 프로그램 및 SEC 대조 미완료로 PROVISIONAL.",
-      "source_url": "https://www.annovisbio.com/press-release-detail?i=171811",
-      "verification": "PROVISIONAL"
-    },
-    {
       "id": "NASDAQ7조기포착사전공시-ANVS-NYSE_LISTING_STANDARD_NOTICE-20261030_DATE_ONLY",
       "task": "NASDAQ 7.0 조기포착·사전공시 일정",
       "radar": "nasdaq7",
@@ -5499,6 +5488,17 @@
       "detected_utc": "2026-12-20T02:05:10Z",
       "summary": "12/18 6-K: 잔여 워런트 101,200개 무상행사 배수 9→14, 최대 1,416,800주, 기존 대비 506,000주 증가. 실제 행사 및 즉시 매도량 미확인. 기존 RDO 판매대리인 Univest. 독립 감시 소속 미확인.",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1980210/000121390026130846/ea0316031-6k_wfhold.htm",
+      "verification": "VERIFIED"
+    },
+    {
+      "id": "중국계 1.0 뉴스·사전공시 일정 감시|IZM|REVERSE_SPLIT|2026-12-17T13:30:00Z",
+      "task": "중국계 1.0 뉴스·사전공시 일정 감시",
+      "radar": "china1",
+      "ticker": "IZM",
+      "category": "REVERSE_SPLIT",
+      "detected_utc": "2026-12-21T05:32:20Z",
+      "summary": "12/17 6-K: 12/21 2:1 병합 예정, Class A 약 818,872주, Class B 약 382,950주. 12/18 20-F: 2027/1/21 청문 예정, 거래정지 유예 연장 여부 미확인. Float 및 즉시 매도량 미확인.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1854572/000121390026130298/ea031569201ex99-1.htm",
       "verification": "VERIFIED"
     }
   ]
