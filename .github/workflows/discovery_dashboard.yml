@@ -17,12 +17,20 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - run: pip install pandas numpy yfinance
+      - run: pip install pandas numpy yfinance pandas_market_calendars
       - run: python scripts/discovery_universe.py
+      - name: Discover independent SEC and daily-volume follow-up candidates
+        id: followup
+        continue-on-error: true
+        env:
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+        run: python scripts/discovery_followup.py collect
       - name: Select rotating discovery batch plus AIOT diagnostic
+        env:
+          FOLLOWUP_OUTCOME: ${{ steps.followup.outcome }}
         run: |
           python - <<'PY'
-          import csv,datetime,hashlib
+          import csv,datetime,hashlib,json,os
           from pathlib import Path
           with Path('NASDAQ7_DISCOVERY_UNIVERSE.csv').open(encoding='utf-8-sig',newline='') as f: rows=list(csv.DictReader(f))
           if not rows: raise SystemExit('No discovery candidates')
@@ -34,12 +42,24 @@ jobs:
           # Ensure the explicitly requested diagnostic ticker is checked each run.
           if not any(r['ticker']=='AIOT' for r in batch):
               batch[-1]={'ticker':'AIOT','name':'AIOT diagnostic'}
+          # Preserve the original 50; append up to 30 independent event/volume follow-ups.
+          if os.environ.get('FOLLOWUP_OUTCOME')=='success':
+              state=json.loads(Path('discovery_followup.json').read_text(encoding='utf-8'))
+              lookup={r['ticker']:r for r in rows}
+              seen={r['ticker'] for r in batch}
+              for ticker in state.get('minute_candidates',[])[:30]:
+                  if ticker in lookup and ticker not in seen:
+                      batch.append(lookup[ticker]);seen.add(ticker)
           with open('NASDAQ7_DISCOVERY_BATCH.csv','w',encoding='utf-8-sig',newline='') as f:
               writer=csv.DictWriter(f,fieldnames=['ticker','name']);writer.writeheader();writer.writerows(batch)
           print('Universe:',len(rows),'Batch:',len(batch))
           PY
       - name: Scan quotes
-        run: python scripts/discovery_scan.py --universe NASDAQ7_DISCOVERY_BATCH.csv --limit 50
+        run: python scripts/discovery_scan.py --universe NASDAQ7_DISCOVERY_BATCH.csv --limit 80
+      - name: Persist all fresh volume signals for seven trading sessions
+        if: steps.followup.outcome == 'success'
+        continue-on-error: true
+        run: python scripts/discovery_followup.py capture
       - name: Prepare dashboard JSON
         run: |
           python - <<'PY'
@@ -76,6 +96,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add discovery_latest.json prerise_latest.json
+          if [ -f discovery_followup.json ]; then git add discovery_followup.json; fi
           if ! git diff --cached --quiet; then
             git commit -m "Publish latest independent discovery results"
             git pull --rebase origin main
@@ -91,5 +112,6 @@ jobs:
             discovery_latest.json
             prerise_latest.json
             radar_data_audit.json
+            discovery_followup.json
           if-no-files-found: warn
           retention-days: 7
