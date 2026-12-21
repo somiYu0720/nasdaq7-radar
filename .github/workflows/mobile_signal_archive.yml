@@ -1,0 +1,71 @@
+name: Mobile signal archive maintenance
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '*/15 * * * *'
+permissions:
+  contents: write
+concurrency:
+  group: mobile-signal-archive
+  cancel-in-progress: false
+jobs:
+  rotate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Preserve old records and keep active file under API limit
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git reset --hard origin/main
+            python - <<'PY'
+          import hashlib,json
+          from pathlib import Path
+          p=Path('early_boost/mobile_signals.json')
+          if not p.exists(): raise SystemExit(0)
+          raw=p.read_bytes()
+          if len(raw)<700000: raise SystemExit(0)
+          d=json.loads(raw)
+          events=d.get('events')
+          if not isinstance(events,list) or not events: raise ValueError('Unknown or empty event schema: preserve original')
+          # Keep newest entries, reducing by bytes, not by count; preserve timestamps and status.
+          compact=lambda obj: json.dumps(obj,ensure_ascii=False,separators=(',',':'),allow_nan=False).encode('utf-8')
+          keep=min(1000,len(events))
+          while keep>1 and len(compact({**d,'events':events[-keep:]}))>450000:
+              keep=max(1,keep//2)
+          if keep>=len(events): raise ValueError('Oversize metadata: manual inspection required')
+          older=events[:-keep]
+          # Split archives into bounded chunks to make them accessible through contents API.
+          folder=p.parent/'archive';folder.mkdir(exist_ok=True)
+          key=hashlib.sha256(raw).hexdigest()[:16]
+          chunk=[];seq=0
+          def write_chunk(rows,seq):
+              dest=folder/f'mobile_signals_{key}_{seq:03d}.json'
+              body=compact({'source_updated_utc':d.get('updated_utc'),'events':rows})
+              if dest.exists() and dest.read_bytes()!=body: raise ValueError('Archive name collision')
+              dest.write_bytes(body)
+          for row in older:
+              if chunk and len(compact({'events':chunk+[row]}))>650000:
+                  write_chunk(chunk,seq);seq+=1;chunk=[]
+              chunk.append(row)
+          if chunk:write_chunk(chunk,seq)
+          new=compact({**d,'events':events[-keep:]})
+          if len(new)>=700000: raise ValueError('Active file still too large')
+          p.write_bytes(new)
+          print('Archived',len(older),'active',keep,'bytes',len(new))
+          PY
+            git add early_boost/mobile_signals.json early_boost/archive
+            if git diff --cached --quiet; then exit 0; fi
+            git commit -m "Archive mobile signal history without altering signal timestamps"
+            if git push origin HEAD:main; then exit 0; fi
+            sleep 2
+          done
+          echo "Concurrent uploader changed branch; no unsafe force push attempted" >&2
+          exit 1
