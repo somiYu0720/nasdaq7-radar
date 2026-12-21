@@ -8,9 +8,12 @@ n=load("radar_notes.json")
 e=load("gpt_monitor_events.json")["events"]
 for x in e:
     if x.get("verification")!="VERIFIED" or x.get("auto_add") is not True: continue
-    cat={"NASDAQ 7.0":"nas","중국계 1.0":"china"}.get(x.get("radar"))
+    radar=str(x.get("radar","")).strip().lower().replace(" ","").replace(".","")
+    cat={"nasdaq70":"nas","nasdaq7":"nas","nas":"nas","중국계10":"china","china1":"china","china10":"china","china":"china"}.get(radar)
     t=str(x.get("ticker","")).upper()
     if not cat or not t.isascii() or not t.replace(".","").replace("-","").isalnum() or len(t)>12: continue
+    other="china" if cat=="nas" else "nas"
+    if t in w["categories"].get(other,[]): continue
     if t not in w["categories"][cat]: w["categories"][cat].append(t)
     if not any(z.get("ticker")==t for z in n["notes"]):
         n["notes"].append({"ticker":t,"radar":cat,"category":x.get("category","GPT 감시"),"memo":x.get("summary","")[:200],"status":"자동 관찰"})
