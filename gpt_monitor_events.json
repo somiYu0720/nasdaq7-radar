@@ -1,17 +1,6 @@
 {
-  "updated_utc": "2026-12-21T21:05:08Z",
+  "updated_utc": "2026-12-22T02:32:18Z",
   "events": [
-    {
-      "id": "NASDAQ7조기포착사전공시-ALNY-VUTRISIRAN_VS_ACORAMIDIS_ISA-20261029T081625EDT",
-      "task": "NASDAQ 7.0 조기포착·사전공시 일정",
-      "radar": "nasdaq7",
-      "ticker": "ALNY",
-      "category": "1차_D30_임상비교_20261115_18_ISA_간접치료비교_발표예정_SEC8K_VERIFIED",
-      "detected_utc": "2026-10-31T19:14:07.778Z",
-      "summary": "[2026-11-01 KST 지연 신규발굴, 원 SEC 8-K 2026-10-29 08:16:25 EDT] Alnylam(ALNY)이 2026-11-15~18 ISA 학회에서 vutrisiran 대 acoramidis 간접 치료 비교(indirect treatment comparison) 결과 발표 예정임을 SEC 8-K Exhibit 99.1에서 확인. 직접 무작위 비교 임상이나 우월성 확정이 아니며 실제 결과·정확 발표일시 미공개. 1차 뉴스·이벤트 관찰, 위험 감점 없음. 가격·거래량 가속·저점방어 미확인, 급등 전/진행/반등/재점화 단계 보류. 2차 10-Q(2026-10-29)상 O/S 133,937,576주(2026-10-23 기준) 확인; Float, 잠재 희석과 실제 즉시 매도 공급 A/B/C/D 추가 확인 필요. 매수 신호 아님.",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1178670/000117867026000074/alny2026q3earningsrelease.htm",
-      "verification": "VERIFIED"
-    },
     {
       "id": "중국계1.0급등전신호-NAMI-WU_CAPITAL_13GA_EXIT-20261030_DATE_ONLY",
       "task": "중국계 1.0 급등 전 신호",
@@ -5507,6 +5496,17 @@
       "detected_utc": "2026-12-22T02:05:10Z",
       "verification": "VERIFIED",
       "auto_add": false
+    },
+    {
+      "id": "중국계 1.0 뉴스·사전공시 일정 감시|HCAI|RDO_WARRANT_TERMS|2026-12-21",
+      "task": "중국계 1.0 뉴스·사전공시 일정 감시",
+      "radar": "china1",
+      "ticker": "HCAI",
+      "category": "RDO_WARRANT_TERMS",
+      "detected_utc": "2026-12-22T02:32:18Z",
+      "summary": "12/21 SEC 법률의견서: 보통주 146,448주, 선납워런트 7,853,552주, 일반워런트 최대 144,000,000주(무현금 옵션 포함), 행사기간 6개월. 실제 행사 및 즉시 매도량 미확인. 기존 공모 가격 이벤트의 후속 검증. 공시 정확 시각 미확인 날짜 키.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1958399/000121390026131369/ea031599302ex5-2.htm",
+      "verification": "VERIFIED"
     }
   ]
 }
