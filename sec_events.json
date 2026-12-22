@@ -1,5 +1,5 @@
 {
-  "checked_utc": "2026-12-18T22:54:03.543936+00:00",
+  "checked_utc": "2026-12-22T19:28:27.952399+00:00",
   "source": "SEC EDGAR submissions API",
   "scope": "filing metadata only; no legal/dilution/event conclusion",
   "tickers": {
@@ -88,7 +88,7 @@
           "event_impact": "UNASSESSED"
         }
       ],
-      "checked_utc": "2026-12-18T22:54:03.543936+00:00",
+      "checked_utc": "2026-12-22T19:28:27.952399+00:00",
       "cik": 2083910,
       "company": "Archimedes Tech SPAC Partners III Co.",
       "exchange_listed": true,
@@ -181,7 +181,7 @@
           "event_impact": "UNASSESSED"
         }
       ],
-      "checked_utc": "2026-12-18T22:54:03.543936+00:00",
+      "checked_utc": "2026-12-22T19:28:27.952399+00:00",
       "cik": 2079272,
       "company": "Lakewood-Amedex Biotherapeutics Inc.",
       "exchange_listed": true,
@@ -274,7 +274,7 @@
           "event_impact": "UNASSESSED"
         }
       ],
-      "checked_utc": "2026-12-18T22:54:03.543936+00:00",
+      "checked_utc": "2026-12-22T19:28:27.952399+00:00",
       "cik": 890394,
       "company": "Peraso Inc.",
       "exchange_listed": true,
@@ -367,7 +367,7 @@
           "event_impact": "UNASSESSED"
         }
       ],
-      "checked_utc": "2026-12-18T22:54:03.543936+00:00",
+      "checked_utc": "2026-12-22T19:28:27.952399+00:00",
       "cik": 2002453,
       "company": "STAK Inc.",
       "exchange_listed": true,
@@ -460,7 +460,7 @@
           "event_impact": "UNASSESSED"
         }
       ],
-      "checked_utc": "2026-12-18T22:54:03.543936+00:00",
+      "checked_utc": "2026-12-22T19:28:27.952399+00:00",
       "cik": 1799011,
       "company": "Lucid Diagnostics Inc.",
       "exchange_listed": true,
@@ -553,7 +553,7 @@
           "event_impact": "UNASSESSED"
         }
       ],
-      "checked_utc": "2026-12-18T22:54:03.543936+00:00",
+      "checked_utc": "2026-12-22T19:28:27.952399+00:00",
       "cik": 1930179,
       "company": "ARB IOT Group Ltd",
       "exchange_listed": true,
@@ -646,7 +646,7 @@
           "event_impact": "UNASSESSED"
         }
       ],
-      "checked_utc": "2026-12-18T22:54:03.543936+00:00",
+      "checked_utc": "2026-12-22T19:28:27.952399+00:00",
       "cik": 1622345,
       "company": "Polar Power, Inc.",
       "exchange_listed": true,
@@ -739,7 +739,7 @@
           "event_impact": "UNASSESSED"
         }
       ],
-      "checked_utc": "2026-12-18T22:54:03.543936+00:00",
+      "checked_utc": "2026-12-22T19:28:27.952399+00:00",
       "cik": 1140215,
       "company": "REED'S, INC.",
       "exchange_listed": true,
@@ -751,6 +751,16 @@
       "ticker": "CLRO",
       "status": "FILINGS_INDEXED",
       "filings": [
+        {
+          "date": "2026-12-21",
+          "form": "DEF 14A",
+          "accession": "0001753926-26-002454",
+          "url": "https://www.sec.gov/Archives/edgar/data/840715/000175392626002454/clro-20251231.htm",
+          "triage": "주주총회·의결 검토",
+          "verified_event": false,
+          "dilution_active": "UNKNOWN",
+          "event_impact": "UNASSESSED"
+        },
         {
           "date": "2026-12-17",
           "form": "8-K",
@@ -820,19 +830,9 @@
           "verified_event": false,
           "dilution_active": "UNKNOWN",
           "event_impact": "UNASSESSED"
-        },
-        {
-          "date": "2026-08-26",
-          "form": "8-K",
-          "accession": "0001753926-26-001641",
-          "url": "https://www.sec.gov/Archives/edgar/data/840715/000175392626001641/clro-20260825.htm",
-          "triage": "주요 이벤트 원문 검토",
-          "verified_event": false,
-          "dilution_active": "UNKNOWN",
-          "event_impact": "UNASSESSED"
         }
       ],
-      "checked_utc": "2026-12-18T22:54:03.543936+00:00",
+      "checked_utc": "2026-12-22T19:28:27.952399+00:00",
       "cik": 840715,
       "company": "CLEARONE INC",
       "exchange_listed": true,
@@ -844,7 +844,7 @@
       "ticker": "GCDT",
       "status": "CIK_UNRESOLVED",
       "filings": [],
-      "checked_utc": "2026-12-18T22:54:03.543936+00:00",
+      "checked_utc": "2026-12-22T19:28:27.952399+00:00",
       "last_successful_filings": [],
       "classification_level": "FORM_ONLY_NOT_CONTENT_VERIFIED",
       "event_confirmed": false,
@@ -854,6 +854,16 @@
       "ticker": "AIOT",
       "status": "FILINGS_INDEXED",
       "filings": [
+        {
+          "date": "2026-12-21",
+          "form": "8-K",
+          "accession": "0001493152-26-057664",
+          "url": "https://www.sec.gov/Archives/edgar/data/1774170/000149315226057664/form8-k.htm",
+          "triage": "주요 이벤트 원문 검토",
+          "verified_event": false,
+          "dilution_active": "UNKNOWN",
+          "event_impact": "UNASSESSED"
+        },
         {
           "date": "2026-12-04",
           "form": "8-K",
@@ -923,19 +933,9 @@
           "verified_event": false,
           "dilution_active": "UNKNOWN",
           "event_impact": "UNASSESSED"
-        },
-        {
-          "date": "2026-08-10",
-          "form": "10-Q",
-          "accession": "0001628280-26-055222",
-          "url": "https://www.sec.gov/Archives/edgar/data/1774170/000162828026055222/aiot-20260630.htm",
-          "triage": "정기 재무공시",
-          "verified_event": false,
-          "dilution_active": "UNKNOWN",
-          "event_impact": "UNASSESSED"
         }
       ],
-      "checked_utc": "2026-12-18T22:54:03.543936+00:00",
+      "checked_utc": "2026-12-22T19:28:27.952399+00:00",
       "cik": 1774170,
       "company": "Powerfleet, Inc.",
       "exchange_listed": true,
@@ -1028,7 +1028,7 @@
           "event_impact": "UNASSESSED"
         }
       ],
-      "checked_utc": "2026-12-18T22:54:03.543936+00:00",
+      "checked_utc": "2026-12-22T19:28:27.952399+00:00",
       "cik": 1841330,
       "company": "Pasithea Therapeutics Corp.",
       "exchange_listed": true,
@@ -1121,7 +1121,7 @@
           "event_impact": "UNASSESSED"
         }
       ],
-      "checked_utc": "2026-12-18T22:54:03.543936+00:00",
+      "checked_utc": "2026-12-22T19:28:27.952399+00:00",
       "cik": 1599298,
       "company": "Summit Therapeutics Inc.",
       "exchange_listed": true,
@@ -1214,7 +1214,7 @@
           "event_impact": "UNASSESSED"
         }
       ],
-      "checked_utc": "2026-12-18T22:54:03.543936+00:00",
+      "checked_utc": "2026-12-22T19:28:27.952399+00:00",
       "cik": 1372299,
       "company": "Ocugen, Inc.",
       "exchange_listed": true,
@@ -1307,7 +1307,7 @@
           "event_impact": "UNASSESSED"
         }
       ],
-      "checked_utc": "2026-12-18T22:54:03.543936+00:00",
+      "checked_utc": "2026-12-22T19:28:27.952399+00:00",
       "cik": 1590560,
       "company": "uniQure N.V.",
       "exchange_listed": true,
@@ -1400,7 +1400,7 @@
           "event_impact": "UNASSESSED"
         }
       ],
-      "checked_utc": "2026-12-18T22:54:03.543936+00:00",
+      "checked_utc": "2026-12-22T19:28:27.952399+00:00",
       "cik": 882796,
       "company": "BIOCRYST PHARMACEUTICALS INC",
       "exchange_listed": true,
@@ -1493,7 +1493,7 @@
           "event_impact": "UNASSESSED"
         }
       ],
-      "checked_utc": "2026-12-18T22:54:03.543936+00:00",
+      "checked_utc": "2026-12-22T19:28:27.952399+00:00",
       "cik": 886744,
       "company": "GERON CORP",
       "exchange_listed": true,
@@ -1586,7 +1586,7 @@
           "event_impact": "UNASSESSED"
         }
       ],
-      "checked_utc": "2026-12-18T22:54:03.543936+00:00",
+      "checked_utc": "2026-12-22T19:28:27.952399+00:00",
       "cik": 1787306,
       "company": "Arcutis Biotherapeutics, Inc.",
       "exchange_listed": true,
@@ -1679,7 +1679,7 @@
           "event_impact": "UNASSESSED"
         }
       ],
-      "checked_utc": "2026-12-18T22:54:03.543936+00:00",
+      "checked_utc": "2026-12-22T19:28:27.952399+00:00",
       "cik": 1061983,
       "company": "CYTOKINETICS INC",
       "exchange_listed": true,
@@ -1772,7 +1772,7 @@
           "event_impact": "UNASSESSED"
         }
       ],
-      "checked_utc": "2026-12-18T22:54:03.543936+00:00",
+      "checked_utc": "2026-12-22T19:28:27.952399+00:00",
       "cik": 1973239,
       "company": "ARM HOLDINGS PLC /UK",
       "exchange_listed": true,
@@ -1865,7 +1865,7 @@
           "event_impact": "UNASSESSED"
         }
       ],
-      "checked_utc": "2026-12-18T22:54:03.543936+00:00",
+      "checked_utc": "2026-12-22T19:28:27.952399+00:00",
       "cik": 1385849,
       "company": "ENERGY FUELS INC",
       "exchange_listed": true,
@@ -1877,6 +1877,16 @@
       "ticker": "IONQ",
       "status": "FILINGS_INDEXED",
       "filings": [
+        {
+          "date": "2026-12-22",
+          "form": "8-K",
+          "accession": "0001193125-26-506080",
+          "url": "https://www.sec.gov/Archives/edgar/data/1824920/000119312526506080/ionq-20261222.htm",
+          "triage": "주요 이벤트 원문 검토",
+          "verified_event": false,
+          "dilution_active": "UNKNOWN",
+          "event_impact": "UNASSESSED"
+        },
         {
           "date": "2026-11-13",
           "form": "8-K",
@@ -1946,19 +1956,9 @@
           "verified_event": false,
           "dilution_active": "UNKNOWN",
           "event_impact": "UNASSESSED"
-        },
-        {
-          "date": "2026-09-08",
-          "form": "8-K",
-          "accession": "0001193125-26-384388",
-          "url": "https://www.sec.gov/Archives/edgar/data/1824920/000119312526384388/ionq-20260908.htm",
-          "triage": "주요 이벤트 원문 검토",
-          "verified_event": false,
-          "dilution_active": "UNKNOWN",
-          "event_impact": "UNASSESSED"
         }
       ],
-      "checked_utc": "2026-12-18T22:54:03.543936+00:00",
+      "checked_utc": "2026-12-22T19:28:27.952399+00:00",
       "cik": 1824920,
       "company": "IonQ, Inc.",
       "exchange_listed": true,
@@ -2051,7 +2051,7 @@
           "event_impact": "UNASSESSED"
         }
       ],
-      "checked_utc": "2026-12-18T22:54:03.543936+00:00",
+      "checked_utc": "2026-12-22T19:28:27.952399+00:00",
       "cik": 1822966,
       "company": "NUSCALE POWER Corp",
       "exchange_listed": true,
@@ -2144,7 +2144,7 @@
           "event_impact": "UNASSESSED"
         }
       ],
-      "checked_utc": "2026-12-18T22:54:03.543936+00:00",
+      "checked_utc": "2026-12-22T19:28:27.952399+00:00",
       "cik": 1849056,
       "company": "Oklo Inc.",
       "exchange_listed": true,
@@ -2237,7 +2237,7 @@
           "event_impact": "UNASSESSED"
         }
       ],
-      "checked_utc": "2026-12-18T22:54:03.543936+00:00",
+      "checked_utc": "2026-12-22T19:28:27.952399+00:00",
       "cik": 1758009,
       "company": "Quantum Computing Inc.",
       "exchange_listed": true,
@@ -2330,7 +2330,7 @@
           "event_impact": "UNASSESSED"
         }
       ],
-      "checked_utc": "2026-12-18T22:54:03.543936+00:00",
+      "checked_utc": "2026-12-22T19:28:27.952399+00:00",
       "cik": 1907982,
       "company": "D-Wave Quantum Inc.",
       "exchange_listed": true,
@@ -2423,7 +2423,7 @@
           "event_impact": "UNASSESSED"
         }
       ],
-      "checked_utc": "2026-12-18T22:54:03.543936+00:00",
+      "checked_utc": "2026-12-22T19:28:27.952399+00:00",
       "cik": 1838359,
       "company": "Rigetti Computing, Inc.",
       "exchange_listed": true,
@@ -2516,7 +2516,7 @@
           "event_impact": "UNASSESSED"
         }
       ],
-      "checked_utc": "2026-12-18T22:54:03.543936+00:00",
+      "checked_utc": "2026-12-22T19:28:27.952399+00:00",
       "cik": 1558569,
       "company": "iSpecimen Inc.",
       "exchange_listed": true,
@@ -2528,6 +2528,16 @@
       "ticker": "CHGA",
       "status": "FILINGS_INDEXED",
       "filings": [
+        {
+          "date": "2026-12-22",
+          "form": "8-K",
+          "accession": "0001213900-26-131670",
+          "url": "https://www.sec.gov/Archives/edgar/data/1630212/000121390026131670/ea0316228-8k_change.htm",
+          "triage": "주요 이벤트 원문 검토",
+          "verified_event": false,
+          "dilution_active": "UNKNOWN",
+          "event_impact": "UNASSESSED"
+        },
         {
           "date": "2026-12-16",
           "form": "EFFECT",
@@ -2597,19 +2607,9 @@
           "verified_event": false,
           "dilution_active": "UNKNOWN",
           "event_impact": "UNASSESSED"
-        },
-        {
-          "date": "2026-10-30",
-          "form": "8-K",
-          "accession": "0001213900-26-114381",
-          "url": "https://www.sec.gov/Archives/edgar/data/1630212/000121390026114381/ea0309957-8k_change.htm",
-          "triage": "주요 이벤트 원문 검토",
-          "verified_event": false,
-          "dilution_active": "UNKNOWN",
-          "event_impact": "UNASSESSED"
         }
       ],
-      "checked_utc": "2026-12-18T22:54:03.543936+00:00",
+      "checked_utc": "2026-12-22T19:28:27.952399+00:00",
       "cik": 1630212,
       "company": "Change Agents Corporation.",
       "exchange_listed": true,
@@ -2702,7 +2702,7 @@
           "event_impact": "UNASSESSED"
         }
       ],
-      "checked_utc": "2026-12-18T22:54:03.543936+00:00",
+      "checked_utc": "2026-12-22T19:28:27.952399+00:00",
       "cik": 2110423,
       "company": "Datasea Intelligent Technology Ltd.",
       "exchange_listed": true,
@@ -2795,7 +2795,7 @@
           "event_impact": "UNASSESSED"
         }
       ],
-      "checked_utc": "2026-12-18T22:54:03.543936+00:00",
+      "checked_utc": "2026-12-22T19:28:27.952399+00:00",
       "cik": 1750593,
       "company": "Fangdd Network Group Ltd.",
       "exchange_listed": true,
@@ -2888,7 +2888,7 @@
           "event_impact": "UNASSESSED"
         }
       ],
-      "checked_utc": "2026-12-18T22:54:03.543936+00:00",
+      "checked_utc": "2026-12-22T19:28:27.952399+00:00",
       "cik": 1552670,
       "company": "Taoping Inc.",
       "exchange_listed": true,
@@ -2981,7 +2981,7 @@
           "event_impact": "UNASSESSED"
         }
       ],
-      "checked_utc": "2026-12-18T22:54:03.543936+00:00",
+      "checked_utc": "2026-12-22T19:28:27.952399+00:00",
       "cik": 1811216,
       "company": "Baosheng Media Group Holdings Ltd",
       "exchange_listed": true,
@@ -3074,7 +3074,7 @@
           "event_impact": "UNASSESSED"
         }
       ],
-      "checked_utc": "2026-12-18T22:54:03.543936+00:00",
+      "checked_utc": "2026-12-22T19:28:27.952399+00:00",
       "cik": 721693,
       "company": "Smart Powerr Corp.",
       "exchange_listed": true,
@@ -3167,7 +3167,7 @@
           "event_impact": "UNASSESSED"
         }
       ],
-      "checked_utc": "2026-12-18T22:54:03.543936+00:00",
+      "checked_utc": "2026-12-22T19:28:27.952399+00:00",
       "cik": 793628,
       "company": "CHINA NATURAL RESOURCES INC",
       "exchange_listed": true,
@@ -3260,7 +3260,7 @@
           "event_impact": "UNASSESSED"
         }
       ],
-      "checked_utc": "2026-12-18T22:54:03.543936+00:00",
+      "checked_utc": "2026-12-22T19:28:27.952399+00:00",
       "cik": 1117057,
       "company": "Planet Green Holdings Corp.",
       "exchange_listed": true,
@@ -3353,7 +3353,7 @@
           "event_impact": "UNASSESSED"
         }
       ],
-      "checked_utc": "2026-12-18T22:54:03.543936+00:00",
+      "checked_utc": "2026-12-22T19:28:27.952399+00:00",
       "cik": 1806904,
       "company": "EZGO Technologies Ltd.",
       "exchange_listed": true,
@@ -3446,7 +3446,7 @@
           "event_impact": "UNASSESSED"
         }
       ],
-      "checked_utc": "2026-12-18T22:54:03.543936+00:00",
+      "checked_utc": "2026-12-22T19:28:27.952399+00:00",
       "cik": 1687277,
       "company": "ReTo Eco-Solutions, Inc.",
       "exchange_listed": true,
@@ -3539,7 +3539,7 @@
           "event_impact": "UNASSESSED"
         }
       ],
-      "checked_utc": "2026-12-18T22:54:03.543936+00:00",
+      "checked_utc": "2026-12-22T19:28:27.952399+00:00",
       "cik": 1499494,
       "company": "Eason Technology Ltd",
       "exchange_listed": true,
