@@ -1,0 +1,389 @@
+{
+  "schema": 1,
+  "origin": "github_event_rule_worker",
+  "run_id": "51583173061",
+  "source_sha": "f79791dd12799c946739b932427a35b77cf40a72",
+  "started_at": "2026-12-24T12:17:02.148330Z",
+  "completed_at": "2026-12-24T12:17:02.649398Z",
+  "as_of": "2026-12-24T12:17:02.148316Z",
+  "workers": {
+    "ray": {
+      "role": "ray",
+      "pid": 2329,
+      "run_id": "51583173061",
+      "source_sha": "f79791dd12799c946739b932427a35b77cf40a72",
+      "started_at": "2026-12-24T12:17:02.275246Z",
+      "sources": {
+        "signals": "2026-12-24T12:13:50.192697+00:00",
+        "watch": null,
+        "follow": "2026-12-24T09:06:33.721412+00:00",
+        "collection": "2026-12-24T12:13:46.145533+00:00"
+      },
+      "missing_inputs": [],
+      "summary": "미등록 원시신호 0건 / 미등록 재감시 큐 286종",
+      "metrics": {
+        "unregistered_raw": 0,
+        "active_unregistered_queue": 286,
+        "http_404": 19,
+        "raw_fresh": true
+      },
+      "examples": [],
+      "limits": "전시장·티커 변경·SEC 적격성 미검증, 자동등록 없음",
+      "execution_state": "completed",
+      "analysis_state": "partial",
+      "completed_at": "2026-12-24T12:17:02.291377Z"
+    },
+    "chess": {
+      "role": "chess",
+      "pid": 2326,
+      "run_id": "51583173061",
+      "source_sha": "f79791dd12799c946739b932427a35b77cf40a72",
+      "started_at": "2026-12-24T12:17:02.340839Z",
+      "sources": {
+        "official": "2026-12-24T11:25:46.260Z"
+      },
+      "missing_inputs": [],
+      "summary": "최근 48시간 공급·희석 관련 기존 기록 11건",
+      "metrics": {
+        "risk_records": 11,
+        "prior_verified_sec": 3
+      },
+      "examples": [
+        {
+          "ticker": "OMSW",
+          "detected_utc": "2026-12-23T15:32:18Z",
+          "prior_sec_record": false
+        },
+        {
+          "ticker": "HCAI",
+          "detected_utc": "2026-12-23T15:32:18Z",
+          "prior_sec_record": false
+        },
+        {
+          "ticker": "GPUS",
+          "detected_utc": "2026-12-24T02:44:02.296371+00:00",
+          "prior_sec_record": false
+        },
+        {
+          "ticker": "EZGO",
+          "detected_utc": "2026-12-24T08:32:18Z",
+          "prior_sec_record": true
+        },
+        {
+          "ticker": "WHLR",
+          "detected_utc": "2026-12-24T11:25:46.260Z",
+          "prior_sec_record": true
+        }
+      ],
+      "limits": "기존 공시 기록 분류만 수행; SEC 최신 원문·실제 매도 가능 공급량 독립 검증 필요",
+      "execution_state": "completed",
+      "analysis_state": "partial",
+      "completed_at": "2026-12-24T12:17:02.360837Z"
+    },
+    "luna": {
+      "role": "luna",
+      "pid": 2327,
+      "run_id": "51583173061",
+      "source_sha": "f79791dd12799c946739b932427a35b77cf40a72",
+      "started_at": "2026-12-24T12:17:02.370352Z",
+      "sources": {
+        "signals": "2026-12-24T12:13:50.192697+00:00",
+        "collection": "2026-12-24T12:13:46.145533+00:00"
+      },
+      "missing_inputs": [],
+      "summary": "10분 원시신호 26건 / 4배 이상 양봉 6건 / 확정 매수타이밍 없음",
+      "metrics": {
+        "raw_events": 26,
+        "positive_4x": 6,
+        "confirmed": 0,
+        "raw_fresh": true
+      },
+      "examples": [
+        {
+          "ticker": "CAST",
+          "radar": "nasdaq7",
+          "ratio": 17.365,
+          "minute_change_pct": 0.014,
+          "detected_utc": "2026-12-24T12:06:37.636246+00:00",
+          "evidence": "PROVISIONAL_RAW_ONLY"
+        },
+        {
+          "ticker": "OKLO",
+          "radar": "nasdaq7",
+          "ratio": 8.786,
+          "minute_change_pct": 0.073,
+          "detected_utc": "2026-12-24T12:05:43.971368+00:00",
+          "evidence": "PROVISIONAL_RAW_ONLY"
+        },
+        {
+          "ticker": "GMEX",
+          "radar": "nasdaq7",
+          "ratio": 6.654,
+          "minute_change_pct": 4.404,
+          "detected_utc": "2026-12-24T12:06:37.899092+00:00",
+          "evidence": "PROVISIONAL_RAW_ONLY"
+        },
+        {
+          "ticker": "QBTS",
+          "radar": "nasdaq7",
+          "ratio": 6.046,
+          "minute_change_pct": 0.055,
+          "detected_utc": "2026-12-24T12:05:44.521081+00:00",
+          "evidence": "PROVISIONAL_RAW_ONLY"
+        },
+        {
+          "ticker": "LICN",
+          "radar": "nasdaq7",
+          "ratio": 6.037,
+          "minute_change_pct": 0.781,
+          "detected_utc": "2026-12-24T12:06:18.786416+00:00",
+          "evidence": "PROVISIONAL_RAW_ONLY"
+        }
+      ],
+      "limits": "원시신호 분류만; 5~15분 연속봉·저점·최신 독립가격·별도 위험 필수",
+      "execution_state": "completed",
+      "analysis_state": "partial",
+      "completed_at": "2026-12-24T12:17:02.392079Z"
+    },
+    "noah": {
+      "role": "noah",
+      "pid": 2331,
+      "run_id": "51583173061",
+      "source_sha": "f79791dd12799c946739b932427a35b77cf40a72",
+      "started_at": "2026-12-24T12:17:02.358584Z",
+      "sources": {
+        "official": "2026-12-24T11:25:46.260Z",
+        "follow": "2026-12-24T09:06:33.721412+00:00"
+      },
+      "missing_inputs": [],
+      "summary": "최근 48시간 기존 기업 이벤트 2건 / 재감시 큐 344종",
+      "metrics": {
+        "event_records": 2,
+        "prior_verified_sec": 2,
+        "active_queue": 344
+      },
+      "examples": [
+        {
+          "ticker": "DUO",
+          "detected_utc": "2026-12-23T14:32:19Z",
+          "prior_sec_record": true
+        },
+        {
+          "ticker": "WHLR",
+          "detected_utc": "2026-12-24T11:25:46.260Z",
+          "prior_sec_record": true
+        }
+      ],
+      "limits": "공시 신규 발생 시각과 D+7/D+30 일정 독립 확인 필요; 기록 분석만",
+      "execution_state": "completed",
+      "analysis_state": "partial",
+      "completed_at": "2026-12-24T12:17:02.393322Z"
+    },
+    "jade": {
+      "role": "jade",
+      "pid": 2328,
+      "run_id": "51583173061",
+      "source_sha": "f79791dd12799c946739b932427a35b77cf40a72",
+      "started_at": "2026-12-24T12:17:02.368752Z",
+      "sources": {
+        "signals": "2026-12-24T12:13:50.192697+00:00",
+        "watch": null,
+        "collection": "2026-12-24T12:13:46.145533+00:00"
+      },
+      "missing_inputs": [],
+      "summary": "중국계 원시 신호 3건 / 수집 14/75종",
+      "metrics": {
+        "raw_events": 3,
+        "coverage_received": 14,
+        "coverage_target": 75,
+        "raw_fresh": true
+      },
+      "examples": [
+        {
+          "ticker": "RETO",
+          "radar": "china1",
+          "ratio": 2.769,
+          "minute_change_pct": 0.714,
+          "detected_utc": "2026-12-24T12:13:01.524796+00:00",
+          "evidence": "PROVISIONAL_RAW_ONLY"
+        },
+        {
+          "ticker": "RETO",
+          "radar": "china1",
+          "ratio": 2.358,
+          "minute_change_pct": -2.546,
+          "detected_utc": "2026-12-24T12:10:00.518976+00:00",
+          "evidence": "PROVISIONAL_RAW_ONLY"
+        },
+        {
+          "ticker": "TAOP",
+          "radar": "china1",
+          "ratio": 2.074,
+          "minute_change_pct": -6.902,
+          "detected_utc": "2026-12-24T12:07:30.195811+00:00",
+          "evidence": "PROVISIONAL_RAW_ONLY"
+        }
+      ],
+      "limits": "중국계 분리; 전체 시세·공시 검증 미완, 겹치는 NASDAQ 신호 합산 금지",
+      "execution_state": "completed",
+      "analysis_state": "partial",
+      "completed_at": "2026-12-24T12:17:02.390255Z"
+    },
+    "zero": {
+      "role": "zero",
+      "pid": 2325,
+      "run_id": "51583173061",
+      "source_sha": "f79791dd12799c946739b932427a35b77cf40a72",
+      "started_at": "2026-12-24T12:17:02.359859Z",
+      "sources": {
+        "signals": "2026-12-24T12:13:50.192697+00:00",
+        "collection": "2026-12-24T12:13:46.145533+00:00",
+        "official": "2026-12-24T11:25:46.260Z"
+      },
+      "missing_inputs": [],
+      "summary": "10분 원시 하락 신호 12건 / 수집률 23.4%",
+      "metrics": {
+        "down_events": 12,
+        "coverage": {
+          "received": 129,
+          "target": 552,
+          "pct": 23.4,
+          "missing": 423,
+          "http_404": 19,
+          "stale_or_closed": 404
+        },
+        "raw_fresh": true
+      },
+      "examples": [
+        {
+          "ticker": "ACHR",
+          "radar": "nasdaq7",
+          "ratio": 123.011,
+          "minute_change_pct": -0.68,
+          "detected_utc": "2026-12-24T12:06:44.237376+00:00",
+          "evidence": "PROVISIONAL_RAW_ONLY"
+        },
+        {
+          "ticker": "SRTM",
+          "radar": "nasdaq7",
+          "ratio": 10.771,
+          "minute_change_pct": -1.408,
+          "detected_utc": "2026-12-24T12:05:30.543936+00:00",
+          "evidence": "PROVISIONAL_RAW_ONLY"
+        },
+        {
+          "ticker": "GP",
+          "radar": "nasdaq7",
+          "ratio": 8.221,
+          "minute_change_pct": -0.951,
+          "detected_utc": "2026-12-24T12:06:07.547078+00:00",
+          "evidence": "PROVISIONAL_RAW_ONLY"
+        },
+        {
+          "ticker": "UUUU",
+          "radar": "nasdaq7",
+          "ratio": 5.42,
+          "minute_change_pct": -0.628,
+          "detected_utc": "2026-12-24T12:08:39.614694+00:00",
+          "evidence": "PROVISIONAL_RAW_ONLY"
+        },
+        {
+          "ticker": "ONCY",
+          "radar": "nasdaq7",
+          "ratio": 4.551,
+          "minute_change_pct": -7.082,
+          "detected_utc": "2026-12-24T12:13:21.570958+00:00",
+          "evidence": "PROVISIONAL_RAW_ONLY"
+        }
+      ],
+      "limits": "연속봉·공급·손익비·최악 손실률 검증 전 매매 판단 없음",
+      "execution_state": "completed",
+      "analysis_state": "partial",
+      "completed_at": "2026-12-24T12:17:02.393311Z"
+    },
+    "lucky": {
+      "role": "lucky",
+      "pid": 2332,
+      "run_id": "51583173061",
+      "source_sha": "f79791dd12799c946739b932427a35b77cf40a72",
+      "started_at": "2026-12-24T12:17:02.389673Z",
+      "sources": {
+        "signals": "2026-12-24T12:13:50.192697+00:00",
+        "watch": null,
+        "collection": "2026-12-24T12:13:46.145533+00:00",
+        "follow": "2026-12-24T09:06:33.721412+00:00",
+        "official": "2026-12-24T11:25:46.260Z"
+      },
+      "missing_inputs": [],
+      "summary": "원본 수집 129/552종 / 원시 최신성 확인",
+      "metrics": {
+        "coverage": {
+          "received": 129,
+          "target": 552,
+          "pct": 23.4,
+          "missing": 423,
+          "http_404": 19,
+          "stale_or_closed": 404
+        },
+        "raw_fresh": true,
+        "input_count": 5,
+        "raw_events": 26
+      },
+      "examples": [],
+      "limits": "실행기 원본 점검; GPT 독립 분석 및 종합 브리핑은 기존 자동화 유지",
+      "execution_state": "completed",
+      "analysis_state": "partial",
+      "completed_at": "2026-12-24T12:17:02.414702Z"
+    },
+    "theo": {
+      "role": "theo",
+      "pid": 2330,
+      "run_id": "51583173061",
+      "source_sha": "f79791dd12799c946739b932427a35b77cf40a72",
+      "started_at": "2026-12-24T12:17:02.383060Z",
+      "sources": {
+        "official": "2026-12-24T11:25:46.260Z"
+      },
+      "missing_inputs": [],
+      "summary": "30일 기존 병합 관련 기록 24건 / 신규 검증 백테스트 0건",
+      "metrics": {
+        "reverse_split_related_records": 24,
+        "prior_verified_sec": 19,
+        "completed_backtests": 0
+      },
+      "examples": [
+        {
+          "ticker": "PWCM",
+          "detected_utc": "2026-12-20T02:05:10Z",
+          "prior_sec_record": true
+        },
+        {
+          "ticker": "IZM",
+          "detected_utc": "2026-12-21T05:32:20Z",
+          "prior_sec_record": true
+        },
+        {
+          "ticker": "XXII",
+          "detected_utc": "2026-12-22T06:05:08Z",
+          "prior_sec_record": true
+        },
+        {
+          "ticker": "DUO",
+          "detected_utc": "2026-12-23T14:32:19Z",
+          "prior_sec_record": true
+        },
+        {
+          "ticker": "WHLR",
+          "detected_utc": "2026-12-24T11:25:46.260Z",
+          "prior_sec_record": true
+        }
+      ],
+      "limits": "D0·병합 조정 OHLCV·성공/실패 표본 미확인; 연구 후보 기록만 선별",
+      "execution_state": "completed",
+      "analysis_state": "partial",
+      "completed_at": "2026-12-24T12:17:02.410877Z"
+    }
+  },
+  "verified_trade_signals": 0,
+  "mode": "read-only preliminary rules; independent processes; not AI or continuous live monitoring"
+}
