@@ -1,0 +1,45 @@
+name: Office event rule workers
+on:
+  push:
+    branches:
+      - main
+      - office-worker-pilot-20261224
+    paths:
+      - early_boost/mobile_signals.json
+      - gpt_monitor_events.json
+      - discovery_followup.json
+      - office_worker/worker.py
+      - .github/workflows/office-event-workers.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: office-event-workers-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  independent-screeners:
+    if: github.ref == 'refs/heads/main' || github.ref == 'refs/heads/office-worker-pilot-20261224'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 1
+      - name: Execute independent read-only workers
+        run: python3 office_worker/worker.py --output "$RUNNER_TEMP/office-status.json"
+      - name: Publish only public-input status to an isolated branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          case "$GITHUB_REF" in
+            refs/heads/main) branch=office-event-status-v1 ;;
+            refs/heads/office-worker-pilot-20261224) branch=office-event-pilot-status-v1 ;;
+            *) exit 1 ;;
+          esac
+          expected="$(git ls-remote --heads origin "refs/heads/$branch" | awk '{print $1}')"
+          git switch --orphan office-status-output
+          cp "$RUNNER_TEMP/office-status.json" status.json
+          git add status.json
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "Office worker status: $GITHUB_RUN_ID"
+          git push --force-with-lease="refs/heads/$branch:$expected" origin "HEAD:refs/heads/$branch"
