@@ -1,17 +1,6 @@
 {
-  "updated_utc": "2026-12-24T08:32:18Z",
+  "updated_utc": "2026-12-24T11:25:46.260Z",
   "events": [
-    {
-      "id": "중국계1.0뉴스사전공시일정감시-XPEV-GUANGZHOU_L4_ROBOTAXI_DEMO_APPROVAL-20261026",
-      "task": "중국계 1.0 뉴스·사전공시 일정 감시",
-      "radar": "china1",
-      "ticker": "XPEV",
-      "category": "1차_사업허가_광저우L4로보택시시범운영_20261026_회사공식발표_SEC미대조_PROVISIONAL_지연발굴",
-      "detected_utc": "2026-11-01T03:03:00.230Z",
-      "summary": "[2026-11-01 KST 기존 공식 발표 지연 발굴; 원발표 2026-10-26, 조기포착 성공 아님] XPENG(XPEV)는 광저우시 지능형커넥티드차량 L4 로보택시 시범운영 자격 취득을 공식 발표. XPENG YOYO는 광저우 시 전역의 허가된 구간에서 시범운영 자격을 갖췄으나 초기 이용은 초대코드 방식으로 점진 확대하며 모든 도로·모든 이용자 대상 즉시 상용화나 무인 유료 운행, 대규모 매출 발생을 뜻하지 않음. 기술검증에서 운영/사업모델 검증으로의 진전이라는 1차 뉴스·사업허가 이벤트 신호만 독립 포착. 회사 발표는 10/26이며 이번 발견은 11/1 지연 확인; 기존 중국계 1.0 가격·거래량 순위 재정렬 없음. 최신 가격, 5~15분 연속 분봉, 거래량 2/3/5/10/30/50배 가속, 저점 방어, 급등 전/급등 진행/급락 후 반등/재점화 가격단계 미확인. [2차 SEC/공급 별도] 10/26 해당 사업허가 SEC 6-K 원문 직접 확인 못함. 최신 float/O/S, ATM/ELOC/Resale/PIPE/워런트/전환/락업·상장 위험, A 제한형/B 대기형/C 실제 즉시 매도 가능/D 잠재 공급 및 각 물량 미확인, 종합 공급 판정 보류. 잠재 희석과 실제 즉시 공급 혼동 금지. 2차 위험을 1차 배제·감점·순위하락에 사용하지 않음. 공식 회사 보도자료 확인, SEC 직접 대조 미완료로 PROVISIONAL. 매수 신호 아님.",
-      "source_url": "https://www.xpeng.com/pressroom/news/01a1780feba5a12024aa8a02829e04fd",
-      "verification": "PROVISIONAL"
-    },
     {
       "id": "NASDAQ7조기포착사전공시-AMAN-CORXEL_DEFINITIVE_MERGER_PIPE300M-20261026T101305Z",
       "task": "NASDAQ 7.0 조기포착·사전공시 일정",
@@ -5509,6 +5498,18 @@
       "summary": "12/23 SEC 424B5 접수, 12/22 가격확정의 지연 검증. $2 공모, $4.89 기준 할인 59.1%, 최대 $3M, 150만 주 또는 선납워런트 및 무현금 행사 최대 1350만 주. Univest 판매대리인 best efforts, 수수료 7% 또는 3%, 인수매입 없음. 12/23 종결 예정이나 완료 미확인. D 잠재 공급 최대 1350만 주, C 실제 즉시 매도량 미확인, A/B 및 최신 float/O/S 미확인. 분봉 미확인, 1차 순위 변경 없음.",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1806904/000121390026132267/ea0316411-424b5_ezgo.htm",
       "verification": "VERIFIED"
+    },
+    {
+      "id": "NASDAQ 7.0 조기포착·사전공시 일정|WHLR|REVERSE_SPLIT_1_5|2026-12-23",
+      "task": "NASDAQ 7.0 조기포착·사전공시 일정",
+      "radar": "NASDAQ 7.0",
+      "ticker": "WHLR",
+      "category": "REVERSE_SPLIT_1_5",
+      "detected_utc": "2026-12-24T11:25:46.260Z",
+      "summary": "12/23 SEC 8-K: 12/30 17:00 ET 1:5 역분할 효력, 12/31 조정 거래 예정, 발행주식수 3,017,834→약 603,566. 기존 watchlist favorite; 12/24 20:18 KST 거래가속 2.618배 -0.185%, $0.2691. 공급위험 2차 별도, float/즉시 매도수량 미확인, 신규 자동등록 대상 아님. 정확 접수시각 미확인으로 공시 날짜 키 사용.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000509/whlr-20261223.htm",
+      "verification": "VERIFIED",
+      "auto_add": false
     }
   ]
 }
