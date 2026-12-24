@@ -196,7 +196,7 @@ def main():
     run=os.environ.get("GITHUB_RUN_ID","local-test")
     sha=os.environ.get("GITHUB_SHA","local-fixture")
     started=iso()
-    with concurrent.futures.ProcessPoolExecutor(max_workers=8) as pool:
+    with concurrent.futures.ProcessPoolExecutor(max_workers=8, max_tasks_per_child=1) as pool:
         tasks={pool.submit(work,role,args.root,now,run,sha):role for role in ROLES}
         workers={tasks[f]:f.result() for f in concurrent.futures.as_completed(tasks)}
     result={"schema":1,"origin":"github_event_rule_worker","run_id":run,"source_sha":sha,
