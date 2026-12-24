@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-24T11:25:46.260Z",
+  "updated_utc": "2026-12-24T16:52:56.903Z",
   "events": [
     {
       "id": "NASDAQ7조기포착사전공시-AMAN-CORXEL_DEFINITIVE_MERGER_PIPE300M-20261026T101305Z",
@@ -5510,6 +5510,17 @@
       "source_url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000509/whlr-20261223.htm",
       "verification": "VERIFIED",
       "auto_add": false
+    },
+    {
+      "id": "nasdaq7:HUBC:2026-12-24T16:46:00+00:00:10",
+      "task": "매수타이밍 강화포착",
+      "radar": "nasdaq7",
+      "ticker": "HUBC",
+      "category": "매수타이밍 예비 후보—추가 확인 필요",
+      "detected_utc": "2026-12-24T16:45:17.627412+00:00",
+      "summary": "매수타이밍 예비 후보—추가 확인 필요. 12/25 01:46 KST V4 LV10 10.358배 +1.592%, $0.0957(약 128원), 51,184주/직전 14봉 평균. 12/24 20:54 LV2 2.961배 -0.208% → 22:02 LV3 3.793배 +0.107% → 23:31 LV3 3.656배 -2.062% → 새 양봉 LV10. 토스 01:51:32 $0.0970(129원), 일저가 $0.0900 대비 +7.78%, 포착 대비 +1.36%, 01:52 조회; 환율 표시 1334.2원/USD(실제 기준시각 미표기). 12/15 $0.137→12/23 $0.102(-25.55%), 12/22 1.45억주 후 눌림. 5~15분 연속 OHLCV/거래량 지속 미확인(01:48~51 실제 체결 공백); $0.0900 이탈 또는 $0.0990 초과 시 초기 기준 무효. SEC 9/28 MVLS $35M 미달 https://www.sec.gov/Archives/edgar/data/1905660/000121390026103684/ea0306787-6k_hubcyber.htm ; 11/13 1:20 병합 https://www.sec.gov/Archives/edgar/data/1905660/000121390026118260/ea031200901ex99-1.htm ; 토스 상폐위험 표시, 최신 ATM/워런트/실제 재판매량·상장유지 회복 미확인, 즉시 매수 가능 판정 보류. 토스 https://www.tossinvest.com/stocks/NAS0230301002/order ; 1시간 점검/수집 부분 실패, 권유 아님.",
+      "source_url": "https://somiyu0720.github.io/nasdaq7-radar/early_boost/mobile_signals.json",
+      "verification": "PROVISIONAL"
     }
   ]
 }
