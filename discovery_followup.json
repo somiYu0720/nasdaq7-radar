@@ -5347,9 +5347,9 @@
       "signal_until": "2027-01-06",
       "signal_evidence": {
         "source": "Yahoo daily completed sessions",
-        "volume": 606303,
+        "volume": 613500,
         "prior_5_session_mean": 6420.0,
-        "rvol": 94.44,
+        "rvol": 95.56,
         "verification": "PROVISIONAL"
       }
     },
@@ -7872,57 +7872,172 @@
         "rvol": 14.41,
         "verification": "PROVISIONAL"
       }
+    },
+    "OSPRW": {
+      "ticker": "OSPRW",
+      "event_day": null,
+      "signal_day": "2026-12-21",
+      "event_until": null,
+      "signal_until": "2026-12-31",
+      "signal_evidence": {
+        "source": "Yahoo daily completed sessions",
+        "volume": 5300,
+        "prior_5_session_mean": 680.0,
+        "rvol": 7.79,
+        "verification": "PROVISIONAL"
+      }
+    },
+    "FVAV": {
+      "ticker": "FVAV",
+      "event_day": null,
+      "signal_day": "2026-12-21",
+      "event_until": null,
+      "signal_until": "2026-12-31",
+      "signal_evidence": {
+        "source": "Yahoo daily completed sessions",
+        "volume": 17900,
+        "prior_5_session_mean": 300.0,
+        "rvol": 59.67,
+        "verification": "PROVISIONAL"
+      }
+    },
+    "WHLRD": {
+      "ticker": "WHLRD",
+      "event_day": null,
+      "signal_day": "2026-12-22",
+      "event_until": null,
+      "signal_until": "2027-01-04",
+      "signal_evidence": {
+        "source": "Yahoo daily completed sessions",
+        "volume": 600,
+        "prior_5_session_mean": 160.0,
+        "rvol": 3.75,
+        "verification": "PROVISIONAL"
+      }
+    },
+    "CSAI": {
+      "ticker": "CSAI",
+      "event_day": null,
+      "signal_day": "2026-12-16",
+      "event_until": null,
+      "signal_until": "2026-12-28",
+      "signal_evidence": {
+        "source": "Yahoo daily completed sessions",
+        "volume": 131886100,
+        "prior_5_session_mean": 1447420.0,
+        "rvol": 91.12,
+        "verification": "PROVISIONAL"
+      }
+    },
+    "NBTX": {
+      "ticker": "NBTX",
+      "event_day": null,
+      "signal_day": "2026-12-18",
+      "event_until": null,
+      "signal_until": "2026-12-30",
+      "signal_evidence": {
+        "source": "Yahoo daily completed sessions",
+        "volume": 549500,
+        "prior_5_session_mean": 49920.0,
+        "rvol": 11.01,
+        "verification": "PROVISIONAL"
+      }
+    },
+    "LCCC": {
+      "ticker": "LCCC",
+      "event_day": null,
+      "signal_day": "2026-12-21",
+      "event_until": null,
+      "signal_until": "2026-12-31",
+      "signal_evidence": {
+        "source": "Yahoo daily completed sessions",
+        "volume": 3200,
+        "prior_5_session_mean": 260.0,
+        "rvol": 12.31,
+        "verification": "PROVISIONAL"
+      }
+    },
+    "PONOU": {
+      "ticker": "PONOU",
+      "event_day": null,
+      "signal_day": "2026-12-18",
+      "event_until": null,
+      "signal_until": "2026-12-30",
+      "signal_evidence": {
+        "source": "Yahoo daily completed sessions",
+        "volume": 700,
+        "prior_5_session_mean": 140.0,
+        "rvol": 5.0,
+        "verification": "PROVISIONAL"
+      }
+    },
+    "FIGX": {
+      "ticker": "FIGX",
+      "event_day": null,
+      "signal_day": "2026-12-21",
+      "event_until": null,
+      "signal_until": "2026-12-31",
+      "signal_evidence": {
+        "source": "Yahoo daily completed sessions",
+        "volume": 75100,
+        "prior_5_session_mean": 8980.0,
+        "rvol": 8.36,
+        "verification": "PROVISIONAL"
+      }
     }
   },
   "sec_cache": {},
   "minute_candidates": [
-    "BENF",
-    "NORD",
-    "ICON",
-    "ASMB",
-    "RDIB",
-    "MYX",
-    "RCMT",
-    "CODX",
-    "NANO",
-    "FORTY",
-    "SGRX",
-    "MBIO",
-    "OLOX",
-    "MGNI",
-    "CBFV",
-    "CHCI",
-    "MIAC",
-    "LGVN",
-    "MBINN",
-    "STRR",
-    "INEO",
-    "DGNX",
-    "IMCC",
-    "PODC",
-    "VCEL",
-    "BRFH",
-    "GGR",
-    "BCYC",
-    "OCLT",
-    "ROMA"
+    "TMCR",
+    "VIOT",
+    "WETO",
+    "ELDN",
+    "CUVL",
+    "NUAI",
+    "RKLB",
+    "FUSB",
+    "SSAC",
+    "ZKPU",
+    "SAEN",
+    "ABTS",
+    "MTAK",
+    "HQWWW",
+    "RCT",
+    "MCBS",
+    "AGMH",
+    "USLM",
+    "CLST",
+    "WLII",
+    "TVAI",
+    "BLNE",
+    "NBRG",
+    "CPHC",
+    "HLT",
+    "WENN",
+    "GOODN",
+    "CIGL",
+    "ACET",
+    "ANTA"
   ],
   "coverage": {
     "universe_size": 4204,
     "daily_attempted": 180,
-    "daily_success": 169,
+    "daily_success": 166,
     "daily_failed": {
-      "FXACW": "latest completed daily bar missing",
-      "CAPNR": "latest completed daily bar missing",
-      "CSHRW": "latest completed daily bar missing",
-      "DRDBW": "latest completed daily bar missing",
-      "LKSPR": "latest completed daily bar missing",
-      "MCAHR": "latest completed daily bar missing",
-      "ANGHW": "latest completed daily bar missing",
-      "SZZLR": "latest completed daily bar missing",
-      "ESLAW": "latest completed daily bar missing",
-      "BDCIW": "latest completed daily bar missing",
-      "CRACR": "latest completed daily bar missing"
+      "EURKR": "latest completed daily bar missing",
+      "VNMEW": "latest completed daily bar missing",
+      "NXATW": "latest completed daily bar missing",
+      "AEAQW": "latest completed daily bar missing",
+      "RDACR": "latest completed daily bar missing",
+      "GPACW": "latest completed daily bar missing",
+      "POLEW": "latest completed daily bar missing",
+      "SHOTR": "latest completed daily bar missing",
+      "SUMAR": "latest completed daily bar missing",
+      "OABIW": "latest completed daily bar missing",
+      "FERAR": "latest completed daily bar missing",
+      "CNCKW": "latest completed daily bar missing",
+      "ATLQW": "latest completed daily bar missing",
+      "COOTW": "latest completed daily bar missing"
     },
     "sec_index_days_ok": [],
     "sec_errors": {
@@ -7939,13 +8054,14 @@
       "2026-12-21": "invalid SEC daily index",
       "2026-12-22": "invalid SEC daily index",
       "2026-12-23": "invalid SEC daily index",
-      "2026-12-24": "HTTP Error 403: Forbidden"
+      "2026-12-24": "HTTP Error 403: Forbidden",
+      "2026-12-28": "HTTP Error 403: Forbidden"
     },
-    "active_queue": 562,
-    "signal_queue": 562,
+    "active_queue": 570,
+    "signal_queue": 570,
     "minute_selected": 30,
     "scope": "ROTATING_DAILY_PLUS_EVENT_QUEUE_NOT_MARKET_WIDE_LIVE",
     "registration": "PROVISIONAL_REVIEW; existing verified registration gate remains required"
   },
-  "updated_utc": "2026-12-28T04:09:57.527268+00:00"
+  "updated_utc": "2026-12-28T13:33:17.460237+00:00"
 }
