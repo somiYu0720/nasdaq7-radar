@@ -1,0 +1,245 @@
+{
+  "schema": 1,
+  "origin": "github_event_rule_worker",
+  "run_id": "53155092188",
+  "source_sha": "8c2569946807f658240e71e9dc820d7094523784",
+  "started_at": "2027-01-01T14:56:56.054701Z",
+  "completed_at": "2027-01-01T14:56:56.446878Z",
+  "as_of": "2027-01-01T14:56:56.054688Z",
+  "workers": {
+    "ray": {
+      "role": "ray",
+      "pid": 2118,
+      "run_id": "53155092188",
+      "source_sha": "8c2569946807f658240e71e9dc820d7094523784",
+      "started_at": "2027-01-01T14:56:56.151289Z",
+      "sources": {
+        "signals": "2027-01-01T14:56:46.796006+00:00",
+        "watch": null,
+        "follow": "2027-01-01T14:18:54.492032+00:00",
+        "collection": "2027-01-01T14:56:44.707336+00:00"
+      },
+      "missing_inputs": [],
+      "summary": "미등록 원시신호 0건 / 미등록 재감시 큐 358종",
+      "metrics": {
+        "unregistered_raw": 0,
+        "active_unregistered_queue": 358,
+        "http_404": 23,
+        "raw_fresh": true
+      },
+      "examples": [],
+      "limits": "전시장·티커 변경·SEC 적격성 미검증, 자동등록 없음",
+      "execution_state": "completed",
+      "analysis_state": "partial",
+      "completed_at": "2027-01-01T14:56:56.161543Z"
+    },
+    "chess": {
+      "role": "chess",
+      "pid": 2119,
+      "run_id": "53155092188",
+      "source_sha": "8c2569946807f658240e71e9dc820d7094523784",
+      "started_at": "2027-01-01T14:56:56.178147Z",
+      "sources": {
+        "official": "2026-12-29T12:53:11Z"
+      },
+      "missing_inputs": [],
+      "summary": "최근 48시간 공급·희석 관련 기존 기록 0건",
+      "metrics": {
+        "risk_records": 0,
+        "prior_verified_sec": 0
+      },
+      "examples": [],
+      "limits": "기존 공시 기록 분류만 수행; SEC 최신 원문·실제 매도 가능 공급량 독립 검증 필요",
+      "execution_state": "completed",
+      "analysis_state": "partial",
+      "completed_at": "2027-01-01T14:56:56.183657Z"
+    },
+    "noah": {
+      "role": "noah",
+      "pid": 2124,
+      "run_id": "53155092188",
+      "source_sha": "8c2569946807f658240e71e9dc820d7094523784",
+      "started_at": "2027-01-01T14:56:56.241368Z",
+      "sources": {
+        "official": "2026-12-29T12:53:11Z",
+        "follow": "2027-01-01T14:18:54.492032+00:00"
+      },
+      "missing_inputs": [],
+      "summary": "최근 48시간 기존 기업 이벤트 0건 / 재감시 큐 422종",
+      "metrics": {
+        "event_records": 0,
+        "prior_verified_sec": 0,
+        "active_queue": 422
+      },
+      "examples": [],
+      "limits": "공시 신규 발생 시각과 D+7/D+30 일정 독립 확인 필요; 기록 분석만",
+      "execution_state": "completed",
+      "analysis_state": "partial",
+      "completed_at": "2027-01-01T14:56:56.249223Z"
+    },
+    "zero": {
+      "role": "zero",
+      "pid": 2125,
+      "run_id": "53155092188",
+      "source_sha": "8c2569946807f658240e71e9dc820d7094523784",
+      "started_at": "2027-01-01T14:56:56.259485Z",
+      "sources": {
+        "signals": "2027-01-01T14:56:46.796006+00:00",
+        "collection": "2027-01-01T14:56:44.707336+00:00",
+        "official": "2026-12-29T12:53:11Z"
+      },
+      "missing_inputs": [],
+      "summary": "10분 원시 하락 신호 0건 / 수집률 0.0%",
+      "metrics": {
+        "down_events": 0,
+        "coverage": {
+          "received": 0,
+          "target": 554,
+          "pct": 0.0,
+          "missing": 554,
+          "http_404": 23,
+          "stale_or_closed": 531
+        },
+        "raw_fresh": true
+      },
+      "examples": [],
+      "limits": "연속봉·공급·손익비·최악 손실률 검증 전 매매 판단 없음",
+      "execution_state": "completed",
+      "analysis_state": "partial",
+      "completed_at": "2027-01-01T14:56:56.271046Z"
+    },
+    "jade": {
+      "role": "jade",
+      "pid": 2114,
+      "run_id": "53155092188",
+      "source_sha": "8c2569946807f658240e71e9dc820d7094523784",
+      "started_at": "2027-01-01T14:56:56.266754Z",
+      "sources": {
+        "signals": "2027-01-01T14:56:46.796006+00:00",
+        "watch": null,
+        "collection": "2027-01-01T14:56:44.707336+00:00"
+      },
+      "missing_inputs": [],
+      "summary": "중국계 원시 신호 0건 / 수집 0/75종",
+      "metrics": {
+        "raw_events": 0,
+        "coverage_received": 0,
+        "coverage_target": 75,
+        "raw_fresh": true
+      },
+      "examples": [],
+      "limits": "중국계 분리; 전체 시세·공시 검증 미완, 겹치는 NASDAQ 신호 합산 금지",
+      "execution_state": "completed",
+      "analysis_state": "partial",
+      "completed_at": "2027-01-01T14:56:56.284342Z"
+    },
+    "luna": {
+      "role": "luna",
+      "pid": 2117,
+      "run_id": "53155092188",
+      "source_sha": "8c2569946807f658240e71e9dc820d7094523784",
+      "started_at": "2027-01-01T14:56:56.270694Z",
+      "sources": {
+        "signals": "2027-01-01T14:56:46.796006+00:00",
+        "collection": "2027-01-01T14:56:44.707336+00:00"
+      },
+      "missing_inputs": [],
+      "summary": "10분 원시신호 0건 / 4배 이상 양봉 0건 / 확정 매수타이밍 없음",
+      "metrics": {
+        "raw_events": 0,
+        "positive_4x": 0,
+        "confirmed": 0,
+        "raw_fresh": true
+      },
+      "examples": [],
+      "limits": "원시신호 분류만; 5~15분 연속봉·저점·최신 독립가격·별도 위험 필수",
+      "execution_state": "completed",
+      "analysis_state": "partial",
+      "completed_at": "2027-01-01T14:56:56.288560Z"
+    },
+    "theo": {
+      "role": "theo",
+      "pid": 2121,
+      "run_id": "53155092188",
+      "source_sha": "8c2569946807f658240e71e9dc820d7094523784",
+      "started_at": "2027-01-01T14:56:56.283014Z",
+      "sources": {
+        "official": "2026-12-29T12:53:11Z"
+      },
+      "missing_inputs": [],
+      "summary": "30일 기존 병합 관련 기록 23건 / 신규 검증 백테스트 0건",
+      "metrics": {
+        "reverse_split_related_records": 23,
+        "prior_verified_sec": 18,
+        "completed_backtests": 0
+      },
+      "examples": [
+        {
+          "ticker": "PWCM",
+          "detected_utc": "2026-12-20T02:05:10Z",
+          "prior_sec_record": true
+        },
+        {
+          "ticker": "IZM",
+          "detected_utc": "2026-12-21T05:32:20Z",
+          "prior_sec_record": true
+        },
+        {
+          "ticker": "XXII",
+          "detected_utc": "2026-12-22T06:05:08Z",
+          "prior_sec_record": true
+        },
+        {
+          "ticker": "DUO",
+          "detected_utc": "2026-12-23T14:32:19Z",
+          "prior_sec_record": true
+        },
+        {
+          "ticker": "WHLR",
+          "detected_utc": "2026-12-24T11:25:46.260Z",
+          "prior_sec_record": true
+        }
+      ],
+      "limits": "D0·병합 조정 OHLCV·성공/실패 표본 미확인; 연구 후보 기록만 선별",
+      "execution_state": "completed",
+      "analysis_state": "partial",
+      "completed_at": "2027-01-01T14:56:56.300909Z"
+    },
+    "lucky": {
+      "role": "lucky",
+      "pid": 2120,
+      "run_id": "53155092188",
+      "source_sha": "8c2569946807f658240e71e9dc820d7094523784",
+      "started_at": "2027-01-01T14:56:56.288139Z",
+      "sources": {
+        "signals": "2027-01-01T14:56:46.796006+00:00",
+        "watch": null,
+        "collection": "2027-01-01T14:56:44.707336+00:00",
+        "follow": "2027-01-01T14:18:54.492032+00:00",
+        "official": "2026-12-29T12:53:11Z"
+      },
+      "missing_inputs": [],
+      "summary": "원본 수집 0/554종 / 원시 최신성 확인",
+      "metrics": {
+        "coverage": {
+          "received": 0,
+          "target": 554,
+          "pct": 0.0,
+          "missing": 554,
+          "http_404": 23,
+          "stale_or_closed": 531
+        },
+        "raw_fresh": true,
+        "input_count": 5,
+        "raw_events": 0
+      },
+      "examples": [],
+      "limits": "실행기 원본 점검; GPT 독립 분석 및 종합 브리핑은 기존 자동화 유지",
+      "execution_state": "completed",
+      "analysis_state": "partial",
+      "completed_at": "2027-01-01T14:56:56.312385Z"
+    }
+  },
+  "verified_trade_signals": 0,
+  "mode": "read-only preliminary rules; independent processes; not AI or continuous live monitoring"
+}
