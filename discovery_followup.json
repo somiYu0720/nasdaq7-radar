@@ -2973,7 +2973,7 @@
       "signal_until": "2027-01-08",
       "signal_evidence": {
         "source": "Yahoo daily completed sessions",
-        "volume": 112506,
+        "volume": 112500,
         "prior_5_session_mean": 34340.0,
         "rvol": 3.28,
         "verification": "PROVISIONAL"
@@ -3001,9 +3001,9 @@
       "signal_until": "2027-01-08",
       "signal_evidence": {
         "source": "Yahoo daily completed sessions",
-        "volume": 9295,
+        "volume": 9400,
         "prior_5_session_mean": 480.0,
-        "rvol": 19.36,
+        "rvol": 19.58,
         "verification": "PROVISIONAL"
       }
     },
@@ -6592,58 +6592,365 @@
         "rvol": 3.37,
         "verification": "PROVISIONAL"
       }
+    },
+    "OCCIM": {
+      "ticker": "OCCIM",
+      "event_day": null,
+      "signal_day": "2026-12-30",
+      "event_until": null,
+      "signal_until": "2027-01-11",
+      "signal_evidence": {
+        "source": "Yahoo daily completed sessions",
+        "volume": 6000,
+        "prior_5_session_mean": 1520.0,
+        "rvol": 3.95,
+        "verification": "PROVISIONAL"
+      }
+    },
+    "ZTG": {
+      "ticker": "ZTG",
+      "event_day": null,
+      "signal_day": "2026-12-30",
+      "event_until": null,
+      "signal_until": "2027-01-11",
+      "signal_evidence": {
+        "source": "Yahoo daily completed sessions",
+        "volume": 263225,
+        "prior_5_session_mean": 5688.4,
+        "rvol": 46.27,
+        "verification": "PROVISIONAL"
+      }
+    },
+    "BILI": {
+      "ticker": "BILI",
+      "event_day": null,
+      "signal_day": "2026-12-28",
+      "event_until": null,
+      "signal_until": "2027-01-07",
+      "signal_evidence": {
+        "source": "Yahoo daily completed sessions",
+        "volume": 12161700,
+        "prior_5_session_mean": 3695400.0,
+        "rvol": 3.29,
+        "verification": "PROVISIONAL"
+      }
+    },
+    "RMSG": {
+      "ticker": "RMSG",
+      "event_day": null,
+      "signal_day": "2026-12-29",
+      "event_until": null,
+      "signal_until": "2027-01-08",
+      "signal_evidence": {
+        "source": "Yahoo daily completed sessions",
+        "volume": 631965300,
+        "prior_5_session_mean": 2071860.0,
+        "rvol": 305.02,
+        "verification": "PROVISIONAL"
+      }
+    },
+    "ACON": {
+      "ticker": "ACON",
+      "event_day": null,
+      "signal_day": "2026-12-28",
+      "event_until": null,
+      "signal_until": "2027-01-07",
+      "signal_evidence": {
+        "source": "Yahoo daily completed sessions",
+        "volume": 235000,
+        "prior_5_session_mean": 29360.0,
+        "rvol": 8.0,
+        "verification": "PROVISIONAL"
+      }
+    },
+    "KZIA": {
+      "ticker": "KZIA",
+      "event_day": null,
+      "signal_day": "2026-12-31",
+      "event_until": null,
+      "signal_until": "2027-01-12",
+      "signal_evidence": {
+        "source": "Yahoo daily completed sessions",
+        "volume": 470000,
+        "prior_5_session_mean": 153560.0,
+        "rvol": 3.06,
+        "verification": "PROVISIONAL"
+      }
+    },
+    "FCHL": {
+      "ticker": "FCHL",
+      "event_day": null,
+      "signal_day": "2026-12-31",
+      "event_until": null,
+      "signal_until": "2027-01-12",
+      "signal_evidence": {
+        "source": "Yahoo daily completed sessions",
+        "volume": 478000,
+        "prior_5_session_mean": 90460.0,
+        "rvol": 5.28,
+        "verification": "PROVISIONAL"
+      }
+    },
+    "CGEN": {
+      "ticker": "CGEN",
+      "event_day": null,
+      "signal_day": "2026-12-28",
+      "event_until": null,
+      "signal_until": "2027-01-07",
+      "signal_evidence": {
+        "source": "Yahoo daily completed sessions",
+        "volume": 913600,
+        "prior_5_session_mean": 289160.0,
+        "rvol": 3.16,
+        "verification": "PROVISIONAL"
+      }
+    },
+    "MCAH": {
+      "ticker": "MCAH",
+      "event_day": null,
+      "signal_day": "2026-12-28",
+      "event_until": null,
+      "signal_until": "2027-01-07",
+      "signal_evidence": {
+        "source": "Yahoo daily completed sessions",
+        "volume": 2500,
+        "prior_5_session_mean": 620.0,
+        "rvol": 4.03,
+        "verification": "PROVISIONAL"
+      }
+    },
+    "CRAQ": {
+      "ticker": "CRAQ",
+      "event_day": null,
+      "signal_day": "2026-12-31",
+      "event_until": null,
+      "signal_until": "2027-01-12",
+      "signal_evidence": {
+        "source": "Yahoo daily completed sessions",
+        "volume": 110100,
+        "prior_5_session_mean": 1820.0,
+        "rvol": 60.49,
+        "verification": "PROVISIONAL"
+      }
+    },
+    "ARTW": {
+      "ticker": "ARTW",
+      "event_day": null,
+      "signal_day": "2026-12-29",
+      "event_until": null,
+      "signal_until": "2027-01-08",
+      "signal_evidence": {
+        "source": "Yahoo daily completed sessions",
+        "volume": 8700,
+        "prior_5_session_mean": 1600.0,
+        "rvol": 5.44,
+        "verification": "PROVISIONAL"
+      }
+    },
+    "CXII": {
+      "ticker": "CXII",
+      "event_day": null,
+      "signal_day": "2026-12-30",
+      "event_until": null,
+      "signal_until": "2027-01-11",
+      "signal_evidence": {
+        "source": "Yahoo daily completed sessions",
+        "volume": 115000,
+        "prior_5_session_mean": 5460.0,
+        "rvol": 21.06,
+        "verification": "PROVISIONAL"
+      }
+    },
+    "FLYE": {
+      "ticker": "FLYE",
+      "event_day": null,
+      "signal_day": "2026-12-29",
+      "event_until": null,
+      "signal_until": "2027-01-08",
+      "signal_evidence": {
+        "source": "Yahoo daily completed sessions",
+        "volume": 19900,
+        "prior_5_session_mean": 3840.0,
+        "rvol": 5.18,
+        "verification": "PROVISIONAL"
+      }
+    },
+    "VIVK": {
+      "ticker": "VIVK",
+      "event_day": null,
+      "signal_day": "2026-12-31",
+      "event_until": null,
+      "signal_until": "2027-01-12",
+      "signal_evidence": {
+        "source": "Yahoo daily completed sessions",
+        "volume": 127853300,
+        "prior_5_session_mean": 2713160.0,
+        "rvol": 47.12,
+        "verification": "PROVISIONAL"
+      }
+    },
+    "WLDN": {
+      "ticker": "WLDN",
+      "event_day": null,
+      "signal_day": "2026-12-31",
+      "event_until": null,
+      "signal_until": "2027-01-12",
+      "signal_evidence": {
+        "source": "Yahoo daily completed sessions",
+        "volume": 398500,
+        "prior_5_session_mean": 102080.0,
+        "rvol": 3.9,
+        "verification": "PROVISIONAL"
+      }
+    },
+    "BAER": {
+      "ticker": "BAER",
+      "event_day": null,
+      "signal_day": "2026-12-29",
+      "event_until": null,
+      "signal_until": "2027-01-08",
+      "signal_evidence": {
+        "source": "Yahoo daily completed sessions",
+        "volume": 1374700,
+        "prior_5_session_mean": 362200.0,
+        "rvol": 3.8,
+        "verification": "PROVISIONAL"
+      }
+    },
+    "WAVE": {
+      "ticker": "WAVE",
+      "event_day": null,
+      "signal_day": "2026-12-28",
+      "event_until": null,
+      "signal_until": "2027-01-07",
+      "signal_evidence": {
+        "source": "Yahoo daily completed sessions",
+        "volume": 87600,
+        "prior_5_session_mean": 20520.0,
+        "rvol": 4.27,
+        "verification": "PROVISIONAL"
+      }
+    },
+    "YTRA": {
+      "ticker": "YTRA",
+      "event_day": null,
+      "signal_day": "2026-12-31",
+      "event_until": null,
+      "signal_until": "2027-01-12",
+      "signal_evidence": {
+        "source": "Yahoo daily completed sessions",
+        "volume": 412300,
+        "prior_5_session_mean": 129500.0,
+        "rvol": 3.18,
+        "verification": "PROVISIONAL"
+      }
+    },
+    "CREX": {
+      "ticker": "CREX",
+      "event_day": null,
+      "signal_day": "2026-12-28",
+      "event_until": null,
+      "signal_until": "2027-01-07",
+      "signal_evidence": {
+        "source": "Yahoo daily completed sessions",
+        "volume": 215500,
+        "prior_5_session_mean": 43100.0,
+        "rvol": 5.0,
+        "verification": "PROVISIONAL"
+      }
+    },
+    "FMND": {
+      "ticker": "FMND",
+      "event_day": null,
+      "signal_day": "2026-12-30",
+      "event_until": null,
+      "signal_until": "2027-01-11",
+      "signal_evidence": {
+        "source": "Yahoo daily completed sessions",
+        "volume": 57700,
+        "prior_5_session_mean": 4840.0,
+        "rvol": 11.92,
+        "verification": "PROVISIONAL"
+      }
+    },
+    "EMIS": {
+      "ticker": "EMIS",
+      "event_day": null,
+      "signal_day": "2026-12-30",
+      "event_until": null,
+      "signal_until": "2027-01-11",
+      "signal_evidence": {
+        "source": "Yahoo daily completed sessions",
+        "volume": 27400,
+        "prior_5_session_mean": 5000.0,
+        "rvol": 5.48,
+        "verification": "PROVISIONAL"
+      }
+    },
+    "CDZI": {
+      "ticker": "CDZI",
+      "event_day": null,
+      "signal_day": "2026-12-30",
+      "event_until": null,
+      "signal_until": "2027-01-11",
+      "signal_evidence": {
+        "source": "Yahoo daily completed sessions",
+        "volume": 2125400,
+        "prior_5_session_mean": 647900.0,
+        "rvol": 3.28,
+        "verification": "PROVISIONAL"
+      }
     }
   },
   "sec_cache": {},
   "minute_candidates": [
-    "ARBE",
-    "LOVI",
-    "REGCO",
-    "AAPG",
-    "BSAA",
-    "AACIU",
-    "EDHL",
-    "GP",
-    "RKDA",
-    "CUBWU",
-    "AVAH",
-    "JONEU",
-    "BID",
-    "SLMT",
-    "TVA",
-    "AEMD",
-    "MBVI",
-    "PRHI",
-    "PN",
-    "ADBT",
-    "MBINM",
-    "TULP",
-    "CPBI",
-    "WSHP",
-    "CUE",
-    "JYNT",
-    "SLNHP",
-    "DRDB",
-    "MRCO",
-    "MTXL"
+    "GENVR",
+    "AVXL",
+    "SHAZ",
+    "RACV",
+    "NIU",
+    "BIVI",
+    "TRGS",
+    "CATL",
+    "QRHC",
+    "DSACU",
+    "MDBH",
+    "SOCA",
+    "GHXIU",
+    "BVC",
+    "ATCX",
+    "PETZ",
+    "BACC",
+    "BODI",
+    "MSLE",
+    "PALOU",
+    "FEMY",
+    "ACTU",
+    "SRBK",
+    "OXLCO",
+    "HOUR",
+    "OXLCM",
+    "ZCMD",
+    "HHS",
+    "BMHL",
+    "HCACU"
   ],
   "coverage": {
     "universe_size": 4199,
     "daily_attempted": 180,
-    "daily_success": 168,
+    "daily_success": 169,
     "daily_failed": {
-      "BENFW": "latest completed daily bar missing",
-      "ATLQR": "latest completed daily bar missing",
-      "OHACR": "latest completed daily bar missing",
-      "LCCCR": "latest completed daily bar missing",
-      "FWACW": "latest completed daily bar missing",
-      "EDBLW": "latest completed daily bar missing",
-      "YICCW": "latest completed daily bar missing",
-      "AACIW": "latest completed daily bar missing",
-      "FTHAW": "latest completed daily bar missing",
-      "SVA": "latest completed daily bar missing",
-      "LFACW": "latest completed daily bar missing",
-      "QSEAR": "latest completed daily bar missing"
+      "OIMAW": "latest completed daily bar missing",
+      "ZKPW": "latest completed daily bar missing",
+      "BLUWW": "latest completed daily bar missing",
+      "ONFOW": "latest completed daily bar missing",
+      "ONCHW": "latest completed daily bar missing",
+      "SSEAR": "latest completed daily bar missing",
+      "BLRKW": "latest completed daily bar missing",
+      "TRGSR": "latest completed daily bar missing",
+      "CAIIW": "latest completed daily bar missing",
+      "FMACR": "latest completed daily bar missing",
+      "APLMW": "latest completed daily bar missing"
     },
     "sec_index_days_ok": [],
     "sec_errors": {
@@ -6662,11 +6969,11 @@
       "2026-12-30": "invalid SEC daily index",
       "2026-12-31": "invalid SEC daily index"
     },
-    "active_queue": 469,
-    "signal_queue": 469,
+    "active_queue": 491,
+    "signal_queue": 491,
     "minute_selected": 30,
     "scope": "ROTATING_DAILY_PLUS_EVENT_QUEUE_NOT_MARKET_WIDE_LIVE",
     "registration": "PROVISIONAL_REVIEW; existing verified registration gate remains required"
   },
-  "updated_utc": "2027-01-01T21:25:33.638972+00:00"
+  "updated_utc": "2027-01-02T02:06:56.117074+00:00"
 }
